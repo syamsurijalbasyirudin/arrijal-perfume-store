@@ -1,0 +1,300 @@
+---
+import { fallbackCatalog, formatIDR } from '../data/catalog';
+import '../styles/global.css';
+
+const apiBase = import.meta.env.PUBLIC_SCALEV_API_BASE || 'https://api.scalev.com';
+const storeId = import.meta.env.PUBLIC_SCALEV_STORE_ID || 'store_f3UzvGjBWAlzmqgnRKYbZWnE';
+const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
+const featuredProduct = fallbackCatalog[0];
+const featuredImage = featuredProduct.images[0];
+const storyImage = featuredProduct.images[1] || featuredImage;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#171412" />
+    <meta name="description" content="Arrijal Perfume — pilih parfum berkarakter hangat dan lembut dari katalog resmi Arrijal Perfume." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Arrijal Perfume — Wewangian Berkarakter</title>
+  </head>
+  <body
+    data-api-base={apiBase}
+    data-store-id={storeId}
+    data-storefront-key={storefrontKey}
+  >
+    <a class="skip-link" href="#katalog">Lewati ke katalog</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Arrijal Perfume">
+          <strong>ARRIJAL</strong>
+          <span>PARFUM</span>
+        </a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <a href="#katalog">Katalog</a>
+          <a href="#cerita">Tentang</a>
+          <a href="#catatan">Catatan</a>
+        </nav>
+        <div class="header-actions">
+          <button class="button button-ghost" id="cart-button" type="button" aria-label="Buka keranjang">
+            Keranjang <span class="cart-badge" id="cart-count">0</span>
+          </button>
+          <a class="button button-dark" href="#katalog">Belanja</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="shell hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow">Arrijal Perfume</span>
+            <h1>Temukan aroma yang terasa <em>seperti Anda.</em></h1>
+            <p>
+              Jelajahi koleksi parfum Arrijal dengan karakter hangat dan lembut untuk menemani momen ibadah, perjalanan, dan keseharian.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-gold" href="#katalog">Lihat katalog</a>
+              <a class="button button-outline" href="#cerita">Kenali Arrijal</a>
+            </div>
+            <p class="hero-note">Katalog dan harga dimuat dari Scalev Storefront API ketika koneksi live tersedia.</p>
+          </div>
+          <div class="hero-art" aria-label="Visual parfum Arrijal">
+            <img src={featuredImage} alt={featuredProduct.name} />
+            <div class="hero-seal">Arrijal<br />Perfume</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Keunggulan toko">
+        <div class="shell proof-grid">
+          <div class="proof-item">
+            <strong>Koleksi terkurasi</strong>
+            <span>Pilih parfum sesuai karakter dan momen Anda.</span>
+          </div>
+          <div class="proof-item">
+            <strong>Harga dari sumber resmi</strong>
+            <span>Varian dan harga mengikuti data store Arrijal Perfume.</span>
+          </div>
+          <div class="proof-item">
+            <strong>Checkout terarah</strong>
+            <span>Pemesanan dan pembayaran diproses melalui Scalev.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section catalog-section" id="katalog">
+        <div class="shell">
+          <div class="section-heading">
+            <span class="eyebrow">Koleksi Arrijal</span>
+            <h2>Parfum untuk momen yang ingin Anda ingat.</h2>
+            <p>Gunakan pencarian untuk menemukan produk. Detail varian, harga, dan gambar mengikuti data katalog Scalev.</p>
+          </div>
+          <div class="catalog-status" id="data-status" role="status" aria-live="polite">Menampilkan katalog terverifikasi…</div>
+          <div class="catalog-toolbar">
+            <div class="search-box">
+              <label for="catalog-search">Cari parfum</label>
+              <input id="catalog-search" type="search" placeholder="Contoh: kasturi" autocomplete="off" />
+            </div>
+            <span class="catalog-count" id="catalog-count">1 produk</span>
+          </div>
+          <div class="catalog-grid" id="catalog-grid">
+            {fallbackCatalog.map((product) => {
+              const firstVariant = product.variants[0];
+              return (
+                <article class="product-card" data-product-card data-product-id={product.id}>
+                  <div class="product-media">
+                    <img src={firstVariant?.image || product.images[0]} alt={product.name} loading="lazy" />
+                  </div>
+                  <div class="product-body">
+                    <span class="product-tag">Arrijal Perfume</span>
+                    <h3>{product.name}</h3>
+                    <p class="product-description">{product.description}</p>
+                    <div class="product-actions">
+                      <select class="variant-select" aria-label={`Pilih varian ${product.name}`}>
+                        {product.variants.map((variant) => (
+                          <option value={variant.id} data-price={variant.price} data-image={variant.image || product.images[0]}>
+                            {variant.optionLabel} — {formatIDR(variant.price)}
+                          </option>
+                        ))}
+                      </select>
+                      <div class="card-buttons">
+                        <button class="button button-outline" type="button" data-detail-button>Lihat detail</button>
+                        <button class="button button-dark" type="button" data-add-button>Tambah</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <p class="empty-state" id="catalog-empty" hidden>Tidak ada parfum yang cocok dengan pencarian Bos.</p>
+        </div>
+      </section>
+
+      <section class="section about-section" id="cerita">
+        <div class="shell about-grid">
+          <div class="about-visual">
+            <img src={storyImage} alt="Parfum Arrijal" loading="lazy" />
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">Tentang Arrijal</span>
+            <h2>Wangi yang menemani, bukan mendominasi.</h2>
+            <p>
+              Arrijal Perfume menghadirkan pilihan wewangian yang mudah dikenakan dan nyaman menjadi bagian dari rutinitas. Pilih ukuran dan varian yang paling sesuai melalui katalog.
+            </p>
+            <div class="about-list">
+              <div>
+                <b>01</b>
+                <span><strong>Data produk terhubung</strong> Katalog dapat diperbarui dari Scalev tanpa menulis ulang kartu produk.</span>
+              </div>
+              <div>
+                <b>02</b>
+                <span><strong>Pengalaman sederhana</strong> Cari parfum, pilih varian, masukkan ke keranjang, lalu lanjutkan checkout.</span>
+              </div>
+              <div>
+                <b>03</b>
+                <span><strong>Dibuat untuk semua layar</strong> Tampilan dirancang nyaman di ponsel, tablet, dan desktop.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section catalog-section" id="catatan">
+        <div class="shell section-heading">
+          <span class="eyebrow">Catatan pembelian</span>
+          <h2>Harga dan ketersediaan mengikuti store.</h2>
+          <p>Ringkasan checkout dihitung ulang oleh Scalev berdasarkan varian, tujuan pengiriman, kurir, dan metode pembayaran yang dipilih.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-top">
+          <div>
+            <div class="brand"><strong>ARRIJAL</strong><span>PARFUM</span></div>
+            <p>Wewangian berkarakter untuk menemani momen-momen Anda.</p>
+          </div>
+          <div class="footer-meta">Katalog online Arrijal Perfume<br />Pemesanan diproses melalui Scalev</div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Arrijal Perfume</span>
+          <span>Harga dan ketersediaan dapat berubah.</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="overlay" id="cart-overlay" hidden></div>
+    <aside class="drawer" id="cart-drawer" aria-labelledby="cart-title" hidden>
+      <div class="panel-header">
+        <h2 id="cart-title">Keranjang</h2>
+        <button class="icon-button" type="button" data-close-cart aria-label="Tutup keranjang">×</button>
+      </div>
+      <div class="cart-lines" id="cart-lines"></div>
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div>
+        <div class="summary-row total"><span>Total sementara</span><strong id="cart-total">Rp0</strong></div>
+        <button class="button button-dark" id="checkout-button" type="button">Lanjut checkout</button>
+        <p class="panel-note">Biaya kirim dan biaya lain dihitung Scalev setelah alamat dan metode pembayaran dipilih.</p>
+      </div>
+    </aside>
+
+    <dialog class="modal" id="product-modal" aria-labelledby="product-modal-title">
+      <div class="modal-inner">
+        <div class="panel-header">
+          <h2 id="product-modal-title">Detail parfum</h2>
+          <button class="icon-button" type="button" data-close-product aria-label="Tutup detail">×</button>
+        </div>
+        <div class="detail-layout" id="product-detail-content"></div>
+      </div>
+    </dialog>
+
+    <dialog class="modal checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+      <div class="modal-inner">
+        <div class="panel-header">
+          <h2 id="checkout-title">Checkout Arrijal</h2>
+          <button class="icon-button" type="button" data-close-checkout aria-label="Tutup checkout">×</button>
+        </div>
+        <p class="checkout-intro">Isi data pembeli dan alamat. Tombol terakhir akan membuat pesanan nyata di Scalev, jadi gunakan hanya ketika Bos memang siap memesan.</p>
+        <div class="live-warning">Tidak ada order yang dibuat saat halaman dibuka. Order hanya dibuat setelah formulir dikirim.</div>
+        <form id="checkout-form">
+          <h3 class="checkout-step">1. Data pembeli</h3>
+          <div class="checkout-grid">
+            <div class="field">
+              <label for="customer-name">Nama lengkap</label>
+              <input id="customer-name" name="customer_name" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="customer-phone">Nomor WhatsApp</label>
+              <input id="customer-phone" name="customer_phone" required autocomplete="tel" inputmode="tel" />
+            </div>
+            <div class="field full">
+              <label for="customer-email">Email (opsional)</label>
+              <input id="customer-email" name="customer_email" type="email" autocomplete="email" />
+            </div>
+          </div>
+
+          <h3 class="checkout-step">2. Alamat pengiriman</h3>
+          <div class="checkout-grid">
+            <div class="field full">
+              <label for="shipping-address">Alamat lengkap</label>
+              <textarea id="shipping-address" name="shipping_address" required autocomplete="street-address"></textarea>
+            </div>
+            <div class="field full">
+              <label for="location-search">Cari kecamatan/kota</label>
+              <div class="card-buttons">
+                <input id="location-search" type="search" placeholder="Contoh: Cempaka Putih" autocomplete="off" />
+                <button class="button button-outline" id="location-search-button" type="button">Cari</button>
+              </div>
+              <div class="location-results" id="location-results"></div>
+            </div>
+            <div class="field">
+              <label for="shipping-subdistrict">Kecamatan</label>
+              <input id="shipping-subdistrict" name="shipping_subdistrict" required />
+            </div>
+            <div class="field">
+              <label for="shipping-city">Kota/kabupaten</label>
+              <input id="shipping-city" name="shipping_city" required />
+            </div>
+            <div class="field">
+              <label for="shipping-province">Provinsi</label>
+              <input id="shipping-province" name="shipping_province" required />
+            </div>
+            <div class="field">
+              <label for="shipping-postal-code">Kode pos</label>
+              <input id="shipping-postal-code" name="shipping_postal_code" required inputmode="numeric" />
+            </div>
+          </div>
+
+          <h3 class="checkout-step">3. Pengiriman dan pembayaran</h3>
+          <div class="checkout-grid">
+            <div class="field">
+              <label for="payment-method">Metode pembayaran</label>
+              <select id="payment-method" name="payment_method" required></select>
+            </div>
+            <div class="field">
+              <label>&nbsp;</label>
+              <button class="button button-outline" id="shipping-button" type="button">Tampilkan pilihan kurir</button>
+            </div>
+          </div>
+          <div class="shipping-options" id="shipping-options"></div>
+          <div class="checkout-summary" id="checkout-summary" hidden></div>
+          <p class="form-status" id="checkout-status" role="status" aria-live="polite"></p>
+          <div class="form-actions">
+            <button class="button button-outline" type="button" data-close-checkout>Batal</button>
+            <button class="button button-dark" id="submit-checkout" type="submit">Buat pesanan & lanjut pembayaran</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+
+    <script>
+      import '../scripts/storefront';
+    </script>
+  </body>
+</html>
