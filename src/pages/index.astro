@@ -35,14 +35,14 @@ const storyImage = featuredProduct.images[1] || featuredImage;
           <span aria-hidden="true">⌕</span>
         </div>
         <div class="header-actions">
-          <button class="cart-icon-button" id="cart-button" type="button" aria-label="Buka keranjang">
+          <a class="cart-icon-button" id="cart-button" href="/cart/" aria-label="Buka keranjang">
             <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
               <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
               <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
             <span class="cart-badge" id="cart-count">0</span>
-          </button>
+          </a>
         </div>
       </div>
       <nav class="category-nav" aria-label="Filter katalog">

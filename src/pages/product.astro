@@ -27,9 +27,9 @@ const fallbackProduct = fallbackCatalog[0];
         <a class="brand product-brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
         <div class="header-actions">
           <a class="header-icon-link" href="/#katalog" aria-label="Buka katalog">⌕</a>
-          <button class="button button-ghost" id="cart-button" type="button" aria-label="Buka keranjang">
+          <a class="button button-ghost" id="cart-button" href="/cart/" aria-label="Buka keranjang">
             Keranjang <span class="cart-badge" id="cart-count">0</span>
-          </button>
+          </a>
         </div>
       </div>
     </header>
@@ -72,7 +72,7 @@ const fallbackProduct = fallbackCatalog[0];
 
             <div class="detail-actions">
               <button class="button button-dark" id="product-add" type="button">Tambah ke Keranjang</button>
-              <button class="button button-outline" id="product-view-cart" type="button">Lihat Keranjang</button>
+              <a class="button button-outline" id="product-view-cart" href="/cart/">Lihat Keranjang</a>
             </div>
             <p class="detail-selection-status" id="product-selection-status" role="status" aria-live="polite"></p>
           </div>
