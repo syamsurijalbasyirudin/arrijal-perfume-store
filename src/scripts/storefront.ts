@@ -37,6 +37,16 @@ const cartLines = byId<HTMLDivElement>('cart-lines');
 const cartSubtotal = byId<HTMLElement>('cart-subtotal');
 const cartTotal = byId<HTMLElement>('cart-total');
 const checkoutButton = byId<HTMLButtonElement>('checkout-button');
+const heroSlider = byId<HTMLElement>('hero-slider');
+const heroSlides = Array.from(document.querySelectorAll<HTMLElement>('[data-hero-slide]'));
+const heroDots = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-hero-dot]'));
+const heroPrevious = byId<HTMLButtonElement>('hero-previous');
+const heroNext = byId<HTMLButtonElement>('hero-next');
+const heroSlideCount = byId<HTMLElement>('hero-slide-count');
+const heroAnnouncement = byId<HTMLElement>('hero-announcement');
+let heroProducts: CatalogProduct[] = fallbackCatalog.slice(0, 4);
+let heroIndex = 0;
+let heroTimer: ReturnType<typeof setInterval> | undefined;
 
 function byId<T extends HTMLElement>(id: string): T {
   const element = document.getElementById(id);
@@ -47,6 +57,65 @@ function byId<T extends HTMLElement>(id: string): T {
 function setStatus(message: string, tone: 'normal' | 'error' = 'normal'): void {
   dataStatus.textContent = message;
   dataStatus.dataset.tone = tone;
+}
+
+function setHeroProducts(products: CatalogProduct[]): void {
+  heroProducts = products.slice(0, heroSlides.length);
+  heroProducts.forEach((product, index) => {
+    const slide = heroSlides[index];
+    if (!slide) return;
+    const variant = product.variants[0];
+    const detailUrl = productUrl(product);
+    const title = slide.querySelector<HTMLElement>('[data-hero-title]');
+    const description = slide.querySelector<HTMLElement>('[data-hero-description]');
+    const price = slide.querySelector<HTMLElement>('[data-hero-price]');
+    const options = slide.querySelector<HTMLElement>('[data-hero-options]');
+    const detail = slide.querySelector<HTMLAnchorElement>('[data-hero-detail]');
+    const imageLink = slide.querySelector<HTMLAnchorElement>('[data-hero-image-link]');
+    const image = slide.querySelector<HTMLImageElement>('[data-hero-image]');
+    if (title) title.textContent = product.name;
+    if (description) description.textContent = product.description;
+    if (price) price.textContent = `Mulai ${formatIDR(variant?.price || 0)}`;
+    if (options) options.textContent = product.variants.map((item) => item.optionLabel).join(' · ');
+    if (detail) detail.href = detailUrl;
+    if (imageLink) {
+      imageLink.href = detailUrl;
+      imageLink.setAttribute('aria-label', `Lihat detail ${product.name}`);
+    }
+    if (image) {
+      image.src = imageUrl(variant?.image || product.images[0]);
+      image.alt = product.name;
+    }
+  });
+  updateHero(0, false);
+}
+
+function updateHero(index: number, announce = true): void {
+  if (!heroSlides.length) return;
+  heroIndex = (index + heroSlides.length) % heroSlides.length;
+  heroSlides.forEach((slide, itemIndex) => {
+    const active = itemIndex === heroIndex;
+    slide.classList.toggle('is-active', active);
+    slide.setAttribute('aria-hidden', String(!active));
+  });
+  heroDots.forEach((dot, itemIndex) => {
+    const active = itemIndex === heroIndex;
+    dot.classList.toggle('is-active', active);
+    if (active) dot.setAttribute('aria-current', 'true');
+    else dot.removeAttribute('aria-current');
+  });
+  heroSlideCount.textContent = `${heroIndex + 1} / ${heroProducts.length}`;
+  if (announce) heroAnnouncement.textContent = `Slide ${heroIndex + 1}: ${heroProducts[heroIndex]?.name || ''}`;
+}
+
+function restartHeroTimer(): void {
+  if (heroTimer) clearInterval(heroTimer);
+  heroTimer = window.setInterval(() => updateHero(heroIndex + 1), 6500);
+}
+
+function stopHeroTimer(): void {
+  if (heroTimer) clearInterval(heroTimer);
+  heroTimer = undefined;
 }
 
 function createButton(label: string, className: string, handler: () => void): HTMLButtonElement {
@@ -209,6 +278,7 @@ async function hydrateLiveCatalog(): Promise<void> {
   try {
     const result = await loadLiveCatalog(new StorefrontClient(clientConfig));
     catalog = result.catalog;
+    setHeroProducts(catalog);
     liveItemCount = result.liveItemCount;
     liveProductCount = result.liveProductCount;
     liveCatalogLoaded = true;
@@ -226,6 +296,29 @@ async function hydrateLiveCatalog(): Promise<void> {
     setStatus(`Katalog preview tampil — data live belum dimuat (${errorMessage(error)}).`, 'error');
   }
 }
+
+heroPrevious.addEventListener('click', () => {
+  updateHero(heroIndex - 1);
+  restartHeroTimer();
+});
+heroNext.addEventListener('click', () => {
+  updateHero(heroIndex + 1);
+  restartHeroTimer();
+});
+heroDots.forEach((dot, index) => {
+  dot.addEventListener('click', () => {
+    updateHero(index);
+    restartHeroTimer();
+  });
+});
+heroSlider.addEventListener('mouseenter', stopHeroTimer);
+heroSlider.addEventListener('mouseleave', restartHeroTimer);
+heroSlider.addEventListener('focusin', stopHeroTimer);
+heroSlider.addEventListener('focusout', (event) => {
+  if (!heroSlider.contains(event.relatedTarget as Node | null)) restartHeroTimer();
+});
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) stopHeroTimer();
+else restartHeroTimer();
 
 catalogSearch.addEventListener('input', renderCatalog);
 catalogFilter.addEventListener('change', renderCatalog);

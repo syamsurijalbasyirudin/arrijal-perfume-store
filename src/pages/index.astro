@@ -63,6 +63,52 @@ const storyImage = featuredProduct.images[1] || featuredImage;
     </header>
 
     <main id="top">
+      <section class="hero-slider-section" aria-label="Pilihan parfum Arrijal">
+        <div class="shell">
+          <div class="hero-slider" id="hero-slider">
+            <div class="hero-slides" id="hero-slides" aria-live="polite">
+              {fallbackCatalog.slice(0, 4).map((product, index) => {
+                const firstVariant = product.variants[0];
+                const detailUrl = `/product?slug=${encodeURIComponent(product.slug)}`;
+                return (
+                  <article class:list={["hero-slide", index === 0 && "is-active"]} data-hero-slide data-product-id={product.id} aria-hidden={index === 0 ? "false" : "true"}>
+                    <div class="hero-slide-copy">
+                      <span class="eyebrow">Arrijal Perfume</span>
+                      <span class="hero-slide-kicker">Pilihan aroma</span>
+                      <h1 data-hero-title>{product.name}</h1>
+                      <p data-hero-description>{product.description}</p>
+                      <div class="hero-slide-meta">
+                        <strong data-hero-price>Mulai {formatIDR(firstVariant?.price || 0)}</strong>
+                        <span data-hero-options>{product.variants.map((variant) => variant.optionLabel).join(' · ')}</span>
+                      </div>
+                      <a class="button button-dark" data-hero-detail href={detailUrl}>Lihat detail</a>
+                    </div>
+                    <a class="hero-slide-image-link" data-hero-image-link href={detailUrl} aria-label={`Lihat detail ${product.name}`}>
+                      <div class="hero-slide-image">
+                        <img data-hero-image src={firstVariant?.image || product.images[0]} alt={product.name} loading={index === 0 ? "eager" : "lazy"} />
+                      </div>
+                    </a>
+                  </article>
+                );
+              })}
+            </div>
+            <div class="hero-slider-footer">
+              <div class="hero-slider-dots" id="hero-slider-dots" aria-label="Pilih slide">
+                {fallbackCatalog.slice(0, 4).map((product, index) => (
+                  <button class:list={["hero-slider-dot", index === 0 && "is-active"]} type="button" data-hero-dot={index} aria-label={`Buka slide ${index + 1}: ${product.name}`} aria-current={index === 0 ? "true" : undefined}></button>
+                ))}
+              </div>
+              <div class="hero-slider-buttons">
+                <button class="hero-slider-button" id="hero-previous" type="button" aria-label="Slide sebelumnya">←</button>
+                <span id="hero-slide-count">1 / {Math.min(fallbackCatalog.length, 4)}</span>
+                <button class="hero-slider-button" id="hero-next" type="button" aria-label="Slide berikutnya">→</button>
+              </div>
+            </div>
+            <p class="visually-hidden" id="hero-announcement" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
       <section class="home-intro">
         <div class="shell home-intro-inner">
           <div>
