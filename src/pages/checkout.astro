@@ -17,10 +17,26 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
     <title>Checkout — Arrijal Perfume</title>
   </head>
   <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
-    <header class="site-header">
-      <div class="shell header-inner">
-        <a class="brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
-        <div class="header-actions"><a class="button button-ghost" href="/">← Kembali belanja</a><span class="checkout-progress">Checkout aman melalui Scalev</span></div>
+    <div class="cart-promo-bar" role="note">
+      <span>ARRIJAL PERFUME</span>
+      <i aria-hidden="true"></i>
+      <span>Harga dan varian mengikuti katalog live Scalev</span>
+    </div>
+    <header class="site-header cart-page-header checkout-page-header">
+      <div class="shell cart-header-inner">
+        <a class="button button-ghost cart-back-link" href="/cart/" aria-label="Kembali ke keranjang">← <span>Kembali</span></a>
+        <a class="brand cart-brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
+        <div class="cart-header-actions">
+          <a class="cart-search-link" href="/#katalog" aria-label="Cari parfum">⌕</a>
+          <a class="cart-header-icon" href="/cart/" aria-label="Buka keranjang">
+            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
+              <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
+              <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="cart-badge" id="cart-count">0</span>
+          </a>
+        </div>
       </div>
     </header>
 

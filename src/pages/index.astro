@@ -23,20 +23,19 @@ const storyImage = featuredProduct.images[1] || featuredImage;
   <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
     <a class="skip-link" href="#katalog">Lewati ke katalog</a>
 
-    <header class="site-header home-site-header">
-      <div class="shell home-header-inner">
-        <a class="brand" href="/" aria-label="Arrijal Perfume">
-          <strong>ARRIJAL</strong>
-          <span>PARFUM</span>
-        </a>
-        <div class="home-search">
-          <label class="visually-hidden" for="catalog-search">Cari parfum</label>
-          <input id="catalog-search" type="search" placeholder="Cari parfum yang ingin kamu pakai" autocomplete="off" />
-          <span aria-hidden="true">⌕</span>
-        </div>
-        <div class="header-actions">
-          <a class="cart-icon-button" id="cart-button" href="/cart/" aria-label="Buka keranjang">
-            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+    <div class="cart-promo-bar" role="note">
+      <span>ARRIJAL PERFUME</span>
+      <i aria-hidden="true"></i>
+      <span>Harga dan varian mengikuti katalog live Scalev</span>
+    </div>
+    <header class="site-header cart-page-header home-site-header">
+      <div class="shell cart-header-inner">
+        <a class="button button-ghost cart-back-link" href="/#katalog" aria-label="Kembali ke katalog">← <span>Kembali</span></a>
+        <a class="brand cart-brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
+        <div class="cart-header-actions">
+          <a class="cart-search-link" href="#katalog" aria-label="Cari parfum">⌕</a>
+          <a class="cart-header-icon" id="cart-button" href="/cart/" aria-label="Buka keranjang">
+            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
               <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
               <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -60,6 +59,15 @@ const storyImage = featuredProduct.images[1] || featuredImage;
           </select>
         </div>
       </nav>
+      <div class="home-search-bar">
+        <div class="shell">
+          <div class="home-search">
+            <label class="visually-hidden" for="catalog-search">Cari parfum</label>
+            <input id="catalog-search" type="search" placeholder="Cari parfum yang ingin kamu pakai" autocomplete="off" />
+            <span aria-hidden="true">⌕</span>
+          </div>
+        </div>
+      </div>
     </header>
 
     <main id="top">
