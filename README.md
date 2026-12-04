@@ -94,4 +94,4 @@ npm run check
 npm run build
 ```
 
-Verifikasi browser tetap diperlukan setelah deploy: katalog live/fallback, pencarian, modal produk, keranjang, pencarian lokasi, opsi pengiriman, dan navigasi checkout.
+Verifikasi browser tetap diperlukan setelah deploy: katalog live/fallback, pencarian, filter, halaman detail produk, keranjang, autocomplete lokasi, opsi pengiriman, dan navigasi checkout.

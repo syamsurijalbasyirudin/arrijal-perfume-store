@@ -19,48 +19,86 @@ const fallbackProduct = fallbackCatalog[0];
     <title>Detail Produk — Arrijal Perfume</title>
   </head>
   <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
-    <header class="site-header">
-      <div class="shell header-inner">
-        <a class="brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
-        <nav class="site-nav" aria-label="Navigasi utama">
-          <a href="/">Katalog</a>
-          <a href="/#cerita">Tentang</a>
-          <a href="/#catatan">Catatan</a>
-        </nav>
+    <a class="skip-link" href="#detail-produk">Lewati ke detail produk</a>
+
+    <header class="site-header product-page-header">
+      <div class="shell product-header-inner">
+        <a class="back-link" href="/" aria-label="Kembali ke katalog">← <span>Kembali</span></a>
+        <a class="brand product-brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
         <div class="header-actions">
-          <a class="button button-ghost" href="/">Kembali ke katalog</a>
-          <button class="button button-dark" id="cart-button" type="button" aria-label="Buka keranjang">
+          <a class="header-icon-link" href="/#katalog" aria-label="Buka katalog">⌕</a>
+          <button class="button button-ghost" id="cart-button" type="button" aria-label="Buka keranjang">
             Keranjang <span class="cart-badge" id="cart-count">0</span>
           </button>
         </div>
       </div>
     </header>
 
-    <main class="section standalone-main">
+    <main class="standalone-main product-main" id="detail-produk">
       <div class="shell">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Katalog</a><span aria-hidden="true">/</span><span id="breadcrumb-product">Detail produk</span></nav>
-        <div class="page-status" id="product-status" role="status" aria-live="polite">Memuat detail produk live…</div>
-        <section class="product-detail-layout" id="product-detail" aria-labelledby="product-title">
+        <div class="page-status" id="product-status" role="status" aria-live="polite">Memuat detail produk…</div>
+
+        <section class="product-detail-layout" aria-labelledby="product-title">
           <div class="product-detail-gallery">
             <div class="product-main-image-frame"><img id="product-image" src={fallbackProduct.images[0]} alt={fallbackProduct.name} /></div>
             <div class="product-thumbs" id="product-thumbs" aria-label="Galeri foto produk"></div>
           </div>
+
           <div class="product-detail-copy">
             <span class="eyebrow">Arrijal Perfume</span>
             <h1 id="product-title">{fallbackProduct.name}</h1>
-            <p class="product-detail-description" id="product-description">{fallbackProduct.description}</p>
-            <div class="detail-price" id="product-price">Pilih ukuran</div>
+            <p class="product-detail-description" id="product-lede">{fallbackProduct.description}</p>
+
+            <div class="product-price-panel">
+              <span class="price-label">Harga</span>
+              <strong class="price-main" id="product-price">Pilih ukuran</strong>
+              <span class="price-note">Harga live dari Scalev</span>
+            </div>
+
             <div class="detail-form">
-              <label for="product-variant">Pilih ukuran</label>
+              <label for="product-variant">Ukuran</label>
               <select id="product-variant" class="variant-select" aria-label="Pilih ukuran produk"></select>
             </div>
+
+            <div class="quantity-row">
+              <span class="quantity-label">Jumlah</span>
+              <div class="quantity-control" aria-label="Jumlah produk">
+                <button id="product-minus" type="button" aria-label="Kurangi jumlah">−</button>
+                <output id="product-quantity" aria-live="polite">1</output>
+                <button id="product-plus" type="button" aria-label="Tambah jumlah">+</button>
+              </div>
+            </div>
+
             <div class="detail-actions">
-              <button class="button button-dark" id="product-add" type="button">Tambah ke keranjang</button>
-              <a class="button button-outline" href="/checkout">Buka halaman checkout</a>
+              <button class="button button-dark" id="product-add" type="button">Tambah ke Keranjang</button>
+              <button class="button button-outline" id="product-view-cart" type="button">Lihat Keranjang</button>
             </div>
             <p class="detail-selection-status" id="product-selection-status" role="status" aria-live="polite"></p>
-            <div class="detail-note"><strong>Harga live Scalev</strong><span>Harga dan ketersediaan mengikuti varian yang terhubung ke store.</span></div>
           </div>
+        </section>
+
+        <section class="product-description-section" aria-labelledby="description-title">
+          <div class="description-copy">
+            <span class="eyebrow">Tentang produk</span>
+            <h2 id="description-title">Deskripsi</h2>
+            <p id="product-description">{fallbackProduct.description}</p>
+          </div>
+          <dl class="product-facts">
+            <div><dt>Ukuran tersedia</dt><dd id="product-sizes">—</dd></div>
+            <div><dt>Sumber harga</dt><dd>Scalev Storefront</dd></div>
+            <div><dt>Pengiriman</dt><dd>Dihitung saat checkout</dd></div>
+          </dl>
+        </section>
+
+        <section class="related-section" aria-labelledby="related-title">
+          <div class="section-heading related-heading">
+            <span class="eyebrow">Pilihan lain</span>
+            <h2 id="related-title">Produk lainnya</h2>
+            <p>Kalau produk ini belum pas, lihat pilihan lain dari Arrijal Perfume.</p>
+          </div>
+          <div class="related-grid" id="related-products"></div>
+          <p class="empty-state" id="related-empty">Memuat produk lainnya…</p>
         </section>
       </div>
     </main>
@@ -75,7 +113,7 @@ const fallbackProduct = fallbackCatalog[0];
         <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div>
         <div class="summary-row total"><span>Total sementara</span><strong id="cart-total">Rp0</strong></div>
         <a class="button button-dark" id="checkout-button" href="/checkout">Lanjut ke halaman checkout</a>
-        <p class="panel-note">Biaya kirim dan biaya lain dihitung Scalev setelah alamat dan metode pembayaran dipilih.</p>
+        <p class="panel-note">Ongkir dan biaya lain dihitung Scalev setelah alamat dipilih.</p>
       </div>
     </aside>
 

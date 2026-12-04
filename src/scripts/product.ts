@@ -6,30 +6,41 @@ import {
   errorMessage,
   imageUrl,
   loadCart,
+  loadLiveCatalog,
   loadLiveProduct,
   runtimeConfig,
   saveCart,
   selectedVariant,
-  type CartLine,
-  StorefrontClient
+  StorefrontClient,
+  type CartLine
 } from './storefront-api';
 
 const body = document.body;
 const client = new StorefrontClient(runtimeConfig(body));
 const slug = new URLSearchParams(window.location.search).get('slug') || '';
 let product: CatalogProduct | null = fallbackCatalog.find((item) => item.slug === slug) || fallbackCatalog[0] || null;
+let catalog: CatalogProduct[] = [...fallbackCatalog];
 let cart: CartLine[] = loadCart();
+let quantity = 1;
 
 const productStatus = byId<HTMLElement>('product-status');
 const productImage = byId<HTMLImageElement>('product-image');
 const productThumbs = byId<HTMLDivElement>('product-thumbs');
 const productTitle = byId<HTMLElement>('product-title');
+const productLede = byId<HTMLElement>('product-lede');
 const productDescription = byId<HTMLElement>('product-description');
+const productSizes = byId<HTMLElement>('product-sizes');
 const productPrice = byId<HTMLElement>('product-price');
 const productVariant = byId<HTMLSelectElement>('product-variant');
 const productAdd = byId<HTMLButtonElement>('product-add');
+const productViewCart = byId<HTMLButtonElement>('product-view-cart');
+const productMinus = byId<HTMLButtonElement>('product-minus');
+const productPlus = byId<HTMLButtonElement>('product-plus');
+const productQuantity = byId<HTMLOutputElement>('product-quantity');
 const selectionStatus = byId<HTMLElement>('product-selection-status');
 const breadcrumbProduct = byId<HTMLElement>('breadcrumb-product');
+const relatedProducts = byId<HTMLDivElement>('related-products');
+const relatedEmpty = byId<HTMLElement>('related-empty');
 const cartButton = byId<HTMLButtonElement>('cart-button');
 const cartCount = byId<HTMLElement>('cart-count');
 const cartOverlay = byId<HTMLDivElement>('cart-overlay');
@@ -58,11 +69,16 @@ function createButton(label: string, className: string, handler: () => void): HT
   return button;
 }
 
+function productUrl(item: CatalogProduct): string {
+  return `/product?slug=${encodeURIComponent(item.slug)}`;
+}
+
 function renderProduct(): void {
   if (!product) return;
   document.title = `${product.name} — Arrijal Perfume`;
   breadcrumbProduct.textContent = product.name;
   productTitle.textContent = product.name;
+  productLede.textContent = product.description;
   productDescription.textContent = product.description;
   productVariant.replaceChildren();
   product.variants.forEach((variant) => {
@@ -71,6 +87,7 @@ function renderProduct(): void {
     option.textContent = `${variant.optionLabel} — ${formatIDR(variant.price)}`;
     productVariant.append(option);
   });
+  productSizes.textContent = product.variants.map((variant) => variant.optionLabel).join(' · ') || 'Belum tersedia';
   productAdd.disabled = product.variants.length === 0;
   renderGallery();
   updateSelection();
@@ -123,13 +140,18 @@ function updateSelection(): void {
   productAdd.disabled = false;
 }
 
+function updateQuantity(next: number): void {
+  quantity = Math.max(1, Math.min(99, next));
+  productQuantity.value = String(quantity);
+}
+
 function addSelectedToCart(): void {
   if (!product) return;
   const variant = selectedVariant(product, productVariant.value);
   if (!variant) return;
   const key = `${product.id}-${variant.id}`;
   const existing = cart.find((line) => line.key === key);
-  if (existing) existing.quantity += 1;
+  if (existing) existing.quantity += quantity;
   else {
     cart.push({
       key,
@@ -139,13 +161,47 @@ function addSelectedToCart(): void {
       variantLabel: variant.optionLabel,
       price: variant.price,
       image: imageUrl(variant.image || product.images[0]),
-      quantity: 1
+      quantity
     });
   }
   saveCart(cart);
   renderCart();
-  selectionStatus.textContent = `${variant.optionLabel} ditambahkan ke keranjang.`;
+  selectionStatus.textContent = `${quantity} × ${variant.optionLabel} ditambahkan ke keranjang.`;
+  updateQuantity(1);
   openCart();
+}
+
+function renderRelated(): void {
+  if (!product) return;
+  const related = catalog.filter((item) => item.slug !== product!.slug).slice(0, 4);
+  relatedProducts.replaceChildren();
+  relatedEmpty.hidden = related.length > 0;
+  related.forEach((item) => {
+    const card = document.createElement('article');
+    card.className = 'related-card';
+    const link = document.createElement('a');
+    link.href = productUrl(item);
+    link.className = 'related-image-link';
+    link.setAttribute('aria-label', `Lihat detail ${item.name}`);
+    const image = document.createElement('img');
+    image.src = imageUrl(item.images[0]);
+    image.alt = item.name;
+    image.loading = 'lazy';
+    link.append(image);
+    const content = document.createElement('div');
+    content.className = 'related-card-body';
+    const title = document.createElement('h3');
+    const titleLink = document.createElement('a');
+    titleLink.href = productUrl(item);
+    titleLink.textContent = item.name;
+    title.append(titleLink);
+    const variant = item.variants[0];
+    const price = document.createElement('p');
+    price.textContent = variant ? `${variant.optionLabel} · ${formatIDR(variant.price)}` : 'Lihat detail';
+    content.append(title, price);
+    card.append(link, content);
+    relatedProducts.append(card);
+  });
 }
 
 function renderCart(): void {
@@ -172,11 +228,11 @@ function renderCart(): void {
       amount.textContent = formatIDR(line.price * line.quantity);
       const controls = document.createElement('div');
       controls.className = 'quantity-controls';
-      const minus = createButton('−', 'button-ghost', () => changeQuantity(line.key, -1));
-      const quantity = document.createElement('span');
-      quantity.textContent = String(line.quantity);
-      const plus = createButton('+', 'button-ghost', () => changeQuantity(line.key, 1));
-      controls.append(minus, quantity, plus);
+      const minus = createButton('−', 'button-ghost', () => changeCartQuantity(line.key, -1));
+      const cartQty = document.createElement('span');
+      cartQty.textContent = String(line.quantity);
+      const plus = createButton('+', 'button-ghost', () => changeCartQuantity(line.key, 1));
+      controls.append(minus, cartQty, plus);
       info.append(title, variant, amount, controls);
       const remove = createButton('Hapus', 'cart-remove', () => removeLine(line.key));
       row.append(image, info, remove);
@@ -187,7 +243,7 @@ function renderCart(): void {
   cartTotal.textContent = formatIDR(cartAmount(cart));
 }
 
-function changeQuantity(key: string, amount: number): void {
+function changeCartQuantity(key: string, amount: number): void {
   const line = cart.find((item) => item.key === key);
   if (!line) return;
   line.quantity += amount;
@@ -223,12 +279,17 @@ async function loadProduct(): Promise<void> {
     const liveProduct = await loadLiveProduct(client, slug);
     const [pricedProduct] = await applyLivePricing(client, [liveProduct]);
     product = pricedProduct;
+    catalog = [product];
     renderProduct();
-    setStatus('Detail produk dan harga live Scalev berhasil dimuat.');
+    renderRelated();
+    setStatus('Detail produk live Scalev berhasil dimuat.');
+    void loadRelatedProducts();
   } catch (error) {
     if (product && product.slug === slug) {
       renderProduct();
+      renderRelated();
       setStatus(`Detail live belum tersedia; menampilkan data preview (${errorMessage(error)}).`, 'error');
+      void loadRelatedProducts();
     } else {
       setStatus(`Detail produk gagal dimuat: ${errorMessage(error)}`, 'error');
       productAdd.disabled = true;
@@ -236,8 +297,21 @@ async function loadProduct(): Promise<void> {
   }
 }
 
+async function loadRelatedProducts(): Promise<void> {
+  try {
+    const result = await loadLiveCatalog(client);
+    catalog = result.catalog;
+    renderRelated();
+  } catch {
+    // The current product remains usable if related products cannot be loaded.
+  }
+}
+
 productVariant.addEventListener('change', updateSelection);
+productMinus.addEventListener('click', () => updateQuantity(quantity - 1));
+productPlus.addEventListener('click', () => updateQuantity(quantity + 1));
 productAdd.addEventListener('click', addSelectedToCart);
+productViewCart.addEventListener('click', openCart);
 cartButton.addEventListener('click', openCart);
 cartOverlay.addEventListener('click', closeCart);
 document.querySelectorAll<HTMLElement>('[data-close-cart]').forEach((element) => element.addEventListener('click', closeCart));
@@ -247,4 +321,5 @@ document.addEventListener('keydown', (event) => {
 
 renderCart();
 renderProduct();
+renderRelated();
 void loadProduct();

@@ -38,8 +38,10 @@ const checkoutCartLines = byId<HTMLDivElement>('checkout-cart-lines');
 const checkoutSubtotal = byId<HTMLElement>('checkout-subtotal');
 const paymentMethodSelect = byId<HTMLSelectElement>('payment-method');
 const locationSearch = byId<HTMLInputElement>('location-search');
-const locationSearchButton = byId<HTMLButtonElement>('location-search-button');
 const locationResults = byId<HTMLDivElement>('location-results');
+let locationSearchTimer: ReturnType<typeof setTimeout> | undefined;
+let locationRequestId = 0;
+let locationAbortController: AbortController | null = null;
 const shippingButton = byId<HTMLButtonElement>('shipping-button');
 const shippingOptions = byId<HTMLDivElement>('shipping-options');
 const checkoutSummary = byId<HTMLDivElement>('checkout-summary');
@@ -144,31 +146,69 @@ async function loadPayments(): Promise<void> {
   renderPaymentMethods();
 }
 
-async function searchLocations(): Promise<void> {
+function clearLocationFields(): void {
+  field('shipping-subdistrict').value = '';
+  field('shipping-city').value = '';
+  field('shipping-province').value = '';
+  field('shipping-postal-code').value = '';
+}
+
+function resetLocationSelection(): void {
+  if (selectedLocation) {
+    selectedLocation = null;
+    clearLocationFields();
+    invalidateQuote();
+  }
+}
+
+function scheduleLocationSearch(): void {
+  if (locationSearchTimer !== undefined) window.clearTimeout(locationSearchTimer);
+  locationRequestId += 1;
+  const requestId = locationRequestId;
+  locationAbortController?.abort();
+  locationAbortController = null;
+  resetLocationSelection();
   const query = locationSearch.value.trim();
-  if (query.length < 3) {
-    setCheckoutStatus('Ketik minimal 3 karakter untuk mencari lokasi.', 'error');
+  locationResults.replaceChildren();
+  if (query.length === 0) {
+    setCheckoutStatus('Ketik nama kecamatan atau kota untuk melihat pilihan.');
     return;
   }
+  if (query.length < 3) {
+    setCheckoutStatus('Ketik minimal 3 karakter agar pilihan lokasi muncul.');
+    return;
+  }
+  locationSearchTimer = window.setTimeout(() => void searchLocations(query, requestId), 260);
+}
+
+async function searchLocations(query: string, requestId: number): Promise<void> {
+  const controller = new AbortController();
+  locationAbortController = controller;
+  locationResults.setAttribute('aria-busy', 'true');
   setCheckoutStatus('Mencari lokasi…');
   try {
-    const { data } = await client.fetch<unknown>(`/public/locations?search=${encodeURIComponent(query)}`);
+    const { data } = await client.fetch<unknown>(`/public/locations?search=${encodeURIComponent(query)}`, { signal: controller.signal });
+    if (requestId !== locationRequestId || query !== locationSearch.value.trim()) return;
     const choices = dataArray(data);
     locationResults.replaceChildren();
     if (!choices.length) {
-      setCheckoutStatus('Lokasi belum ditemukan. Coba nama kecamatan atau kota lain.', 'error');
+      setCheckoutStatus('Lokasi belum ditemukan. Coba ejaan atau nama kota lain.', 'error');
       return;
     }
     choices.slice(0, 8).forEach((choice) => {
       const button = document.createElement('button');
       button.type = 'button';
+      button.setAttribute('role', 'option');
       button.textContent = choice.display;
       button.addEventListener('click', () => selectLocation(choice));
       locationResults.append(button);
     });
-    setCheckoutStatus('Pilih salah satu hasil lokasi.');
+    setCheckoutStatus('Pilih lokasi dari daftar yang muncul.');
   } catch (error) {
+    if (controller.signal.aborted) return;
     setCheckoutStatus(`Pencarian lokasi gagal: ${errorMessage(error)}`, 'error');
+  } finally {
+    if (requestId === locationRequestId) locationResults.removeAttribute('aria-busy');
   }
 }
 
@@ -199,12 +239,15 @@ function dataArray(value: unknown): LocationChoice[] {
 function selectLocation(choice: LocationChoice): void {
   selectedLocation = choice;
   invalidateQuote();
+  locationSearch.value = choice.display;
   field('shipping-subdistrict').value = choice.subdistrictName || '';
   field('shipping-city').value = choice.cityName || '';
   field('shipping-province').value = choice.provinceName || '';
   field('shipping-postal-code').value = '';
   locationResults.replaceChildren();
+  locationResults.removeAttribute('aria-busy');
   const selected = document.createElement('p');
+  selected.setAttribute('role', 'status');
   selected.textContent = `Lokasi dipilih: ${choice.display}`;
   locationResults.append(selected);
   setCheckoutStatus('Lokasi dipilih. Isi kode pos lalu tampilkan pilihan kurir.');
@@ -409,13 +452,7 @@ async function hydrateCheckout(): Promise<void> {
   await loadPayments();
 }
 
-locationSearchButton.addEventListener('click', () => void searchLocations());
-locationSearch.addEventListener('keydown', (event) => {
-  if (event.key === 'Enter') {
-    event.preventDefault();
-    void searchLocations();
-  }
-});
+locationSearch.addEventListener('input', scheduleLocationSearch);
 shippingButton.addEventListener('click', () => void loadShippingOptions());
 paymentMethodSelect.addEventListener('change', invalidateQuote);
 field('shipping-postal-code').addEventListener('input', invalidateQuote);

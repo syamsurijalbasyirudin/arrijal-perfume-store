@@ -46,10 +46,11 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
             <h2 class="checkout-step">2. Alamat pengiriman</h2>
             <div class="checkout-grid">
               <div class="field full"><label for="shipping-address">Alamat lengkap</label><textarea id="shipping-address" name="shipping_address" required autocomplete="street-address"></textarea></div>
-              <div class="field full">
-                <label for="location-search">Cari kecamatan/kota</label>
-                <div class="inline-field"><input id="location-search" type="search" placeholder="Contoh: Cempaka Putih" autocomplete="off" /><button class="button button-outline" id="location-search-button" type="button">Cari</button></div>
-                <div class="location-results" id="location-results" role="status" aria-live="polite"></div>
+              <div class="field full location-field">
+                <label for="location-search">Kecamatan atau kota</label>
+                <input id="location-search" type="search" placeholder="Ketik nama kecamatan atau kota" autocomplete="off" aria-controls="location-results" aria-autocomplete="list" />
+                <small class="field-note">Mulai mengetik. Pilihan lokasi akan muncul otomatis.</small>
+                <div class="location-results" id="location-results" role="listbox" aria-live="polite" aria-label="Pilihan lokasi"></div>
               </div>
               <div class="field"><label for="shipping-subdistrict">Kecamatan</label><input id="shipping-subdistrict" name="shipping_subdistrict" required readonly /></div>
               <div class="field"><label for="shipping-city">Kota/kabupaten</label><input id="shipping-city" name="shipping_city" required readonly /></div>
