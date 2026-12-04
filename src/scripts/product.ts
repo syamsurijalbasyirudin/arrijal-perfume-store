@@ -33,7 +33,6 @@ const productSizes = byId<HTMLElement>('product-sizes');
 const productPrice = byId<HTMLElement>('product-price');
 const productVariant = byId<HTMLSelectElement>('product-variant');
 const productAdd = byId<HTMLButtonElement>('product-add');
-const productViewCart = byId<HTMLButtonElement>('product-view-cart');
 const productMinus = byId<HTMLButtonElement>('product-minus');
 const productPlus = byId<HTMLButtonElement>('product-plus');
 const productQuantity = byId<HTMLOutputElement>('product-quantity');
@@ -41,7 +40,6 @@ const selectionStatus = byId<HTMLElement>('product-selection-status');
 const breadcrumbProduct = byId<HTMLElement>('breadcrumb-product');
 const relatedProducts = byId<HTMLDivElement>('related-products');
 const relatedEmpty = byId<HTMLElement>('related-empty');
-const cartButton = byId<HTMLButtonElement>('cart-button');
 const cartCount = byId<HTMLElement>('cart-count');
 const cartOverlay = byId<HTMLDivElement>('cart-overlay');
 const cartDrawer = byId<HTMLElement>('cart-drawer');
@@ -168,7 +166,7 @@ function addSelectedToCart(): void {
   renderCart();
   selectionStatus.textContent = `${quantity} × ${variant.optionLabel} ditambahkan ke keranjang.`;
   updateQuantity(1);
-  openCart();
+  window.location.assign('/cart/');
 }
 
 function renderRelated(): void {
@@ -258,12 +256,6 @@ function removeLine(key: string): void {
   renderCart();
 }
 
-function openCart(): void {
-  cartOverlay.hidden = false;
-  cartDrawer.hidden = false;
-  body.classList.add('no-scroll');
-}
-
 function closeCart(): void {
   cartOverlay.hidden = true;
   cartDrawer.hidden = true;
@@ -311,8 +303,6 @@ productVariant.addEventListener('change', updateSelection);
 productMinus.addEventListener('click', () => updateQuantity(quantity - 1));
 productPlus.addEventListener('click', () => updateQuantity(quantity + 1));
 productAdd.addEventListener('click', addSelectedToCart);
-productViewCart.addEventListener('click', openCart);
-cartButton.addEventListener('click', openCart);
 cartOverlay.addEventListener('click', closeCart);
 document.querySelectorAll<HTMLElement>('[data-close-cart]').forEach((element) => element.addEventListener('click', closeCart));
 document.addEventListener('keydown', (event) => {

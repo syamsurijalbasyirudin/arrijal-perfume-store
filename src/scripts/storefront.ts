@@ -29,7 +29,6 @@ const catalogFilter = byId<HTMLSelectElement>('catalog-filter');
 const catalogCount = byId<HTMLElement>('catalog-count');
 const categoryTabs = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-size-filter]'));
 const dataStatus = byId<HTMLElement>('data-status');
-const cartButton = byId<HTMLButtonElement>('cart-button');
 const cartCount = byId<HTMLElement>('cart-count');
 const cartOverlay = byId<HTMLDivElement>('cart-overlay');
 const cartDrawer = byId<HTMLElement>('cart-drawer');
@@ -256,12 +255,6 @@ function removeLine(key: string): void {
   renderCart();
 }
 
-function openCart(): void {
-  cartOverlay.hidden = false;
-  cartDrawer.hidden = false;
-  body.classList.add('no-scroll');
-}
-
 function closeCart(): void {
   cartOverlay.hidden = true;
   cartDrawer.hidden = true;
@@ -334,7 +327,6 @@ categoryTabs.forEach((tab) => {
     renderCatalog();
   });
 });
-cartButton.addEventListener('click', openCart);
 cartOverlay.addEventListener('click', closeCart);
 checkoutButton.addEventListener('click', goToCheckout);
 document.querySelectorAll<HTMLElement>('[data-close-cart]').forEach((element) => element.addEventListener('click', closeCart));

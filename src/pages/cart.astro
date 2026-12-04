@@ -1,0 +1,97 @@
+---
+import '../styles/global.css';
+
+const apiBase = import.meta.env.PUBLIC_SCALEV_API_BASE || 'https://api.scalev.com';
+const storeId = import.meta.env.PUBLIC_SCALEV_STORE_ID || 'store_f3UzvGjBWAlzmqgnRKYbZWnE';
+const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#171412" />
+    <meta name="description" content="Keranjang belanja Arrijal Perfume." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Keranjang Kamu — Arrijal Perfume</title>
+  </head>
+  <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
+    <a class="skip-link" href="#cart-content">Lewati ke keranjang</a>
+
+    <div class="cart-promo-bar" role="note">
+      <span>ARRIJAL PERFUME</span>
+      <i aria-hidden="true"></i>
+      <span>Harga dan varian mengikuti katalog live Scalev</span>
+    </div>
+
+    <header class="site-header cart-page-header">
+      <div class="shell cart-header-inner">
+        <a class="button button-ghost cart-back-link" href="/">← <span>Kembali</span></a>
+        <a class="brand cart-brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
+        <div class="cart-header-actions">
+          <a class="cart-search-link" href="/#katalog" aria-label="Cari parfum">⌕</a>
+          <a class="cart-header-icon" href="/cart/" aria-label="Keranjang aktif">
+            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
+              <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
+              <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="cart-badge" id="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="standalone-main cart-page-main" id="cart-content">
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Katalog</a><span aria-hidden="true">/</span><span>Keranjang</span></nav>
+        <div class="cart-page-heading">
+          <span class="eyebrow">Keranjang Arrijal</span>
+          <h1>Keranjang Kamu</h1>
+          <p>Cek parfum, ukuran, dan jumlahnya sekali lagi, biar pesanan datang sesuai pilihanmu.</p>
+        </div>
+
+        <div class="cart-page-status" id="cart-status" role="status" aria-live="polite">Memuat keranjang…</div>
+
+        <div class="cart-page-layout">
+          <section class="cart-items-panel" aria-labelledby="cart-items-title">
+            <div class="cart-panel-heading">
+              <div>
+                <span class="eyebrow">Produk pilihanmu</span>
+                <h2 id="cart-items-title">Item di keranjang</h2>
+              </div>
+              <span class="cart-item-count" id="cart-item-count">0 item</span>
+            </div>
+            <div class="cart-page-items" id="cart-items"></div>
+            <div class="cart-empty-page" id="cart-empty" hidden>
+              <div class="cart-empty-mark" aria-hidden="true">＋</div>
+              <h2>Keranjang masih kosong</h2>
+              <p>Pilih aroma yang ingin kamu bawa hari ini dari koleksi Arrijal.</p>
+              <a class="button button-dark" href="/#katalog">Lihat koleksi parfum</a>
+            </div>
+          </section>
+
+          <aside class="cart-summary-panel" aria-labelledby="cart-summary-title">
+            <span class="eyebrow">Ringkasan pesanan</span>
+            <h2 id="cart-summary-title">Pesanan Kamu</h2>
+            <div class="cart-summary-total"><span>Total</span><strong id="cart-total">Rp0</strong></div>
+            <div class="cart-live-strip" id="cart-live-strip">
+              <span>Harga & varian live</span>
+              <strong>Scalev</strong>
+            </div>
+            <button class="button button-dark cart-checkout-button" id="cart-checkout" type="button" disabled>Checkout <span aria-hidden="true">→</span></button>
+            <a class="button button-outline cart-continue-button" href="/">Tambah Parfum Lainnya</a>
+            <p class="cart-summary-note">Ongkir, biaya layanan, dan metode pembayaran dihitung Scalev setelah alamat dipilih di checkout.</p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 Arrijal Perfume</span><span>Harga dan ketersediaan dapat berubah.</span></div></div></footer>
+
+    <script>
+      import '../scripts/cart';
+    </script>
+  </body>
+</html>

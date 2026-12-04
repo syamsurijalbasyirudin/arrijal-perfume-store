@@ -77,6 +77,7 @@ Origin `https://store.arrijalperfume.com` sudah terdaftar aktif di Scalev Storef
 - detail produk dan pilihan varian;
 - keranjang lokal di browser;
 - halaman detail produk standalone di `/product?slug=...`;
+- halaman keranjang standalone di `/cart/` dengan pilihan varian, quantity, hapus item, dan ringkasan total;
 - halaman checkout standalone di `/checkout`;
 - formulir lokasi dan checkout;
 - pencarian lokasi melalui Storefront API;
