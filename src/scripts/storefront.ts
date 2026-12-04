@@ -1,4 +1,4 @@
-import { fallbackCatalog, formatIDR, type CatalogProduct, type CatalogVariant } from '../data/catalog';
+import { fallbackCatalog, formatIDR, type CatalogProduct } from '../data/catalog';
 import {
   cartAmount,
   cartQuantity,
@@ -8,7 +8,6 @@ import {
   loadLiveCatalog,
   runtimeConfig,
   saveCart,
-  selectedVariant,
   StorefrontClient,
   syncCartWithCatalog,
   type CartLine
@@ -28,6 +27,7 @@ const catalogEmpty = byId<HTMLParagraphElement>('catalog-empty');
 const catalogSearch = byId<HTMLInputElement>('catalog-search');
 const catalogFilter = byId<HTMLSelectElement>('catalog-filter');
 const catalogCount = byId<HTMLElement>('catalog-count');
+const categoryTabs = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-size-filter]'));
 const dataStatus = byId<HTMLElement>('data-status');
 const cartButton = byId<HTMLButtonElement>('cart-button');
 const cartCount = byId<HTMLElement>('cart-count');
@@ -110,58 +110,23 @@ function createProductCard(product: CatalogProduct, preferredSize = ''): HTMLEle
   description.className = 'product-description';
   description.textContent = product.description;
 
-  const actions = document.createElement('div');
-  actions.className = 'product-actions';
-  const select = document.createElement('select');
-  select.className = 'variant-select';
-  select.setAttribute('aria-label', `Pilih varian ${product.name}`);
-  product.variants.forEach((variant) => {
-    const option = document.createElement('option');
-    option.value = String(variant.id);
-    option.textContent = `${variant.optionLabel} — ${formatIDR(variant.price)}`;
-    option.selected = variant.id === initialVariant?.id;
-    select.append(option);
-  });
-  select.addEventListener('change', () => {
-    const variant = selectedVariant(product, select.value);
-    if (variant) image.src = imageUrl(variant.image || product.images[0]);
-  });
+  const meta = document.createElement('div');
+  meta.className = 'product-card-meta';
+  const options = document.createElement('span');
+  options.className = 'product-option-summary';
+  options.textContent = product.variants.map((variant) => variant.optionLabel).join(' · ');
+  const price = document.createElement('strong');
+  price.className = 'product-card-price';
+  price.textContent = `Mulai ${formatIDR(initialVariant?.price || 0)}`;
+  meta.append(options, price);
 
-  const buttons = document.createElement('div');
-  buttons.className = 'card-buttons';
   const detailLink = document.createElement('a');
-  detailLink.className = 'button button-outline';
+  detailLink.className = 'card-detail-link';
   detailLink.href = link;
-  detailLink.textContent = 'Lihat detail';
-  const addButton = createButton('Tambah', 'button-dark', () => addToCart(product, selectedVariant(product, select.value)));
-  addButton.disabled = !product.variants.length;
-  buttons.append(detailLink, addButton);
-  actions.append(select, buttons);
-  content.append(tag, title, description, actions);
+  detailLink.textContent = 'Lihat detail →';
+  content.append(tag, title, description, meta, detailLink);
   article.append(mediaLink, content);
   return article;
-}
-
-function addToCart(product: CatalogProduct, variant: CatalogVariant | null): void {
-  if (!variant) return;
-  const key = `${product.id}-${variant.id}`;
-  const existing = cart.find((line) => line.key === key);
-  if (existing) existing.quantity += 1;
-  else {
-    cart.push({
-      key,
-      productId: product.id,
-      variantId: variant.id,
-      productName: product.name,
-      variantLabel: variant.optionLabel,
-      price: variant.price,
-      image: imageUrl(variant.image || product.images[0]),
-      quantity: 1
-    });
-  }
-  saveCart(cart);
-  renderCart();
-  openCart();
 }
 
 function renderCart(): void {
@@ -264,6 +229,18 @@ async function hydrateLiveCatalog(): Promise<void> {
 
 catalogSearch.addEventListener('input', renderCatalog);
 catalogFilter.addEventListener('change', renderCatalog);
+categoryTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    const value = tab.dataset.sizeFilter || '';
+    catalogFilter.value = value;
+    categoryTabs.forEach((item) => {
+      const active = item === tab;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    renderCatalog();
+  });
+});
 cartButton.addEventListener('click', openCart);
 cartOverlay.addEventListener('click', closeCart);
 checkoutButton.addEventListener('click', goToCheckout);

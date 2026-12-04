@@ -16,82 +16,70 @@ const storyImage = featuredProduct.images[1] || featuredImage;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="theme-color" content="#171412" />
-    <meta name="description" content="Arrijal Perfume — pilih parfum berkarakter hangat dan lembut dari katalog resmi Arrijal Perfume." />
+    <meta name="description" content="Koleksi parfum Arrijal Perfume dengan harga live dari Scalev." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Arrijal Perfume — Wewangian Berkarakter</title>
+    <title>Arrijal Perfume — Koleksi Parfum</title>
   </head>
   <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
     <a class="skip-link" href="#katalog">Lewati ke katalog</a>
 
-    <header class="site-header">
-      <div class="shell header-inner">
+    <header class="site-header home-site-header">
+      <div class="shell home-header-inner">
         <a class="brand" href="/" aria-label="Arrijal Perfume">
           <strong>ARRIJAL</strong>
           <span>PARFUM</span>
         </a>
-        <nav class="site-nav" aria-label="Navigasi utama">
-          <a href="#katalog">Katalog</a>
-          <a href="#cerita">Tentang</a>
-          <a href="#catatan">Catatan</a>
-        </nav>
+        <div class="home-search">
+          <label class="visually-hidden" for="catalog-search">Cari parfum</label>
+          <input id="catalog-search" type="search" placeholder="Cari parfum yang ingin kamu pakai" autocomplete="off" />
+          <span aria-hidden="true">⌕</span>
+        </div>
         <div class="header-actions">
-          <button class="button button-ghost" id="cart-button" type="button" aria-label="Buka keranjang">
-            Keranjang <span class="cart-badge" id="cart-count">0</span>
+          <button class="cart-icon-button" id="cart-button" type="button" aria-label="Buka keranjang">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
+              <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
+              <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="cart-badge" id="cart-count">0</span>
           </button>
-          <a class="button button-dark" href="#katalog">Belanja</a>
         </div>
       </div>
+      <nav class="category-nav" aria-label="Filter katalog">
+        <div class="shell category-nav-inner">
+          <button class="category-tab is-active" type="button" data-size-filter="" aria-pressed="true">Semua</button>
+          <button class="category-tab" type="button" data-size-filter="30 ml" aria-pressed="false">30 ml</button>
+          <button class="category-tab" type="button" data-size-filter="50 ml" aria-pressed="false">50 ml</button>
+          <button class="category-tab" type="button" data-size-filter="100 ml" aria-pressed="false">100 ml</button>
+          <span class="category-nav-note">Pilih ukuran yang tersedia</span>
+          <select id="catalog-filter" hidden aria-hidden="true" tabindex="-1">
+            <option value="">Semua ukuran</option>
+            <option value="30 ml">30 ml</option>
+            <option value="50 ml">50 ml</option>
+            <option value="100 ml">100 ml</option>
+          </select>
+        </div>
+      </nav>
     </header>
 
     <main id="top">
-      <section class="hero">
-        <div class="shell hero-inner">
-          <div class="hero-copy">
+      <section class="home-intro">
+        <div class="shell home-intro-inner">
+          <div>
             <span class="eyebrow">Arrijal Perfume</span>
-            <h1>Temukan aroma yang terasa <em>seperti Anda.</em></h1>
-            <p>Jelajahi seluruh koleksi parfum Arrijal dengan karakter hangat dan lembut untuk menemani momen ibadah, perjalanan, dan keseharian.</p>
-            <div class="hero-actions">
-              <a class="button button-gold" href="#katalog">Lihat katalog</a>
-              <a class="button button-outline" href="#cerita">Kenali Arrijal</a>
-            </div>
-            <p class="hero-note">Katalog live mengikuti Scalev ketika origin toko sudah terdaftar; harga mengikuti harga live per produk dan varian.</p>
-          </div>
-          <div class="hero-art" aria-label="Visual parfum Arrijal">
-            <img src={featuredImage} alt={featuredProduct.name} />
-            <div class="hero-seal">Arrijal<br />Perfume</div>
-          </div>
-        </div>
-      </section>
-
-      <section class="proof-strip" aria-label="Keunggulan toko">
-        <div class="shell proof-grid">
-          <div class="proof-item"><strong>Koleksi terkurasi</strong><span>Pilih parfum sesuai karakter dan momen Anda.</span></div>
-          <div class="proof-item"><strong>Harga live Scalev</strong><span>Harga mengikuti produk dan varian yang terhubung ke store Scalev.</span></div>
-          <div class="proof-item"><strong>Checkout terarah</strong><span>Isi data, pilih pengiriman, lalu lanjut ke pembayaran Scalev.</span></div>
-        </div>
-      </section>
-
-      <section class="section catalog-section" id="katalog">
-        <div class="shell">
-          <div class="section-heading">
-            <span class="eyebrow">Koleksi Arrijal</span>
-            <h2>Parfum untuk momen yang ingin Anda ingat.</h2>
-            <p>Foto atau nama produk membuka halaman detail sendiri. Gunakan pencarian dan filter ukuran untuk menemukan aroma yang sesuai.</p>
+            <h1>Pilih aroma yang ingin kamu bawa hari ini.</h1>
+            <p>Temukan parfum Arrijal berdasarkan ukuran dan karakter yang paling cocok untukmu.</p>
           </div>
           <div class="catalog-status" id="data-status" role="status" aria-live="polite">Menampilkan katalog terverifikasi…</div>
-          <div class="catalog-toolbar">
-            <div class="search-box">
-              <label for="catalog-search">Cari parfum</label>
-              <input id="catalog-search" type="search" placeholder="Contoh: kasturi" autocomplete="off" />
-            </div>
-            <div class="filter-box">
-              <label for="catalog-filter">Filter ukuran</label>
-              <select id="catalog-filter">
-                <option value="">Semua ukuran</option>
-                <option value="30 ml">30 ml</option>
-                <option value="50 ml">50 ml</option>
-                <option value="100 ml">100 ml</option>
-              </select>
+        </div>
+      </section>
+
+      <section class="catalog-section home-catalog" id="katalog">
+        <div class="shell">
+          <div class="catalog-heading-row">
+            <div>
+              <span class="eyebrow">Koleksi Arrijal</span>
+              <h2>Semua parfum</h2>
             </div>
             <span class="catalog-count" id="catalog-count">{fallbackCatalog.length} produk (preview)</span>
           </div>
@@ -99,6 +87,7 @@ const storyImage = featuredProduct.images[1] || featuredImage;
             {fallbackCatalog.map((product) => {
               const firstVariant = product.variants[0];
               const detailUrl = `/product?slug=${encodeURIComponent(product.slug)}`;
+              const options = product.variants.map((variant) => variant.optionLabel).join(' · ');
               return (
                 <article class="product-card" data-product-card data-product-id={product.id}>
                   <a class="product-media-link" href={detailUrl} aria-label={`Lihat detail ${product.name}`}>
@@ -110,19 +99,11 @@ const storyImage = featuredProduct.images[1] || featuredImage;
                     <span class="product-tag">Arrijal Perfume</span>
                     <h3><a class="product-title-link" href={detailUrl}>{product.name}</a></h3>
                     <p class="product-description">{product.description}</p>
-                    <div class="product-actions">
-                      <select class="variant-select" aria-label={`Pilih varian ${product.name}`}>
-                        {product.variants.map((variant) => (
-                          <option value={variant.id} data-price={variant.price} data-image={variant.image || product.images[0]}>
-                            {variant.optionLabel} — {formatIDR(variant.price)}
-                          </option>
-                        ))}
-                      </select>
-                      <div class="card-buttons">
-                        <a class="button button-outline" href={detailUrl}>Lihat detail</a>
-                        <button class="button button-dark" type="button" data-add-button>Tambah</button>
-                      </div>
+                    <div class="product-card-meta">
+                      <span class="product-option-summary">{options}</span>
+                      <strong class="product-card-price">Mulai {formatIDR(firstVariant?.price || 0)}</strong>
                     </div>
+                    <a class="card-detail-link" href={detailUrl}>Lihat detail <span aria-hidden="true">→</span></a>
                   </div>
                 </article>
               );
@@ -138,11 +119,11 @@ const storyImage = featuredProduct.images[1] || featuredImage;
           <div class="about-copy">
             <span class="eyebrow">Tentang Arrijal</span>
             <h2>Wangi yang menemani, bukan mendominasi.</h2>
-            <p>Arrijal Perfume menghadirkan pilihan wewangian yang mudah dikenakan dan nyaman menjadi bagian dari rutinitas. Pilih ukuran dan varian yang paling sesuai melalui katalog.</p>
+            <p>Arrijal Perfume menghadirkan pilihan wewangian yang mudah dikenakan dan nyaman menjadi bagian dari rutinitas.</p>
             <div class="about-list">
-              <div><b>01</b><span><strong>Data produk terhubung</strong> Katalog dapat diperbarui dari Scalev tanpa menulis ulang kartu produk.</span></div>
+              <div><b>01</b><span><strong>Harga live</strong> Harga mengikuti produk dan varian yang terhubung ke Scalev.</span></div>
               <div><b>02</b><span><strong>Detail yang jelas</strong> Setiap foto dan nama produk memiliki halaman detail sendiri.</span></div>
-              <div><b>03</b><span><strong>Dibuat untuk semua layar</strong> Tampilan dirancang nyaman di ponsel, tablet, dan desktop.</span></div>
+              <div><b>03</b><span><strong>Checkout terarah</strong> Pilih alamat, kurir, dan pembayaran dalam satu halaman.</span></div>
             </div>
           </div>
         </div>
@@ -151,8 +132,8 @@ const storyImage = featuredProduct.images[1] || featuredImage;
       <section class="section catalog-section" id="catatan">
         <div class="shell section-heading">
           <span class="eyebrow">Catatan pembelian</span>
-          <h2>Harga dan ketersediaan mengikuti store.</h2>
-          <p>Tambahkan produk ke keranjang, buka halaman checkout khusus, isi alamat, pilih kurir dan metode pembayaran, lalu periksa ringkasan sebelum diteruskan ke Scalev.</p>
+          <h2>Pilih ukuran, lalu lanjut ke detail.</h2>
+          <p>Harga dan ketersediaan mengikuti katalog live. Ongkir dan biaya lain dihitung Scalev setelah alamat dipilih di checkout.</p>
         </div>
       </section>
     </main>
