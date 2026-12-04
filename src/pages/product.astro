@@ -61,14 +61,16 @@ const fallbackProduct = fallbackCatalog[0];
             <p class="product-detail-description" id="product-lede">{fallbackProduct.description}</p>
 
             <div class="product-price-panel">
-              <span class="price-label">Harga</span>
+              <div class="price-panel-heading">
+                <span class="price-label">Harga</span>
+                <span class="price-note">Harga live dari Scalev</span>
+              </div>
               <strong class="price-main" id="product-price">Pilih ukuran</strong>
-              <span class="price-note">Harga live dari Scalev</span>
             </div>
 
             <div class="detail-form">
-              <label for="product-variant">Ukuran</label>
-              <select id="product-variant" class="variant-select" aria-label="Pilih ukuran produk"></select>
+              <span class="detail-option-label">Ukuran</span>
+              <div class="variant-options" id="product-variant-options" role="listbox" aria-label="Pilih ukuran produk"></div>
             </div>
 
             <div class="quantity-row">
@@ -85,32 +87,36 @@ const fallbackProduct = fallbackCatalog[0];
               <a class="button button-outline" id="product-view-cart" href="/cart/">Lihat Keranjang</a>
             </div>
             <p class="detail-selection-status" id="product-selection-status" role="status" aria-live="polite"></p>
+
+            <div class="product-detail-info">
+              <div class="description-copy">
+                <h2 id="description-title">Deskripsi</h2>
+                <p id="product-description">{fallbackProduct.description}</p>
+              </div>
+              <dl class="product-facts">
+                <div><dt>Ukuran tersedia</dt><dd id="product-sizes">—</dd></div>
+                <div><dt>Sumber harga</dt><dd>Scalev Storefront</dd></div>
+                <div><dt>Pengiriman</dt><dd>Dihitung saat checkout</dd></div>
+              </dl>
+            </div>
           </div>
         </section>
 
-        <section class="product-description-section" aria-labelledby="description-title">
-          <div class="description-copy">
-            <span class="eyebrow">Tentang produk</span>
-            <h2 id="description-title">Deskripsi</h2>
-            <p id="product-description">{fallbackProduct.description}</p>
-          </div>
-          <dl class="product-facts">
-            <div><dt>Ukuran tersedia</dt><dd id="product-sizes">—</dd></div>
-            <div><dt>Sumber harga</dt><dd>Scalev Storefront</dd></div>
-            <div><dt>Pengiriman</dt><dd>Dihitung saat checkout</dd></div>
-          </dl>
-        </section>
-
-        <section class="related-section" aria-labelledby="related-title">
-          <div class="section-heading related-heading">
-            <span class="eyebrow">Pilihan lain</span>
-            <h2 id="related-title">Produk lainnya</h2>
-            <p>Kalau produk ini belum pas, lihat pilihan lain dari Arrijal Perfume.</p>
-          </div>
-          <div class="related-grid" id="related-products"></div>
-          <p class="empty-state" id="related-empty">Memuat produk lainnya…</p>
-        </section>
       </div>
+
+      <section class="other-products-section" aria-labelledby="other-products-title">
+        <div class="shell">
+          <div class="other-products-heading">
+            <div>
+              <span class="eyebrow">Koleksi Arrijal</span>
+              <h2 id="other-products-title">Produk lainnya</h2>
+            </div>
+            <a class="other-products-link" href="/#katalog">Lihat semua <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="other-products-grid" id="other-products"></div>
+          <p class="empty-state other-products-empty" id="other-products-empty">Memuat produk lainnya…</p>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 Arrijal Perfume</span><span>Harga dan ketersediaan dapat berubah.</span></div></div></footer>

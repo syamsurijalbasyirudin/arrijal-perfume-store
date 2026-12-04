@@ -22,6 +22,7 @@ let product: CatalogProduct | null = fallbackCatalog.find((item) => item.slug ==
 let catalog: CatalogProduct[] = [...fallbackCatalog];
 let cart: CartLine[] = loadCart();
 let quantity = 1;
+let selectedVariantId: string | undefined;
 
 const productStatus = byId<HTMLElement>('product-status');
 const productImage = byId<HTMLImageElement>('product-image');
@@ -31,15 +32,15 @@ const productLede = byId<HTMLElement>('product-lede');
 const productDescription = byId<HTMLElement>('product-description');
 const productSizes = byId<HTMLElement>('product-sizes');
 const productPrice = byId<HTMLElement>('product-price');
-const productVariant = byId<HTMLSelectElement>('product-variant');
+const productVariantOptions = byId<HTMLDivElement>('product-variant-options');
 const productAdd = byId<HTMLButtonElement>('product-add');
 const productMinus = byId<HTMLButtonElement>('product-minus');
 const productPlus = byId<HTMLButtonElement>('product-plus');
 const productQuantity = byId<HTMLOutputElement>('product-quantity');
 const selectionStatus = byId<HTMLElement>('product-selection-status');
 const breadcrumbProduct = byId<HTMLElement>('breadcrumb-product');
-const relatedProducts = byId<HTMLDivElement>('related-products');
-const relatedEmpty = byId<HTMLElement>('related-empty');
+const otherProducts = byId<HTMLDivElement>('other-products');
+const otherProductsEmpty = byId<HTMLElement>('other-products-empty');
 const cartCount = byId<HTMLElement>('cart-count');
 const cartOverlay = byId<HTMLDivElement>('cart-overlay');
 const cartDrawer = byId<HTMLElement>('cart-drawer');
@@ -78,12 +79,23 @@ function renderProduct(): void {
   productTitle.textContent = product.name;
   productLede.textContent = product.description;
   productDescription.textContent = product.description;
-  productVariant.replaceChildren();
+  const availableVariantIds = product.variants.map((variant) => String(variant.id));
+  if (!selectedVariantId || !availableVariantIds.includes(selectedVariantId)) {
+    selectedVariantId = availableVariantIds[0];
+  }
+  productVariantOptions.replaceChildren();
   product.variants.forEach((variant) => {
-    const option = document.createElement('option');
-    option.value = String(variant.id);
-    option.textContent = `${variant.optionLabel} — ${formatIDR(variant.price)}`;
-    productVariant.append(option);
+    const option = document.createElement('button');
+    option.type = 'button';
+    option.className = `variant-option${String(variant.id) === selectedVariantId ? ' selected' : ''}`;
+    option.setAttribute('role', 'option');
+    option.setAttribute('aria-selected', String(String(variant.id) === selectedVariantId));
+    option.textContent = variant.optionLabel;
+    option.addEventListener('click', () => {
+      selectedVariantId = String(variant.id);
+      updateSelection();
+    });
+    productVariantOptions.append(option);
   });
   productSizes.textContent = product.variants.map((variant) => variant.optionLabel).join(' · ') || 'Belum tersedia';
   productAdd.disabled = product.variants.length === 0;
@@ -127,7 +139,12 @@ function renderGallery(): void {
 
 function updateSelection(): void {
   if (!product) return;
-  const variant = selectedVariant(product, productVariant.value);
+  const variant = selectedVariant(product, selectedVariantId);
+  productVariantOptions.querySelectorAll<HTMLButtonElement>('.variant-option').forEach((option) => {
+    const selected = option.textContent === variant?.optionLabel;
+    option.classList.toggle('selected', selected);
+    option.setAttribute('aria-selected', String(selected));
+  });
   if (!variant) {
     productPrice.textContent = 'Varian belum tersedia';
     productAdd.disabled = true;
@@ -145,7 +162,7 @@ function updateQuantity(next: number): void {
 
 function addSelectedToCart(): void {
   if (!product) return;
-  const variant = selectedVariant(product, productVariant.value);
+  const variant = selectedVariant(product, selectedVariantId);
   if (!variant) return;
   const key = `${product.id}-${variant.id}`;
   const existing = cart.find((line) => line.key === key);
@@ -169,17 +186,17 @@ function addSelectedToCart(): void {
   window.location.assign('/cart/');
 }
 
-function renderRelated(): void {
+function renderOtherProducts(): void {
   if (!product) return;
-  const related = catalog.filter((item) => item.slug !== product!.slug).slice(0, 4);
-  relatedProducts.replaceChildren();
-  relatedEmpty.hidden = related.length > 0;
-  related.forEach((item) => {
+  const products = catalog.filter((item) => item.slug !== product!.slug).slice(0, 4);
+  otherProducts.replaceChildren();
+  otherProductsEmpty.hidden = products.length > 0;
+  products.forEach((item) => {
     const card = document.createElement('article');
-    card.className = 'related-card';
+    card.className = 'other-product-card';
     const link = document.createElement('a');
     link.href = productUrl(item);
-    link.className = 'related-image-link';
+    link.className = 'other-product-image-link';
     link.setAttribute('aria-label', `Lihat detail ${item.name}`);
     const image = document.createElement('img');
     image.src = imageUrl(item.images[0]);
@@ -187,7 +204,10 @@ function renderRelated(): void {
     image.loading = 'lazy';
     link.append(image);
     const content = document.createElement('div');
-    content.className = 'related-card-body';
+    content.className = 'other-product-card-body';
+    const tag = document.createElement('span');
+    tag.className = 'other-product-meta';
+    tag.textContent = 'Arrijal Perfume';
     const title = document.createElement('h3');
     const titleLink = document.createElement('a');
     titleLink.href = productUrl(item);
@@ -195,10 +215,11 @@ function renderRelated(): void {
     title.append(titleLink);
     const variant = item.variants[0];
     const price = document.createElement('p');
+    price.className = 'other-product-detail';
     price.textContent = variant ? `${variant.optionLabel} · ${formatIDR(variant.price)}` : 'Lihat detail';
-    content.append(title, price);
+    content.append(tag, title, price);
     card.append(link, content);
-    relatedProducts.append(card);
+    otherProducts.append(card);
   });
 }
 
@@ -271,17 +292,20 @@ async function loadProduct(): Promise<void> {
     const liveProduct = await loadLiveProduct(client, slug);
     const [pricedProduct] = await applyLivePricing(client, [liveProduct]);
     product = pricedProduct;
-    catalog = [product];
+    catalog = [
+      ...catalog.filter((item) => item.slug !== product!.slug),
+      product
+    ];
     renderProduct();
-    renderRelated();
+    renderOtherProducts();
     setStatus('Detail produk live Scalev berhasil dimuat.');
-    void loadRelatedProducts();
+    void loadOtherProducts();
   } catch (error) {
     if (product && product.slug === slug) {
       renderProduct();
-      renderRelated();
+      renderOtherProducts();
       setStatus(`Detail live belum tersedia; menampilkan data preview (${errorMessage(error)}).`, 'error');
-      void loadRelatedProducts();
+      void loadOtherProducts();
     } else {
       setStatus(`Detail produk gagal dimuat: ${errorMessage(error)}`, 'error');
       productAdd.disabled = true;
@@ -289,17 +313,16 @@ async function loadProduct(): Promise<void> {
   }
 }
 
-async function loadRelatedProducts(): Promise<void> {
+async function loadOtherProducts(): Promise<void> {
   try {
     const result = await loadLiveCatalog(client);
     catalog = result.catalog;
-    renderRelated();
+    renderOtherProducts();
   } catch {
-    // The current product remains usable if related products cannot be loaded.
+    // The current product remains usable if other products cannot be loaded.
   }
 }
 
-productVariant.addEventListener('change', updateSelection);
 productMinus.addEventListener('click', () => updateQuantity(quantity - 1));
 productPlus.addEventListener('click', () => updateQuantity(quantity + 1));
 productAdd.addEventListener('click', addSelectedToCart);
@@ -311,5 +334,5 @@ document.addEventListener('keydown', (event) => {
 
 renderCart();
 renderProduct();
-renderRelated();
+renderOtherProducts();
 void loadProduct();
