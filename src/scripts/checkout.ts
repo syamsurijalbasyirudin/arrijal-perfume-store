@@ -1,6 +1,7 @@
 import { formatIDR, fallbackCatalog, type CatalogProduct } from '../data/catalog';
 import {
   checkoutItems,
+  cartQuantity,
   errorMessage,
   loadCart,
   loadLiveCatalog,
@@ -36,6 +37,7 @@ const checkoutLiveWarning = byId<HTMLElement>('checkout-live-warning');
 const checkoutStatus = byId<HTMLElement>('checkout-status');
 const checkoutCartLines = byId<HTMLDivElement>('checkout-cart-lines');
 const checkoutSubtotal = byId<HTMLElement>('checkout-subtotal');
+const cartCount = byId<HTMLElement>('cart-count');
 const paymentMethodSelect = byId<HTMLSelectElement>('payment-method');
 const locationSearch = byId<HTMLInputElement>('location-search');
 const locationResults = byId<HTMLDivElement>('location-results');
@@ -73,6 +75,7 @@ function updateLiveWarning(): void {
 
 function renderOrder(): void {
   checkoutCartLines.replaceChildren();
+  cartCount.textContent = String(cartQuantity(cart));
   if (!cart.length) {
     const empty = document.createElement('p');
     empty.className = 'cart-empty';
