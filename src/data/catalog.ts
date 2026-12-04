@@ -46,9 +46,9 @@ function variants(
 }
 
 /**
- * Verified Scalev fallback snapshot for every product currently attached to
- * the Arrijal Perfume store. Live Storefront API data remains the source of
- * truth whenever the browser can reach the registered production origin.
+ * Verified Scalev fallback snapshot for the products audited before the
+ * browser catalog was wired. Live Storefront API detail responses remain the
+ * source of truth and enrich every product returned by /public/items.
  */
 export const fallbackCatalog: CatalogProduct[] = [
   {

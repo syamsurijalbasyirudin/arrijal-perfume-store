@@ -527,6 +527,31 @@ function normalizeCatalog(payload: unknown): CatalogProduct[] {
   return [...products.values()];
 }
 
+async function loadLiveProductDetails(rawItems: unknown[]): Promise<CatalogProduct[]> {
+  const summaryProducts = normalizeCatalog(rawItems);
+  if (!summaryProducts.length) return [];
+
+  const detailedProducts: CatalogProduct[] = [];
+  const failures: string[] = [];
+  for (const summary of summaryProducts) {
+    try {
+      const { data } = await storefrontFetch<unknown>(`/public/products/${encodeURIComponent(summary.slug)}`);
+      const detail = normalizeProduct(data);
+      if (!detail || detail.id !== summary.id || !detail.variants.length) {
+        throw new Error('detail produk tidak memiliki varian lengkap');
+      }
+      detailedProducts.push(mergeNormalizedProduct(summary, detail));
+    } catch (error) {
+      failures.push(`${summary.name}: ${errorMessage(error)}`);
+    }
+  }
+
+  if (failures.length) {
+    throw new Error(`Detail ${failures.length} produk gagal dimuat.`);
+  }
+  return detailedProducts;
+}
+
 function collectPricingEntries(
   value: unknown,
   entries = new Map<number, number>(),
@@ -589,8 +614,10 @@ async function applyLivePricing(): Promise<void> {
   for (const query of queries) {
     try {
       const { data } = await storefrontFetch<unknown>(`/public/variants/pricing?${query}`);
-      prices = collectPricingEntries(data);
-      if (prices.size) break;
+      const candidate = collectPricingEntries(data);
+      candidate.forEach((price, id) => prices.set(id, price));
+      const complete = variantIds.every((id) => prices.has(id));
+      if (complete) break;
     } catch (error) {
       lastError = error;
     }
@@ -647,7 +674,7 @@ async function loadLiveCatalog(): Promise<void> {
       nextCursor = next;
       page += 1;
     }
-    const live = normalizeCatalog(rawItems);
+    const live = await loadLiveProductDetails(rawItems);
     liveProductCount = live.length;
     if (!live.length) throw new Error('Katalog live kosong atau bentuk respons belum dikenali.');
     catalog = live;

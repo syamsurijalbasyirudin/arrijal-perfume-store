@@ -44,7 +44,7 @@ PUBLIC_SCALEV_STOREFRONT_API_KEY=sfpk_...
 
 Store ID di atas adalah public runtime Store ID untuk store **Arrijal Perfume**. Jangan mengganti dengan numeric business store ID.
 
-Jika API key belum diisi, website tetap menampilkan fallback snapshot yang sudah diverifikasi. Status pada halaman akan menyebut bahwa data yang tampil adalah fallback, bukan berpura-pura live.
+Jika API key belum diisi, website tetap menampilkan fallback snapshot empat produk yang sudah diverifikasi. Status pada halaman akan menyebut bahwa data yang tampil adalah fallback, bukan berpura-pura live. Saat API live tersedia, halaman membaca semua item, mengambil detail setiap produk beserta variannya, lalu memverifikasi harga live sebelum checkout dibuka.
 
 ## Cloudflare Pages
 
