@@ -1,0 +1,86 @@
+---
+import { fallbackCatalog } from '../data/catalog';
+import '../styles/global.css';
+
+const apiBase = import.meta.env.PUBLIC_SCALEV_API_BASE || 'https://api.scalev.com';
+const storeId = import.meta.env.PUBLIC_SCALEV_STORE_ID || 'store_f3UzvGjBWAlzmqgnRKYbZWnE';
+const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
+const fallbackProduct = fallbackCatalog[0];
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#171412" />
+    <meta name="description" content="Detail produk Arrijal Perfume." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Detail Produk — Arrijal Perfume</title>
+  </head>
+  <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <a href="/">Katalog</a>
+          <a href="/#cerita">Tentang</a>
+          <a href="/#catatan">Catatan</a>
+        </nav>
+        <div class="header-actions">
+          <a class="button button-ghost" href="/">Kembali ke katalog</a>
+          <button class="button button-dark" id="cart-button" type="button" aria-label="Buka keranjang">
+            Keranjang <span class="cart-badge" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="section standalone-main">
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Katalog</a><span aria-hidden="true">/</span><span id="breadcrumb-product">Detail produk</span></nav>
+        <div class="page-status" id="product-status" role="status" aria-live="polite">Memuat detail produk live…</div>
+        <section class="product-detail-layout" id="product-detail" aria-labelledby="product-title">
+          <div class="product-detail-gallery">
+            <div class="product-main-image-frame"><img id="product-image" src={fallbackProduct.images[0]} alt={fallbackProduct.name} /></div>
+            <div class="product-thumbs" id="product-thumbs" aria-label="Galeri foto produk"></div>
+          </div>
+          <div class="product-detail-copy">
+            <span class="eyebrow">Arrijal Perfume</span>
+            <h1 id="product-title">{fallbackProduct.name}</h1>
+            <p class="product-detail-description" id="product-description">{fallbackProduct.description}</p>
+            <div class="detail-price" id="product-price">Pilih ukuran</div>
+            <div class="detail-form">
+              <label for="product-variant">Pilih ukuran</label>
+              <select id="product-variant" class="variant-select" aria-label="Pilih ukuran produk"></select>
+            </div>
+            <div class="detail-actions">
+              <button class="button button-dark" id="product-add" type="button">Tambah ke keranjang</button>
+              <a class="button button-outline" href="/checkout">Buka halaman checkout</a>
+            </div>
+            <p class="detail-selection-status" id="product-selection-status" role="status" aria-live="polite"></p>
+            <div class="detail-note"><strong>Harga live Scalev</strong><span>Harga dan ketersediaan mengikuti varian yang terhubung ke store.</span></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 Arrijal Perfume</span><span>Harga dan ketersediaan dapat berubah.</span></div></div></footer>
+
+    <div class="overlay" id="cart-overlay" hidden></div>
+    <aside class="drawer" id="cart-drawer" aria-labelledby="cart-title" hidden>
+      <div class="panel-header"><h2 id="cart-title">Keranjang</h2><button class="icon-button" type="button" data-close-cart aria-label="Tutup keranjang">×</button></div>
+      <div class="cart-lines" id="cart-lines"></div>
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div>
+        <div class="summary-row total"><span>Total sementara</span><strong id="cart-total">Rp0</strong></div>
+        <a class="button button-dark" id="checkout-button" href="/checkout">Lanjut ke halaman checkout</a>
+        <p class="panel-note">Biaya kirim dan biaya lain dihitung Scalev setelah alamat dan metode pembayaran dipilih.</p>
+      </div>
+    </aside>
+
+    <script>
+      import '../scripts/product';
+    </script>
+  </body>
+</html>

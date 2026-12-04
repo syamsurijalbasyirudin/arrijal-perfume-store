@@ -1,0 +1,88 @@
+---
+import '../styles/global.css';
+
+const apiBase = import.meta.env.PUBLIC_SCALEV_API_BASE || 'https://api.scalev.com';
+const storeId = import.meta.env.PUBLIC_SCALEV_STORE_ID || 'store_f3UzvGjBWAlzmqgnRKYbZWnE';
+const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#171412" />
+    <meta name="description" content="Checkout Arrijal Perfume melalui Scalev." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Checkout — Arrijal Perfume</title>
+  </head>
+  <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
+        <div class="header-actions"><a class="button button-ghost" href="/">← Kembali belanja</a><span class="checkout-progress">Checkout aman melalui Scalev</span></div>
+      </div>
+    </header>
+
+    <main class="section standalone-main checkout-page">
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Katalog</a><span aria-hidden="true">/</span><span>Checkout</span></nav>
+        <div class="page-heading compact-heading">
+          <span class="eyebrow">Checkout Arrijal</span>
+          <h1>Lengkapi pesanan Anda.</h1>
+          <p>Isi data, pilih lokasi dan kurir, periksa ringkasan, lalu lanjutkan ke pembayaran Scalev.</p>
+        </div>
+        <div class="live-warning" id="checkout-live-warning">Katalog live Scalev sedang diverifikasi. Tombol pengiriman dan pesanan akan aktif setelah data live siap.</div>
+
+        <div class="checkout-layout">
+          <form class="checkout-form-panel" id="checkout-form">
+            <h2 class="checkout-step first-step">1. Data pembeli</h2>
+            <div class="checkout-grid">
+              <div class="field"><label for="customer-name">Nama lengkap</label><input id="customer-name" name="customer_name" required autocomplete="name" /></div>
+              <div class="field"><label for="customer-phone">Nomor WhatsApp</label><input id="customer-phone" name="customer_phone" required autocomplete="tel" inputmode="tel" /></div>
+              <div class="field full"><label for="customer-email">Email (opsional)</label><input id="customer-email" name="customer_email" type="email" autocomplete="email" /></div>
+            </div>
+
+            <h2 class="checkout-step">2. Alamat pengiriman</h2>
+            <div class="checkout-grid">
+              <div class="field full"><label for="shipping-address">Alamat lengkap</label><textarea id="shipping-address" name="shipping_address" required autocomplete="street-address"></textarea></div>
+              <div class="field full">
+                <label for="location-search">Cari kecamatan/kota</label>
+                <div class="inline-field"><input id="location-search" type="search" placeholder="Contoh: Cempaka Putih" autocomplete="off" /><button class="button button-outline" id="location-search-button" type="button">Cari</button></div>
+                <div class="location-results" id="location-results" role="status" aria-live="polite"></div>
+              </div>
+              <div class="field"><label for="shipping-subdistrict">Kecamatan</label><input id="shipping-subdistrict" name="shipping_subdistrict" required readonly /></div>
+              <div class="field"><label for="shipping-city">Kota/kabupaten</label><input id="shipping-city" name="shipping_city" required readonly /></div>
+              <div class="field"><label for="shipping-province">Provinsi</label><input id="shipping-province" name="shipping_province" required readonly /></div>
+              <div class="field"><label for="shipping-postal-code">Kode pos</label><input id="shipping-postal-code" name="shipping_postal_code" required autocomplete="postal-code" inputmode="numeric" /></div>
+            </div>
+
+            <h2 class="checkout-step">3. Kurir, pembayaran, dan ringkasan</h2>
+            <div class="checkout-grid">
+              <div class="field"><label for="payment-method">Metode pembayaran</label><select id="payment-method" name="payment_method" required></select></div>
+              <div class="field"><label>&nbsp;</label><button class="button button-outline" id="shipping-button" type="button">Tampilkan pilihan kurir</button></div>
+            </div>
+            <div class="shipping-options" id="shipping-options"></div>
+            <div class="checkout-summary" id="checkout-summary" role="status" aria-live="polite" hidden></div>
+            <p class="form-status" id="checkout-status" role="status" aria-live="polite"></p>
+            <div class="form-actions"><a class="button button-outline" href="/">Batal</a><button class="button button-dark" id="submit-checkout" type="submit">Buat pesanan & lanjut pembayaran</button></div>
+          </form>
+
+          <aside class="checkout-order-panel" aria-labelledby="order-title">
+            <div class="order-panel-heading"><span class="eyebrow">Ringkasan belanja</span><h2 id="order-title">Pesanan Anda</h2></div>
+            <div class="checkout-cart-lines" id="checkout-cart-lines"></div>
+            <div class="summary-row"><span>Subtotal produk</span><strong id="checkout-subtotal">Rp0</strong></div>
+            <p class="panel-note">Ongkir, biaya layanan, dan biaya lain akan dihitung Scalev setelah tujuan, kurir, dan pembayaran dipilih.</p>
+            <a class="text-link" href="/">Tambah atau ubah produk</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 Arrijal Perfume</span><span>Data pembayaran diproses melalui Scalev.</span></div></div></footer>
+
+    <script>
+      import '../scripts/checkout';
+    </script>
+  </body>
+</html>

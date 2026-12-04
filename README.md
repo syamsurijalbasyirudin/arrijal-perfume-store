@@ -76,6 +76,8 @@ Origin `https://store.arrijalperfume.com` sudah terdaftar aktif di Scalev Storef
 - filter ukuran 30 ml, 50 ml, dan 100 ml;
 - detail produk dan pilihan varian;
 - keranjang lokal di browser;
+- halaman detail produk standalone di `/product?slug=...`;
+- halaman checkout standalone di `/checkout`;
 - formulir lokasi dan checkout;
 - pencarian lokasi melalui Storefront API;
 - pilihan pembayaran dan opsi pengiriman dari Scalev;
