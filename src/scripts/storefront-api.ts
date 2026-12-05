@@ -541,6 +541,26 @@ export async function loadLiveProduct(client: StorefrontClient, slug: string): P
   return product;
 }
 
+async function mapWithConcurrency<T, R>(
+  items: T[],
+  concurrency: number,
+  worker: (item: T) => Promise<R>
+): Promise<R[]> {
+  const results = new Array<R>(items.length);
+  let nextIndex = 0;
+  const workerCount = Math.min(Math.max(concurrency, 1), items.length);
+  const workers = Array.from({ length: workerCount }, async () => {
+    while (true) {
+      const index = nextIndex;
+      nextIndex += 1;
+      if (index >= items.length) return;
+      results[index] = await worker(items[index]);
+    }
+  });
+  await Promise.all(workers);
+  return results;
+}
+
 export async function loadLiveCatalog(client: StorefrontClient): Promise<LiveCatalogResult> {
   try {
     await client.fetch<unknown>('/public/cart');
@@ -570,12 +590,11 @@ export async function loadLiveCatalog(client: StorefrontClient): Promise<LiveCat
   }
   const summaries = normalizeCatalog(rawItems);
   if (!summaries.length) throw new Error('Katalog live kosong atau bentuk respons belum dikenali.');
-  const detailed: CatalogProduct[] = [];
-  for (const summary of summaries) {
+  const detailed = await mapWithConcurrency(summaries, 3, async (summary) => {
     const detail = await loadLiveProduct(client, summary.slug);
     if (detail.id !== summary.id) throw new Error(`Identitas produk ${summary.slug} tidak cocok.`);
-    detailed.push(mergeNormalizedProduct(summary, detail));
-  }
+    return mergeNormalizedProduct(summary, detail);
+  });
   const catalog = await applyLivePricing(client, detailed);
   return {
     catalog,

@@ -31,6 +31,7 @@ let checkoutSummaryReady = false;
 let paymentMethods: PaymentMethod[] = [];
 let liveCatalogLoaded = false;
 let livePricingVerified = false;
+let liveCatalogLoading = true;
 
 const checkoutForm = byId<HTMLFormElement>('checkout-form');
 const checkoutLiveWarning = byId<HTMLElement>('checkout-live-warning');
@@ -67,7 +68,10 @@ function setCheckoutStatus(message: string, tone: 'normal' | 'error' = 'normal')
 }
 
 function updateLiveWarning(): void {
-  if (!liveCatalogLoaded) {
+  if (liveCatalogLoading) {
+    checkoutLiveWarning.textContent = 'Katalog dan harga live Scalev sedang dimuat. Pilihan kurir dan pembuatan pesanan akan aktif setelah data siap.';
+    checkoutLiveWarning.dataset.tone = 'normal';
+  } else if (!liveCatalogLoaded) {
     checkoutLiveWarning.textContent = 'Katalog live Scalev belum terverifikasi dari origin ini. Pilihan kurir dan pembuatan pesanan masih dikunci.';
     checkoutLiveWarning.dataset.tone = 'error';
   } else if (!livePricingVerified) {
@@ -594,6 +598,7 @@ function unwrapOrder(payload: unknown): Record<string, unknown> {
 
 async function hydrateCheckout(): Promise<void> {
   renderOrder();
+  setCheckoutStatus('Memuat katalog dan harga live Scalev…');
   updateLiveWarning();
   try {
     const result = await loadLiveCatalog(client);
@@ -601,11 +606,13 @@ async function hydrateCheckout(): Promise<void> {
     const synced = syncCartWithCatalog(cart, catalog);
     cart = synced.cart;
     if (synced.changed) saveCart(cart);
+    liveCatalogLoading = false;
     liveCatalogLoaded = true;
     livePricingVerified = result.liveVariantCount > 0;
     renderOrder();
     setCheckoutStatus(liveCatalogLoaded ? 'Katalog dan harga live siap. Isi alamat untuk melanjutkan.' : 'Keranjang kosong. Kembali ke katalog untuk memilih produk.', liveCatalogLoaded ? 'normal' : 'error');
   } catch (error) {
+    liveCatalogLoading = false;
     liveCatalogLoaded = false;
     livePricingVerified = false;
     setCheckoutStatus(`Katalog live belum siap: ${errorMessage(error)}`, 'error');
