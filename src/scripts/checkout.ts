@@ -39,6 +39,7 @@ const checkoutCartLines = byId<HTMLDivElement>('checkout-cart-lines');
 const checkoutSubtotal = byId<HTMLElement>('checkout-subtotal');
 const cartCount = byId<HTMLElement>('cart-count');
 const paymentMethodSelect = byId<HTMLSelectElement>('payment-method');
+const paymentMethodsContainer = byId<HTMLDivElement>('payment-methods');
 const locationSearch = byId<HTMLInputElement>('location-search');
 const locationResults = byId<HTMLDivElement>('location-results');
 let locationSearchTimer: ReturnType<typeof setTimeout> | undefined;
@@ -120,6 +121,7 @@ function updateActionState(): void {
 
 function renderPaymentMethods(): void {
   paymentMethodSelect.replaceChildren();
+  paymentMethodsContainer.replaceChildren();
   if (!paymentMethods.length) {
     const option = document.createElement('option');
     option.value = '';
@@ -127,15 +129,50 @@ function renderPaymentMethods(): void {
     option.disabled = true;
     option.selected = true;
     paymentMethodSelect.append(option);
+    const empty = document.createElement('p');
+    empty.className = 'checkout-section-help';
+    empty.textContent = 'Metode pembayaran live Scalev belum tersedia dari origin ini.';
+    paymentMethodsContainer.append(empty);
     updateActionState();
     return;
   }
-  paymentMethods.forEach((method) => {
+  paymentMethods.forEach((method, index) => {
     const option = document.createElement('option');
     option.value = method.code;
     option.textContent = method.name;
     paymentMethodSelect.append(option);
+
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = `payment-method-card${index === 0 ? ' selected' : ''}`;
+    button.dataset.paymentMethod = method.code;
+    button.setAttribute('aria-pressed', String(index === 0));
+    const marker = document.createElement('span');
+    marker.className = 'payment-method-marker';
+    marker.setAttribute('aria-hidden', 'true');
+    const copy = document.createElement('span');
+    copy.className = 'payment-method-copy';
+    const name = document.createElement('strong');
+    name.textContent = method.name;
+    const detail = document.createElement('span');
+    detail.textContent = 'Diproses melalui Scalev';
+    copy.append(name, detail);
+    const arrow = document.createElement('span');
+    arrow.className = 'payment-method-arrow';
+    arrow.textContent = '→';
+    button.append(marker, copy, arrow);
+    button.addEventListener('click', () => {
+      paymentMethodSelect.value = method.code;
+      paymentMethodsContainer.querySelectorAll<HTMLButtonElement>('.payment-method-card').forEach((item) => {
+        const selected = item === button;
+        item.classList.toggle('selected', selected);
+        item.setAttribute('aria-pressed', String(selected));
+      });
+      invalidateQuote();
+    });
+    paymentMethodsContainer.append(button);
   });
+  paymentMethodSelect.value = paymentMethods[0].code;
   updateActionState();
 }
 
