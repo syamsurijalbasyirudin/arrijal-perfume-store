@@ -30,7 +30,7 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
           <h1>Lengkapi pesanan Anda.</h1>
           <p>Isi data pengiriman, pilih kurir dan pembayaran, lalu periksa kembali ringkasan sebelum melanjutkan.</p>
         </div>
-        <div class="live-warning checkout-live-warning" id="checkout-live-warning">Katalog live Scalev sedang diverifikasi. Tombol pengiriman dan pesanan akan aktif setelah data live siap.</div>
+        <div class="live-warning checkout-live-warning" id="checkout-live-warning">Katalog live Scalev sedang diverifikasi. Pilihan kurir dan pesanan akan aktif setelah data live siap.</div>
 
         <div class="checkout-layout">
           <form class="checkout-form-panel" id="checkout-form">
@@ -71,7 +71,11 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
                   <div class="field"><label for="shipping-subdistrict">Kecamatan</label><input id="shipping-subdistrict" name="shipping_subdistrict" required readonly /></div>
                   <div class="field"><label for="shipping-city">Kota/kabupaten</label><input id="shipping-city" name="shipping_city" required readonly /></div>
                   <div class="field"><label for="shipping-province">Provinsi</label><input id="shipping-province" name="shipping_province" required readonly /></div>
-                  <div class="field"><label for="shipping-postal-code">Kode pos <span class="field-required">*</span></label><input id="shipping-postal-code" name="shipping_postal_code" required autocomplete="postal-code" inputmode="numeric" /></div>
+                  <div class="field">
+                    <label for="shipping-postal-code">Kode pos <span class="field-required">*</span></label>
+                    <input id="shipping-postal-code" name="shipping_postal_code" required autocomplete="postal-code" inputmode="numeric" />
+                    <div class="postal-code-options" id="postal-code-options" role="listbox" aria-live="polite" aria-label="Pilihan kode pos" hidden></div>
+                  </div>
                 </div>
                 <div class="field full">
                   <label for="shipping-address">Alamat lengkap <span class="field-required">*</span></label>
@@ -86,8 +90,7 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
                 <h2 id="shipping-section-title">Pilih kurir</h2>
                 <span>Ongkir dari Scalev</span>
               </div>
-              <p class="checkout-section-help">Pilih lokasi dan kode pos terlebih dahulu untuk mendapatkan pilihan kurir.</p>
-              <button class="button button-outline checkout-trigger" id="shipping-button" type="button">Tampilkan pilihan kurir <span aria-hidden="true">→</span></button>
+              <p class="checkout-section-help" id="shipping-help">Pilih kecamatan atau kelurahan. Pilihan kurir akan muncul otomatis setelah lokasi siap.</p>
               <div class="shipping-options" id="shipping-options"></div>
             </section>
 

@@ -42,13 +42,18 @@ const paymentMethodSelect = byId<HTMLSelectElement>('payment-method');
 const paymentMethodsContainer = byId<HTMLDivElement>('payment-methods');
 const locationSearch = byId<HTMLInputElement>('location-search');
 const locationResults = byId<HTMLDivElement>('location-results');
+const postalCodeInput = byId<HTMLInputElement>('shipping-postal-code');
+const postalCodeOptions = byId<HTMLDivElement>('postal-code-options');
+const shippingHelp = byId<HTMLElement>('shipping-help');
 let locationSearchTimer: ReturnType<typeof setTimeout> | undefined;
 let locationRequestId = 0;
 let locationAbortController: AbortController | null = null;
-const shippingButton = byId<HTMLButtonElement>('shipping-button');
 const shippingOptions = byId<HTMLDivElement>('shipping-options');
 const checkoutSummary = byId<HTMLDivElement>('checkout-summary');
 const submitCheckout = byId<HTMLButtonElement>('submit-checkout');
+let postalCodeRequestId = 0;
+let shippingRequestId = 0;
+let shippingLoadTimer: ReturnType<typeof setTimeout> | undefined;
 
 function byId<T extends HTMLElement>(id: string): T {
   const element = document.getElementById(id);
@@ -115,8 +120,90 @@ function updateActionState(): void {
       && paymentMethodSelect.value
       && checkoutSummaryReady
   );
-  shippingButton.disabled = !liveCatalogLoaded || !livePricingVerified || !paymentMethods.length || !cart.length;
   submitCheckout.disabled = !ready;
+}
+
+function setShippingHelp(message: string, tone: 'normal' | 'error' = 'normal'): void {
+  shippingHelp.textContent = message;
+  shippingHelp.dataset.tone = tone;
+}
+
+function postalCodesFromResponse(value: unknown): string[] {
+  if (Array.isArray(value)) {
+    return value.map((item) => {
+      if (typeof item === 'string' || typeof item === 'number') return String(item).trim();
+      if (!item || typeof item !== 'object') return '';
+      const row = item as Record<string, unknown>;
+      return String(row.postal_code ?? row.postalCode ?? row.code ?? row.zip_code ?? row.zipCode ?? '').trim();
+    }).filter((code, index, list) => Boolean(code) && list.indexOf(code) === index);
+  }
+  if (!value || typeof value !== 'object') return [];
+  const object = value as Record<string, unknown>;
+  for (const key of ['data', 'postal_codes', 'postalCodes', 'codes', 'results', 'items']) {
+    const codes = postalCodesFromResponse(object[key]);
+    if (codes.length) return codes;
+  }
+  const direct = String(object.postal_code ?? object.postalCode ?? object.code ?? object.zip_code ?? object.zipCode ?? '').trim();
+  return direct ? [direct] : [];
+}
+
+function renderPostalCodeOptions(codes: string[]): void {
+  postalCodeOptions.replaceChildren();
+  postalCodeOptions.hidden = codes.length <= 1;
+  codes.forEach((code) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('role', 'option');
+    button.textContent = code;
+    button.addEventListener('click', () => {
+      postalCodeInput.value = code;
+      postalCodeOptions.hidden = true;
+      invalidateQuote();
+      void loadShippingOptionsAutomatically();
+    });
+    postalCodeOptions.append(button);
+  });
+}
+
+async function loadPostalCodes(choice: LocationChoice): Promise<void> {
+  const requestId = ++postalCodeRequestId;
+  postalCodeOptions.replaceChildren();
+  postalCodeOptions.hidden = true;
+  postalCodeInput.value = choice.postalCode || '';
+  const knownCodes = [...(choice.postalCodes || [])];
+  if (choice.postalCode && !knownCodes.includes(choice.postalCode)) knownCodes.unshift(choice.postalCode);
+  if (knownCodes.length) {
+    renderPostalCodeOptions(knownCodes);
+    if (knownCodes.length === 1) {
+      postalCodeInput.value = knownCodes[0];
+      await loadShippingOptionsAutomatically();
+    } else {
+      setShippingHelp('Pilih salah satu kode pos. Pilihan kurir akan muncul otomatis.');
+    }
+    return;
+  }
+  setShippingHelp('Mengambil kode pos untuk lokasi ini…');
+  try {
+    const { data } = await client.fetch<unknown>(`/public/locations/${encodeURIComponent(String(choice.id))}/postal-codes`);
+    if (requestId !== postalCodeRequestId || selectedLocation?.id !== choice.id) return;
+    const codes = postalCodesFromResponse(data);
+    if (!codes.length) {
+      setShippingHelp('Isi kode pos agar pilihan kurir dapat dimuat otomatis.', 'error');
+      postalCodeInput.focus();
+      return;
+    }
+    renderPostalCodeOptions(codes);
+    if (codes.length === 1) {
+      postalCodeInput.value = codes[0];
+      await loadShippingOptionsAutomatically();
+    } else {
+      setShippingHelp('Pilih salah satu kode pos. Pilihan kurir akan muncul otomatis.');
+    }
+  } catch (error) {
+    if (requestId !== postalCodeRequestId) return;
+    setShippingHelp(`Kode pos belum dapat dimuat: ${errorMessage(error)}. Isi kode pos untuk melanjutkan.`, 'error');
+    postalCodeInput.focus();
+  }
 }
 
 function renderPaymentMethods(): void {
@@ -169,6 +256,7 @@ function renderPaymentMethods(): void {
         item.setAttribute('aria-pressed', String(selected));
       });
       invalidateQuote();
+      scheduleShippingOptionsLoad();
     });
     paymentMethodsContainer.append(button);
   });
@@ -191,14 +279,25 @@ function clearLocationFields(): void {
   field('shipping-city').value = '';
   field('shipping-province').value = '';
   field('shipping-postal-code').value = '';
+  postalCodeOptions.replaceChildren();
+  postalCodeOptions.hidden = true;
 }
 
 function resetLocationSelection(): void {
+  postalCodeRequestId += 1;
   if (selectedLocation) {
     selectedLocation = null;
     clearLocationFields();
     invalidateQuote();
   }
+}
+
+function scheduleShippingOptionsLoad(delay = 180): void {
+  if (shippingLoadTimer !== undefined) window.clearTimeout(shippingLoadTimer);
+  shippingLoadTimer = window.setTimeout(() => {
+    shippingLoadTimer = undefined;
+    void loadShippingOptionsAutomatically();
+  }, delay);
 }
 
 function scheduleLocationSearch(): void {
@@ -266,12 +365,25 @@ function dataArray(value: unknown): LocationChoice[] {
     const subdistrictName = String(row.subdistrict_name ?? row.subdistrictName ?? '');
     const cityName = String(row.city_name ?? row.cityName ?? '');
     const provinceName = String(row.province_name ?? row.provinceName ?? '');
+    const postalCode = String(row.postal_code ?? row.postalCode ?? row.zip_code ?? row.zipCode ?? '').trim();
+    const postalCodesValue = row.postal_codes ?? row.postalCodes;
+    const postalCodes = Array.isArray(postalCodesValue)
+      ? postalCodesValue.map((code) => {
+        if (code && typeof code === 'object') {
+          const postal = code as Record<string, unknown>;
+          return String(postal.postal_code ?? postal.postalCode ?? postal.code ?? postal.zip_code ?? postal.zipCode ?? '').trim();
+        }
+        return String(code).trim();
+      }).filter(Boolean)
+      : undefined;
     return {
       id,
       display: String(row.display ?? [subdistrictName, cityName, provinceName].filter(Boolean).join(', ')),
       subdistrictName,
       cityName,
-      provinceName
+      provinceName,
+      postalCode: postalCode || undefined,
+      postalCodes
     };
   }).filter((item): item is LocationChoice => Boolean(item));
 }
@@ -283,14 +395,17 @@ function selectLocation(choice: LocationChoice): void {
   field('shipping-subdistrict').value = choice.subdistrictName || '';
   field('shipping-city').value = choice.cityName || '';
   field('shipping-province').value = choice.provinceName || '';
-  field('shipping-postal-code').value = '';
+  postalCodeInput.value = choice.postalCode || '';
+  postalCodeOptions.replaceChildren();
+  postalCodeOptions.hidden = true;
   locationResults.replaceChildren();
   locationResults.removeAttribute('aria-busy');
   const selected = document.createElement('p');
   selected.setAttribute('role', 'status');
   selected.textContent = `Lokasi dipilih: ${choice.display}`;
   locationResults.append(selected);
-  setCheckoutStatus('Lokasi dipilih. Isi kode pos lalu tampilkan pilihan kurir.');
+  setCheckoutStatus('Lokasi dipilih. Menyiapkan kode pos dan pilihan kurir…');
+  void loadPostalCodes(choice);
 }
 
 function field(id: string): HTMLInputElement {
@@ -303,30 +418,36 @@ function destination(): { location_id: number; postal_code: string } | null {
   return { location_id: selectedLocation.id, postal_code: postalCode };
 }
 
-async function loadShippingOptions(): Promise<void> {
+async function loadShippingOptionsAutomatically(): Promise<void> {
   const target = destination();
   if (!paymentMethodSelect.value) {
-    setCheckoutStatus('Pilih metode pembayaran terlebih dahulu.', 'error');
+    setShippingHelp('Pilih metode pembayaran untuk memuat pilihan kurir.', 'error');
     return;
   }
   if (!target) {
-    setCheckoutStatus('Pilih lokasi dan isi kode pos terlebih dahulu.', 'error');
+    setShippingHelp('Pilih lokasi dan isi kode pos untuk memuat pilihan kurir.', 'error');
     return;
   }
+  if (!liveCatalogLoaded || !livePricingVerified || !paymentMethods.length || !cart.length) {
+    setShippingHelp('Pilihan kurir akan muncul otomatis setelah katalog dan harga live Scalev siap.');
+    return;
+  }
+  const requestId = ++shippingRequestId;
   selectedShipping = null;
   checkoutSummaryReady = false;
   shippingOptions.replaceChildren();
   checkoutSummary.hidden = true;
   updateActionState();
-  setCheckoutStatus('Mengambil pilihan kurir dari Scalev…');
+  setShippingHelp('Mengambil pilihan kurir dari Scalev…');
   try {
     const { data } = await client.fetch<unknown>('/public/checkout/shipping-options', {
       method: 'POST',
       body: JSON.stringify({ items: checkoutItems(cart), destination: target, payment_method: paymentMethodSelect.value })
     });
+    if (requestId !== shippingRequestId) return;
     const options = dataArrayShipping(data);
     if (!options.length) {
-      setCheckoutStatus('Belum ada pilihan kurir untuk tujuan atau metode pembayaran ini.', 'error');
+      setShippingHelp('Belum ada pilihan kurir untuk tujuan atau metode pembayaran ini.', 'error');
       return;
     }
     options.forEach((option) => {
@@ -347,9 +468,10 @@ async function loadShippingOptions(): Promise<void> {
       button.addEventListener('click', () => selectShipping(option, button));
       shippingOptions.append(button);
     });
-    setCheckoutStatus('Pilih kurir untuk melihat ringkasan checkout.');
+    setShippingHelp('Pilih kurir untuk melihat ringkasan checkout.');
   } catch (error) {
-    setCheckoutStatus(`Pilihan kurir gagal dimuat: ${errorMessage(error)}`, 'error');
+    if (requestId !== shippingRequestId) return;
+    setShippingHelp(`Pilihan kurir gagal dimuat: ${errorMessage(error)}`, 'error');
   }
 }
 
@@ -372,6 +494,7 @@ function selectShipping(option: ShippingOption, button: HTMLButtonElement): void
 }
 
 function invalidateQuote(): void {
+  shippingRequestId += 1;
   selectedShipping = null;
   checkoutSummaryReady = false;
   shippingOptions.replaceChildren();
@@ -490,12 +613,18 @@ async function hydrateCheckout(): Promise<void> {
   updateLiveWarning();
   updateActionState();
   await loadPayments();
+  if (selectedLocation && destination()) scheduleShippingOptionsLoad(0);
 }
 
 locationSearch.addEventListener('input', scheduleLocationSearch);
-shippingButton.addEventListener('click', () => void loadShippingOptions());
-paymentMethodSelect.addEventListener('change', invalidateQuote);
-field('shipping-postal-code').addEventListener('input', invalidateQuote);
+paymentMethodSelect.addEventListener('change', () => {
+  invalidateQuote();
+  scheduleShippingOptionsLoad();
+});
+postalCodeInput.addEventListener('input', () => {
+  invalidateQuote();
+  scheduleShippingOptionsLoad();
+});
 checkoutForm.addEventListener('submit', (event) => void submitOrder(event));
 
 renderPaymentMethods();

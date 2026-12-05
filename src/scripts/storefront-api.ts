@@ -38,6 +38,8 @@ export type LocationChoice = {
   subdistrictName?: string;
   cityName?: string;
   provinceName?: string;
+  postalCode?: string;
+  postalCodes?: string[];
 };
 
 export type PaymentMethod = {
