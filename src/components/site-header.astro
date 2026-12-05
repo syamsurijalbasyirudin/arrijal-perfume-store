@@ -1,0 +1,79 @@
+---
+interface Props {
+  backHref?: string;
+  backLabel?: string;
+  showCatalogTools?: boolean;
+  currentPage?: 'home' | 'product' | 'cart' | 'checkout';
+}
+
+const {
+  backHref = '/#katalog',
+  backLabel = 'Kembali',
+  showCatalogTools = false,
+  currentPage = 'home'
+} = Astro.props;
+---
+
+<div class="cart-promo-bar" role="note">
+  <span>ARRIJAL PERFUME</span>
+  <i aria-hidden="true"></i>
+  <span>Harga dan varian mengikuti katalog live Scalev</span>
+</div>
+<header class:list={["site-header", "cart-page-header", showCatalogTools && "home-site-header"]}>
+  <div class="shell cart-header-inner">
+    <a class="button button-ghost cart-back-link" href={backHref} aria-label={`${backLabel} ke halaman sebelumnya`}>
+      ← <span>{backLabel}</span>
+    </a>
+    <a class="brand cart-brand" href="/" aria-label="Arrijal Perfume">
+      <strong>ARRIJAL</strong><span>PARFUM</span>
+    </a>
+    <div class="cart-header-actions">
+      <a class="cart-search-link" href="/#katalog" aria-label="Cari parfum">⌕</a>
+      <a
+        class="cart-header-icon"
+        id={currentPage === 'cart' ? 'cart-button' : undefined}
+        href="/cart/"
+        aria-label={currentPage === 'cart' ? 'Keranjang aktif' : 'Buka keranjang'}
+        aria-current={currentPage === 'cart' ? 'page' : undefined}
+      >
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
+          <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
+          <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="cart-badge" id="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+  {showCatalogTools && (
+    <>
+      <nav class="category-nav" aria-label="Filter katalog">
+        <div class="shell category-nav-inner">
+          <button class="category-tab is-active" type="button" data-size-filter="" aria-pressed="true">Semua</button>
+          <button class="category-tab" type="button" data-size-filter="30 ml" aria-pressed="false">30 ml</button>
+          <button class="category-tab" type="button" data-size-filter="50 ml" aria-pressed="false">50 ml</button>
+          <button class="category-tab" type="button" data-size-filter="100 ml" aria-pressed="false">100 ml</button>
+          <span class="category-nav-note">Pilih ukuran yang tersedia</span>
+          <select id="catalog-filter" hidden aria-hidden="true" tabindex="-1">
+            <option value="">Semua ukuran</option>
+            <option value="30 ml">30 ml</option>
+            <option value="50 ml">50 ml</option>
+            <option value="100 ml">100 ml</option>
+          </select>
+        </div>
+      </nav>
+      <div class="home-search-bar">
+        <div class="shell">
+          <div class="home-search">
+            <label class="visually-hidden" for="catalog-search">Cari parfum</label>
+            <input id="catalog-search" type="search" placeholder="Cari parfum yang ingin kamu pakai" autocomplete="off" />
+            <span aria-hidden="true">⌕</span>
+          </div>
+        </div>
+      </div>
+    </>
+  )}
+</header>
+<style>
+  /* The visual rules live in global.css so every page uses the same header contract. */
+</style>

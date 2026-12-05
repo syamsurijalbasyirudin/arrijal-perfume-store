@@ -1,0 +1,29 @@
+---
+interface Props {
+  note?: string;
+}
+
+const { note = 'Harga dan ketersediaan dapat berubah.' } = Astro.props;
+---
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-top">
+      <div>
+        <a class="brand footer-brand" href="/" aria-label="Arrijal Perfume">
+          <strong>ARRIJAL</strong><span>PARFUM</span>
+        </a>
+        <p>Wewangian berkarakter untuk menemani momen-momen Anda.</p>
+      </div>
+      <div class="footer-meta">
+        <a href="/#katalog">Katalog parfum</a>
+        <a href="/cart/">Keranjang</a>
+        <span>Pemesanan diproses melalui Scalev</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Arrijal Perfume</span>
+      <span>{note}</span>
+    </div>
+  </div>
+</footer>

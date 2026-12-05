@@ -1,5 +1,8 @@
 ---
 import { fallbackCatalog } from '../data/catalog';
+import SiteHeader from '../components/site-header.astro';
+import SiteFooter from '../components/site-footer.astro';
+import Breadcrumbs from '../components/breadcrumbs.astro';
 import '../styles/global.css';
 
 const apiBase = import.meta.env.PUBLIC_SCALEV_API_BASE || 'https://api.scalev.com';
@@ -21,32 +24,11 @@ const fallbackProduct = fallbackCatalog[0];
   <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
     <a class="skip-link" href="#detail-produk">Lewati ke detail produk</a>
 
-    <div class="cart-promo-bar" role="note">
-      <span>ARRIJAL PERFUME</span>
-      <i aria-hidden="true"></i>
-      <span>Harga dan varian mengikuti katalog live Scalev</span>
-    </div>
-    <header class="site-header cart-page-header product-page-header">
-      <div class="shell cart-header-inner">
-        <a class="button button-ghost cart-back-link" href="/" aria-label="Kembali ke katalog">← <span>Kembali</span></a>
-        <a class="brand cart-brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
-        <div class="cart-header-actions">
-          <a class="cart-search-link" href="/#katalog" aria-label="Cari parfum">⌕</a>
-          <a class="cart-header-icon" id="cart-button" href="/cart/" aria-label="Buka keranjang">
-            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
-              <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
-              <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-            <span class="cart-badge" id="cart-count">0</span>
-          </a>
-        </div>
-      </div>
-    </header>
+    <SiteHeader backHref="/" currentPage="product" />
 
     <main class="standalone-main product-main" id="detail-produk">
-      <div class="shell">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Katalog</a><span aria-hidden="true">/</span><span id="breadcrumb-product">Detail produk</span></nav>
+      <div class="shell page-shell">
+        <Breadcrumbs items={[{ label: 'Katalog', href: '/' }]} current="Detail produk" currentId="breadcrumb-product" />
         <div class="page-status" id="product-status" role="status" aria-live="polite">Memuat detail produk…</div>
 
         <section class="product-detail-layout" aria-labelledby="product-title">
@@ -119,7 +101,7 @@ const fallbackProduct = fallbackCatalog[0];
       </section>
     </main>
 
-    <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 Arrijal Perfume</span><span>Harga dan ketersediaan dapat berubah.</span></div></div></footer>
+    <SiteFooter />
 
     <div class="overlay" id="cart-overlay" hidden></div>
     <aside class="drawer" id="cart-drawer" aria-labelledby="cart-title" hidden>
