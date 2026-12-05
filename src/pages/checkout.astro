@@ -25,54 +25,101 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
     <main class="standalone-main checkout-page">
       <div class="shell page-shell">
         <Breadcrumbs items={[{ label: 'Katalog', href: '/' }, { label: 'Keranjang', href: '/cart/' }]} current="Checkout" />
-        <div class="page-heading compact-heading">
+        <div class="page-heading compact-heading checkout-page-heading">
           <span class="eyebrow">Checkout Arrijal</span>
           <h1>Lengkapi pesanan Anda.</h1>
-          <p>Isi data, pilih lokasi dan kurir, periksa ringkasan, lalu lanjutkan ke pembayaran Scalev.</p>
+          <p>Isi data pengiriman, pilih kurir dan pembayaran, lalu periksa kembali ringkasan sebelum melanjutkan.</p>
         </div>
-        <div class="live-warning" id="checkout-live-warning">Katalog live Scalev sedang diverifikasi. Tombol pengiriman dan pesanan akan aktif setelah data live siap.</div>
+        <div class="live-warning checkout-live-warning" id="checkout-live-warning">Katalog live Scalev sedang diverifikasi. Pilihan kurir dan pesanan akan aktif setelah data live siap.</div>
 
         <div class="checkout-layout">
           <form class="checkout-form-panel" id="checkout-form">
-            <h2 class="checkout-step first-step">1. Data pembeli</h2>
-            <div class="checkout-grid">
-              <div class="field"><label for="customer-name">Nama lengkap</label><input id="customer-name" name="customer_name" required autocomplete="name" /></div>
-              <div class="field"><label for="customer-phone">Nomor WhatsApp</label><input id="customer-phone" name="customer_phone" required autocomplete="tel" inputmode="tel" /></div>
-              <div class="field full"><label for="customer-email">Email (opsional)</label><input id="customer-email" name="customer_email" type="email" autocomplete="email" /></div>
-            </div>
-
-            <h2 class="checkout-step">2. Alamat pengiriman</h2>
-            <div class="checkout-grid">
-              <div class="field full"><label for="shipping-address">Alamat lengkap</label><textarea id="shipping-address" name="shipping_address" required autocomplete="street-address"></textarea></div>
-              <div class="field full location-field">
-                <label for="location-search">Kecamatan atau kota</label>
-                <input id="location-search" type="search" placeholder="Ketik nama kecamatan atau kota" autocomplete="off" aria-controls="location-results" aria-autocomplete="list" />
-                <small class="field-note">Mulai mengetik. Pilihan lokasi akan muncul otomatis.</small>
-                <div class="location-results" id="location-results" role="listbox" aria-live="polite" aria-label="Pilihan lokasi"></div>
+            <section class="checkout-section" aria-labelledby="buyer-section-title">
+              <div class="checkout-section-heading">
+                <h2 id="buyer-section-title">Data pembeli</h2>
+                <span>Wajib diisi</span>
               </div>
-              <div class="field"><label for="shipping-subdistrict">Kecamatan</label><input id="shipping-subdistrict" name="shipping_subdistrict" required readonly /></div>
-              <div class="field"><label for="shipping-city">Kota/kabupaten</label><input id="shipping-city" name="shipping_city" required readonly /></div>
-              <div class="field"><label for="shipping-province">Provinsi</label><input id="shipping-province" name="shipping_province" required readonly /></div>
-              <div class="field"><label for="shipping-postal-code">Kode pos</label><input id="shipping-postal-code" name="shipping_postal_code" required autocomplete="postal-code" inputmode="numeric" /></div>
-            </div>
+              <div class="checkout-grid checkout-grid-single">
+                <div class="field">
+                  <label for="customer-name">Nama lengkap <span class="field-required">*</span></label>
+                  <input id="customer-name" name="customer_name" required autocomplete="name" />
+                </div>
+                <div class="field">
+                  <label for="customer-phone">Nomor WhatsApp <span class="field-required">*</span></label>
+                  <input id="customer-phone" name="customer_phone" required autocomplete="tel" inputmode="tel" />
+                </div>
+                <div class="field">
+                  <label for="customer-email">Email <span class="field-optional">(opsional)</span></label>
+                  <input id="customer-email" name="customer_email" type="email" autocomplete="email" />
+                </div>
+              </div>
+            </section>
 
-            <h2 class="checkout-step">3. Kurir, pembayaran, dan ringkasan</h2>
-            <div class="checkout-grid">
-              <div class="field"><label for="payment-method">Metode pembayaran</label><select id="payment-method" name="payment_method" required></select></div>
-              <div class="field"><label>&nbsp;</label><button class="button button-outline" id="shipping-button" type="button">Tampilkan pilihan kurir</button></div>
-            </div>
-            <div class="shipping-options" id="shipping-options"></div>
-            <div class="checkout-summary" id="checkout-summary" role="status" aria-live="polite" hidden></div>
-            <p class="form-status" id="checkout-status" role="status" aria-live="polite"></p>
-            <div class="form-actions"><a class="button button-outline" href="/">Batal</a><button class="button button-dark" id="submit-checkout" type="submit">Buat pesanan & lanjut pembayaran</button></div>
+            <section class="checkout-section" aria-labelledby="address-section-title">
+              <div class="checkout-section-heading">
+                <h2 id="address-section-title">Alamat pengiriman</h2>
+                <span>Pastikan sudah benar</span>
+              </div>
+              <div class="checkout-grid checkout-grid-single">
+                <div class="field full location-field">
+                  <label for="location-search">Kelurahan atau kecamatan <span class="field-required">*</span></label>
+                  <input id="location-search" type="search" placeholder="Ketik nama kecamatan atau kota" autocomplete="off" aria-controls="location-results" aria-autocomplete="list" />
+                  <small class="field-note">Mulai mengetik, lalu pilih lokasi dari daftar yang muncul.</small>
+                  <div class="location-results" id="location-results" role="listbox" aria-live="polite" aria-label="Pilihan lokasi"></div>
+                </div>
+                <div class="checkout-location-details">
+                  <div class="field"><label for="shipping-subdistrict">Kecamatan</label><input id="shipping-subdistrict" name="shipping_subdistrict" required readonly /></div>
+                  <div class="field"><label for="shipping-city">Kota/kabupaten</label><input id="shipping-city" name="shipping_city" required readonly /></div>
+                  <div class="field"><label for="shipping-province">Provinsi</label><input id="shipping-province" name="shipping_province" required readonly /></div>
+                  <div class="field">
+                    <label for="shipping-postal-code">Kode pos <span class="field-required">*</span></label>
+                    <input id="shipping-postal-code" name="shipping_postal_code" required autocomplete="postal-code" inputmode="numeric" />
+                    <div class="postal-code-options" id="postal-code-options" role="listbox" aria-live="polite" aria-label="Pilihan kode pos" hidden></div>
+                  </div>
+                </div>
+                <div class="field full">
+                  <label for="shipping-address">Alamat lengkap <span class="field-required">*</span></label>
+                  <textarea id="shipping-address" name="shipping_address" required autocomplete="street-address"></textarea>
+                </div>
+              </div>
+              <p class="checkout-info-note"><span aria-hidden="true">ⓘ</span><span><strong>Periksa alamat sebelum lanjut.</strong> Data pengiriman dipakai untuk menghitung kurir dan ongkir dari Scalev.</span></p>
+            </section>
+
+            <section class="checkout-section" aria-labelledby="shipping-section-title">
+              <div class="checkout-section-heading">
+                <h2 id="shipping-section-title">Pilih kurir</h2>
+                <span>Ongkir dari Scalev</span>
+              </div>
+              <p class="checkout-section-help" id="shipping-help">Pilih kecamatan atau kelurahan. Pilihan kurir akan muncul otomatis setelah lokasi siap.</p>
+              <div class="shipping-options" id="shipping-options"></div>
+            </section>
+
+            <section class="checkout-section" aria-labelledby="payment-section-title">
+              <div class="checkout-section-heading">
+                <h2 id="payment-section-title">Pilih metode pembayaran</h2>
+                <span>Terhubung Scalev</span>
+              </div>
+              <div class="payment-methods" id="payment-methods" aria-live="polite"></div>
+              <select id="payment-method" class="checkout-payment-select" name="payment_method" aria-label="Metode pembayaran"></select>
+            </section>
           </form>
 
           <aside class="checkout-order-panel" aria-labelledby="order-title">
-            <div class="order-panel-heading"><span class="eyebrow">Ringkasan belanja</span><h2 id="order-title">Pesanan Anda</h2></div>
+            <div class="order-panel-heading">
+              <span class="eyebrow">Ringkasan pesanan</span>
+              <h2 id="order-title">Pesanan Kamu</h2>
+            </div>
             <div class="checkout-cart-lines" id="checkout-cart-lines"></div>
-            <div class="summary-row"><span>Subtotal produk</span><strong id="checkout-subtotal">Rp0</strong></div>
-            <p class="panel-note">Ongkir, biaya layanan, dan biaya lain akan dihitung Scalev setelah tujuan, kurir, dan pembayaran dipilih.</p>
-            <a class="text-link" href="/">Tambah atau ubah produk</a>
+            <div class="summary-row checkout-subtotal-row"><span>Subtotal produk</span><strong id="checkout-subtotal">Rp0</strong></div>
+            <div class="checkout-summary" id="checkout-summary" role="status" aria-live="polite" hidden></div>
+            <p class="checkout-order-note">Ongkir, biaya layanan, dan biaya lain akan mengikuti respons live Scalev setelah tujuan, kurir, dan pembayaran dipilih.</p>
+            <a class="text-link" href="/cart/">Tambah atau ubah produk <span aria-hidden="true">→</span></a>
+            <div class="checkout-form-actions">
+              <a class="button button-outline" href="/cart/">Kembali ke keranjang</a>
+              <button class="button button-dark" id="submit-checkout" form="checkout-form" type="submit">Buat pesanan <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="form-status" id="checkout-status" role="status" aria-live="polite"></p>
+            <p class="checkout-submit-note">Setelah ini kamu diarahkan ke halaman pembayaran Scalev.</p>
           </aside>
         </div>
       </div>
