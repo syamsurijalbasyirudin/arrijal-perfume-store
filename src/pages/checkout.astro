@@ -1,5 +1,8 @@
 ---
 import '../styles/global.css';
+import SiteHeader from '../components/site-header.astro';
+import SiteFooter from '../components/site-footer.astro';
+import Breadcrumbs from '../components/breadcrumbs.astro';
 
 const apiBase = import.meta.env.PUBLIC_SCALEV_API_BASE || 'https://api.scalev.com';
 const storeId = import.meta.env.PUBLIC_SCALEV_STORE_ID || 'store_f3UzvGjBWAlzmqgnRKYbZWnE';
@@ -17,32 +20,11 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
     <title>Checkout — Arrijal Perfume</title>
   </head>
   <body data-api-base={apiBase} data-store-id={storeId} data-storefront-key={storefrontKey}>
-    <div class="cart-promo-bar" role="note">
-      <span>ARRIJAL PERFUME</span>
-      <i aria-hidden="true"></i>
-      <span>Harga dan varian mengikuti katalog live Scalev</span>
-    </div>
-    <header class="site-header cart-page-header checkout-page-header">
-      <div class="shell cart-header-inner">
-        <a class="button button-ghost cart-back-link" href="/cart/" aria-label="Kembali ke keranjang">← <span>Kembali</span></a>
-        <a class="brand cart-brand" href="/" aria-label="Arrijal Perfume"><strong>ARRIJAL</strong><span>PARFUM</span></a>
-        <div class="cart-header-actions">
-          <a class="cart-search-link" href="/#katalog" aria-label="Cari parfum">⌕</a>
-          <a class="cart-header-icon" href="/cart/" aria-label="Buka keranjang">
-            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="9" cy="20" r="1.6" fill="currentColor"></circle>
-              <circle cx="19" cy="20" r="1.6" fill="currentColor"></circle>
-              <path d="M2.5 3h3l2.4 12h11.4l2-8.5H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-            <span class="cart-badge" id="cart-count">0</span>
-          </a>
-        </div>
-      </div>
-    </header>
+    <SiteHeader backHref="/cart/" backLabel="Keranjang" currentPage="checkout" />
 
-    <main class="section standalone-main checkout-page">
-      <div class="shell">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Katalog</a><span aria-hidden="true">/</span><span>Checkout</span></nav>
+    <main class="standalone-main checkout-page">
+      <div class="shell page-shell">
+        <Breadcrumbs items={[{ label: 'Katalog', href: '/' }, { label: 'Keranjang', href: '/cart/' }]} current="Checkout" />
         <div class="page-heading compact-heading">
           <span class="eyebrow">Checkout Arrijal</span>
           <h1>Lengkapi pesanan Anda.</h1>
@@ -96,7 +78,7 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
       </div>
     </main>
 
-    <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 Arrijal Perfume</span><span>Data pembayaran diproses melalui Scalev.</span></div></div></footer>
+    <SiteFooter note="Data pembayaran diproses melalui Scalev." />
 
     <script>
       import '../scripts/checkout';
