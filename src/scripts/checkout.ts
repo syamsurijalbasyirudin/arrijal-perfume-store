@@ -43,8 +43,6 @@ const paymentMethodSelect = byId<HTMLSelectElement>('payment-method');
 const paymentMethodsContainer = byId<HTMLDivElement>('payment-methods');
 const locationSearch = byId<HTMLInputElement>('location-search');
 const locationResults = byId<HTMLDivElement>('location-results');
-const postalCodeInput = byId<HTMLInputElement>('shipping-postal-code');
-const postalCodeOptions = byId<HTMLDivElement>('postal-code-options');
 const shippingHelp = byId<HTMLElement>('shipping-help');
 let locationSearchTimer: ReturnType<typeof setTimeout> | undefined;
 let locationRequestId = 0;
@@ -53,6 +51,7 @@ const shippingOptions = byId<HTMLDivElement>('shipping-options');
 const checkoutSummary = byId<HTMLDivElement>('checkout-summary');
 const submitCheckout = byId<HTMLButtonElement>('submit-checkout');
 let postalCodeRequestId = 0;
+let selectedPostalCode = '';
 let shippingRequestId = 0;
 let shippingLoadTimer: ReturnType<typeof setTimeout> | undefined;
 
@@ -151,62 +150,42 @@ function postalCodesFromResponse(value: unknown): string[] {
   return direct ? [direct] : [];
 }
 
-function renderPostalCodeOptions(codes: string[]): void {
-  postalCodeOptions.replaceChildren();
-  postalCodeOptions.hidden = codes.length <= 1;
-  codes.forEach((code) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.setAttribute('role', 'option');
-    button.textContent = code;
-    button.addEventListener('click', () => {
-      postalCodeInput.value = code;
-      postalCodeOptions.hidden = true;
-      invalidateQuote();
-      void loadShippingOptionsAutomatically();
-    });
-    postalCodeOptions.append(button);
-  });
-}
-
 async function loadPostalCodes(choice: LocationChoice): Promise<void> {
   const requestId = ++postalCodeRequestId;
-  postalCodeOptions.replaceChildren();
-  postalCodeOptions.hidden = true;
-  postalCodeInput.value = choice.postalCode || '';
+  selectedPostalCode = choice.postalCode || '';
   const knownCodes = [...(choice.postalCodes || [])];
   if (choice.postalCode && !knownCodes.includes(choice.postalCode)) knownCodes.unshift(choice.postalCode);
   if (knownCodes.length) {
-    renderPostalCodeOptions(knownCodes);
     if (knownCodes.length === 1) {
-      postalCodeInput.value = knownCodes[0];
+      selectedPostalCode = knownCodes[0];
       await loadShippingOptionsAutomatically();
     } else {
-      setShippingHelp('Pilih salah satu kode pos. Pilihan kurir akan muncul otomatis.');
+      selectedPostalCode = '';
+      setShippingHelp('Lokasi ini memiliki beberapa kode pos. Pilih kelurahan yang lebih spesifik agar kurir dapat dimuat otomatis.', 'error');
     }
     return;
   }
-  setShippingHelp('Mengambil kode pos untuk lokasi ini…');
+  setShippingHelp('Menyiapkan tujuan pengiriman secara otomatis…');
   try {
     const { data } = await client.fetch<unknown>(`/public/locations/${encodeURIComponent(String(choice.id))}/postal-codes`);
     if (requestId !== postalCodeRequestId || selectedLocation?.id !== choice.id) return;
     const codes = postalCodesFromResponse(data);
-    if (!codes.length) {
-      setShippingHelp('Isi kode pos agar pilihan kurir dapat dimuat otomatis.', 'error');
-      postalCodeInput.focus();
+    if (codes.length !== 1) {
+      selectedPostalCode = '';
+      setShippingHelp(
+        codes.length
+          ? 'Lokasi ini memiliki beberapa kode pos. Pilih kelurahan yang lebih spesifik agar kurir dapat dimuat otomatis.'
+          : 'Kode pos untuk lokasi ini belum tersedia sehingga kurir belum dapat dimuat.',
+        'error'
+      );
       return;
     }
-    renderPostalCodeOptions(codes);
-    if (codes.length === 1) {
-      postalCodeInput.value = codes[0];
-      await loadShippingOptionsAutomatically();
-    } else {
-      setShippingHelp('Pilih salah satu kode pos. Pilihan kurir akan muncul otomatis.');
-    }
+    selectedPostalCode = codes[0];
+    await loadShippingOptionsAutomatically();
   } catch (error) {
     if (requestId !== postalCodeRequestId) return;
-    setShippingHelp(`Kode pos belum dapat dimuat: ${errorMessage(error)}. Isi kode pos untuk melanjutkan.`, 'error');
-    postalCodeInput.focus();
+    selectedPostalCode = '';
+    setShippingHelp(`Tujuan pengiriman belum dapat disiapkan: ${errorMessage(error)}.`, 'error');
   }
 }
 
@@ -278,20 +257,15 @@ async function loadPayments(): Promise<void> {
   renderPaymentMethods();
 }
 
-function clearLocationFields(): void {
-  field('shipping-subdistrict').value = '';
-  field('shipping-city').value = '';
-  field('shipping-province').value = '';
-  field('shipping-postal-code').value = '';
-  postalCodeOptions.replaceChildren();
-  postalCodeOptions.hidden = true;
+function clearLocationSelectionData(): void {
+  selectedPostalCode = '';
 }
 
 function resetLocationSelection(): void {
   postalCodeRequestId += 1;
   if (selectedLocation) {
     selectedLocation = null;
-    clearLocationFields();
+    clearLocationSelectionData();
     invalidateQuote();
   }
 }
@@ -314,7 +288,7 @@ function scheduleLocationSearch(): void {
   const query = locationSearch.value.trim();
   locationResults.replaceChildren();
   if (query.length === 0) {
-    setCheckoutStatus('Ketik nama kecamatan atau kota untuk melihat pilihan.');
+    setCheckoutStatus('Ketik nama kecamatan atau kelurahan untuk melihat pilihan.');
     return;
   }
   if (query.length < 3) {
@@ -335,7 +309,7 @@ async function searchLocations(query: string, requestId: number): Promise<void> 
     const choices = dataArray(data);
     locationResults.replaceChildren();
     if (!choices.length) {
-      setCheckoutStatus('Lokasi belum ditemukan. Coba ejaan atau nama kota lain.', 'error');
+      setCheckoutStatus('Lokasi belum ditemukan. Coba ejaan atau nama kecamatan atau kelurahan lain.', 'error');
       return;
     }
     choices.slice(0, 8).forEach((choice) => {
@@ -396,30 +370,19 @@ function selectLocation(choice: LocationChoice): void {
   selectedLocation = choice;
   invalidateQuote();
   locationSearch.value = choice.display;
-  field('shipping-subdistrict').value = choice.subdistrictName || '';
-  field('shipping-city').value = choice.cityName || '';
-  field('shipping-province').value = choice.provinceName || '';
-  postalCodeInput.value = choice.postalCode || '';
-  postalCodeOptions.replaceChildren();
-  postalCodeOptions.hidden = true;
   locationResults.replaceChildren();
   locationResults.removeAttribute('aria-busy');
   const selected = document.createElement('p');
   selected.setAttribute('role', 'status');
   selected.textContent = `Lokasi dipilih: ${choice.display}`;
   locationResults.append(selected);
-  setCheckoutStatus('Lokasi dipilih. Menyiapkan kode pos dan pilihan kurir…');
+  setCheckoutStatus('Lokasi dipilih. Menyiapkan pilihan kurir…');
   void loadPostalCodes(choice);
 }
 
-function field(id: string): HTMLInputElement {
-  return byId<HTMLInputElement>(id);
-}
-
 function destination(): { location_id: number; postal_code: string } | null {
-  const postalCode = field('shipping-postal-code').value.trim();
-  if (!selectedLocation || !postalCode) return null;
-  return { location_id: selectedLocation.id, postal_code: postalCode };
+  if (!selectedLocation || !selectedPostalCode) return null;
+  return { location_id: selectedLocation.id, postal_code: selectedPostalCode };
 }
 
 async function loadShippingOptionsAutomatically(): Promise<void> {
@@ -429,7 +392,7 @@ async function loadShippingOptionsAutomatically(): Promise<void> {
     return;
   }
   if (!target) {
-    setShippingHelp('Pilih lokasi dan isi kode pos untuk memuat pilihan kurir.', 'error');
+    setShippingHelp('Pilih kecamatan atau kelurahan untuk memuat pilihan kurir.', 'error');
     return;
   }
   if (!liveCatalogLoaded || !livePricingVerified || !paymentMethods.length || !cart.length) {
@@ -562,9 +525,9 @@ async function submitOrder(event: SubmitEvent): Promise<void> {
     customer_name: String(formData.get('customer_name') || '').trim(),
     customer_phone: String(formData.get('customer_phone') || '').trim(),
     shipping_address: String(formData.get('shipping_address') || '').trim(),
-    shipping_province: String(formData.get('shipping_province') || '').trim(),
-    shipping_city: String(formData.get('shipping_city') || '').trim(),
-    shipping_subdistrict: String(formData.get('shipping_subdistrict') || '').trim(),
+    shipping_province: selectedLocation?.provinceName || '',
+    shipping_city: selectedLocation?.cityName || '',
+    shipping_subdistrict: selectedLocation?.subdistrictName || '',
     shipping_postal_code: target.postal_code,
     shipping_location_id: target.location_id,
     courier_service_id: selectedShipping.courierServiceId,
@@ -625,10 +588,6 @@ async function hydrateCheckout(): Promise<void> {
 
 locationSearch.addEventListener('input', scheduleLocationSearch);
 paymentMethodSelect.addEventListener('change', () => {
-  invalidateQuote();
-  scheduleShippingOptionsLoad();
-});
-postalCodeInput.addEventListener('input', () => {
   invalidateQuote();
   scheduleShippingOptionsLoad();
 });
