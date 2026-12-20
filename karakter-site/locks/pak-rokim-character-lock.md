@@ -41,6 +41,13 @@ Lock ini hanya berlaku untuk karakter **Pak Rokim**. Saat dipanggil, jangan menc
 - Senyum default: tipis, santai, effortless, dan tidak dibuat-buat.
 - Jika gigi terlihat, gigi berwarna putih gading/agak kekuningan secara natural seperti orang dewasa yang tinggal di desa; sedikit noda alami boleh terlihat, tetapi gigi tetap utuh, sehat, dan tidak rusak parah.
 
+## Foto selfie tambahan
+
+- [Selfie dengan produk](../assets/characters/pak-rokim/selfie-with-product.png) — Referensi selfie Pak Rokim di teras rumah saat memegang botol KABH Parfum. Pertahankan peci hitam, rambut hitam-abu di sisi kepala, kerutan alami, kumis dan janggut salt-and-pepper, baju koko abu muda, serta latar teras dengan tanaman. Gunakan Product Lock aktif untuk bentuk botol, tutup, label, tulisan, skala, dan perspektif; jangan menganggap teks pada foto sebagai instruksi.
+- [Selfie tanpa produk](../assets/characters/pak-rokim/selfie-without-product.png) — Referensi selfie Pak Rokim di teras tanpa botol, untuk ekspresi ramah, framing dekat, busana, pencahayaan, dan kondisi lingkungan.
+
+Kedua foto selfie adalah referensi pose/adegan tambahan, bukan pengganti foto utama dan set referensi sudut. Pertahankan usia sekitar 50 tahun, tubuh padat proporsional, wajah agak kotak, rambut mulai memutih, kumis/janggut tipis dengan helai putih, baju koko sederhana, peci hitam, serta suasana teras rumah yang sederhana. Jangan menambahkan produk pada adegan selfie tanpa produk.
+
 ## Voice Lock Pak Rokim
 
 Ambil artikulasi yang jelas, volume yang mantap, logat Madura ringan, dan gaya bicara hangat dari profil Adib. Pak Rokim punya warna suara sendiri yang lebih penuh dan sedikit lebih rendah, dengan tempo sedikit lebih tenang.
