@@ -1,6 +1,6 @@
 # Character Lock — Kiara V1
 
-**Foto utama aktif di arsip web** — `../assets/characters/kiara/closeup-front.png` adalah foto close-up depan terbaru yang dipakai halaman karakter. Foto close-up sebelumnya disimpan sebagai arsip di `../assets/characters/kiara/archive/closeup-front-previous.png`.
+**Foto utama aktif di arsip web** — `../assets/characters/kiara/closeup-front.png` adalah foto close-up depan terbaru yang dipakai halaman karakter. Foto close-up sebelum pembaruan ini disimpan sebagai arsip di `../assets/characters/kiara/archive/closeup-front-before-latest-update.png`; arsip close-up sebelumnya tetap tersimpan di `../assets/characters/kiara/archive/closeup-front-previous.png`.
 
 **Status aktif.** Gunakan profil ini saat pengguna menyebut Kiara, termasuk saat ia hanya terdengar sebagai narator. Ketujuh foto berikut adalah acuan resmi Kiara.
 
