@@ -1,5 +1,7 @@
 # Character Lock — Gus Abdur
 
+**Foto utama aktif di arsip web** — `../assets/characters/gus-abdur/closeup-front.png` adalah foto close-up depan terbaru yang dipakai halaman karakter. Foto close-up sebelumnya disimpan sebagai arsip di `../assets/characters/gus-abdur/archive/closeup-front-previous.png`.
+
 **Pemanggil** — “Gus Abdur”, “pakai Gus Abdur”, “gunakan Gus Abdur” atau “panggil Gus Abdur”.
 
 **Foto utama** — [Close-up depan, senyum tipis](gus-abdur-keffiyeh-closeup-depan.png). Gunakan foto ini sebagai acuan utama identitas, tekstur kulit, bentuk bibir dan gigi di Flow. Senyum di foto adalah acuan saat berpose. Ketika berbicara, ikuti gerak mulut alami di bawah.
