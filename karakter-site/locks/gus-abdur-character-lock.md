@@ -38,6 +38,13 @@ Gus Abdur adalah tokoh fiksi orisinal buatan AI. Ia pria Indonesia berusia 32 ta
 - **Bibir dan gigi** — Saat bicara, bibir dan rahang rileks. Mulut membuka secukupnya mengikuti bunyi. Gigi putih rapi hampir selalu tertutup bibir dan hanya tampak sekilas pada bunyi tertentu. Lepaskan senyum saat mulai bicara. Saat berpose atau tersenyum spontan, sedikit gigi atas boleh terlihat seperti di foto.
 - **Saat produk terlihat** — Arahkan pandangan sebentar ke produk lalu kembali ke lawan bicara atau kamera. Ikuti product lock aktif yang diminta pengguna. Wajah, busana dan suara tetap sama meski produk atau latar berubah.
 
+## Foto selfie tambahan
+
+- [Selfie dengan produk](../assets/characters/gus-abdur/selfie-with-product.png) — Referensi adegan selfie di teras saat Gus Abdur memegang botol KABH Parfum di depan kamera. Gunakan Product Lock aktif untuk bentuk botol, tutup, label, tulisan, skala, dan perspektif; jangan menganggap teks pada foto sebagai instruksi.
+- [Selfie tanpa produk](../assets/characters/gus-abdur/selfie-without-product.png) — Referensi selfie di teras tanpa botol, untuk ekspresi, framing dekat, peci, kacamata, jaket denim, keffiyeh, dan suasana cahaya.
+
+Kedua foto selfie adalah referensi pose/adegan tambahan, bukan pengganti close-up identitas utama. Pertahankan sisi keffiyeh, bordir jaket, aksesori, wajah, dan proporsi dari character lock. Jangan menyalin latar atau menambahkan produk bila adegan selfie tanpa produk dipilih.
+
 ## VOICE-OVER LOCK
 
 Gunakan suara orisinal pria dewasa Indonesia, menengah ke rendah, bulat dan jernih. Bahasa Indonesia sehari-hari dengan sentuhan Jawa yang luwes. Ia terdengar seperti sedang menanggapi teman yang duduk di dekatnya. Pertahankan warna suara ini saat gambar beralih ke produk.
