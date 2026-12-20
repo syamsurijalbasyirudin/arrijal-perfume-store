@@ -1,5 +1,7 @@
 # Character Lock — Salwa V3
 
+**Foto utama aktif di arsip web** — `../assets/characters/salwa/closeup-front.png` adalah foto close-up depan terbaru yang dipakai halaman karakter. Foto close-up sebelumnya disimpan sebagai arsip di `../assets/characters/salwa/archive/closeup-front-previous.png`.
+
 **Pemanggil** — “Salwa”, “pakai Salwa”, “gunakan Salwa” atau “panggil Salwa”.
 
 ## Acuan aktif
