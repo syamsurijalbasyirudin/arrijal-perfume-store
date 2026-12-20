@@ -1,5 +1,7 @@
 # Character Lock — Adib V4
 
+**Foto utama aktif di arsip web** — `../assets/characters/adib/closeup-front.png` adalah foto close-up depan terbaru yang dipakai halaman karakter. Foto close-up sebelumnya disimpan sebagai arsip di `../assets/characters/adib/archive/closeup-front-previous.png`.
+
 ## Foto acuan aktif
 
 - [Close-up depan](adib-closeup-depan-v4.png) — Acuan utama wajah dan senyum tipis. Ikuti bentuk alis, jarak mata, garis bibir, kumis dan janggut.
