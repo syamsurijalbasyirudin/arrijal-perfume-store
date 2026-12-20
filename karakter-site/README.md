@@ -15,14 +15,15 @@ Static HTML/CSS pages built from `KABH-Product-Lock-dan-Character-Lock.zip`.
 Every character page follows the same lock-sheet order:
 
 1. Foto utama dan kartu tokoh
-2. Referensi visual
+2. Referensi visual dan arahan penggunaan reference image
 3. Foto tambahan (placeholder sampai aset tersedia)
 4. Varian / adegan khusus (placeholder sampai lock tersedia)
 5. Ciri fisik dan pakaian/barang
 6. Cara bicara, kalimat khas, dan tone suara
-7. Setting dan kamera
-8. Prompt AI siap pakai (placeholder yang siap diisi)
+7. Variasi pose dan setting
+8. Prompt image generation, prompt produk, dan negative prompt
 9. Aturan konsistensi: selalu / jangan
+10. Checklist audit hasil gambar terhadap character lock
 
 There is no backend, API, database, external font, external script, or Scalev dependency in this folder.
 
