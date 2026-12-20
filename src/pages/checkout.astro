@@ -62,20 +62,10 @@ const storefrontKey = import.meta.env.PUBLIC_SCALEV_STOREFRONT_API_KEY || '';
               </div>
               <div class="checkout-grid checkout-grid-single">
                 <div class="field full location-field">
-                  <label for="location-search">Kelurahan atau kecamatan <span class="field-required">*</span></label>
-                  <input id="location-search" type="search" placeholder="Ketik nama kecamatan atau kota" autocomplete="off" aria-controls="location-results" aria-autocomplete="list" />
-                  <small class="field-note">Mulai mengetik, lalu pilih lokasi dari daftar yang muncul.</small>
-                  <div class="location-results" id="location-results" role="listbox" aria-live="polite" aria-label="Pilihan lokasi"></div>
-                </div>
-                <div class="checkout-location-details">
-                  <div class="field"><label for="shipping-subdistrict">Kecamatan</label><input id="shipping-subdistrict" name="shipping_subdistrict" required readonly /></div>
-                  <div class="field"><label for="shipping-city">Kota/kabupaten</label><input id="shipping-city" name="shipping_city" required readonly /></div>
-                  <div class="field"><label for="shipping-province">Provinsi</label><input id="shipping-province" name="shipping_province" required readonly /></div>
-                  <div class="field">
-                    <label for="shipping-postal-code">Kode pos <span class="field-required">*</span></label>
-                    <input id="shipping-postal-code" name="shipping_postal_code" required autocomplete="postal-code" inputmode="numeric" />
-                    <div class="postal-code-options" id="postal-code-options" role="listbox" aria-live="polite" aria-label="Pilihan kode pos" hidden></div>
-                  </div>
+                  <label for="location-search">Kecamatan atau kelurahan <span class="field-required">*</span></label>
+                  <input id="location-search" type="search" placeholder="Ketik kecamatan atau kelurahan" autocomplete="off" aria-controls="location-results" aria-autocomplete="list" />
+                  <small class="field-note">Pilih satu lokasi dari daftar. Provinsi, kabupaten, dan kode pos disesuaikan otomatis.</small>
+                  <div class="location-results" id="location-results" role="listbox" aria-live="polite" aria-label="Pilihan kecamatan atau kelurahan"></div>
                 </div>
                 <div class="field full">
                   <label for="shipping-address">Alamat lengkap <span class="field-required">*</span></label>
