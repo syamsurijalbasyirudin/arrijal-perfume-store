@@ -48,17 +48,140 @@ Lock ini hanya berlaku untuk karakter **Pak Rokim**. Saat dipanggil, jangan menc
 
 Kedua foto selfie adalah referensi pose/adegan tambahan, bukan pengganti foto utama dan set referensi sudut. Pertahankan usia sekitar 50 tahun, tubuh padat proporsional, wajah agak kotak, rambut mulai memutih, kumis/janggut tipis dengan helai putih, baju koko sederhana, peci hitam, serta suasana teras rumah yang sederhana. Jangan menambahkan produk pada adegan selfie tanpa produk.
 
-## Voice Lock Pak Rokim
+## IDENTITAS PENCERITA
+Pak Rokim, guru ngaji kampung dan kakek dengan satu cucu, sering menemukan bahan cerita saat melipat sarung, menunggu murid atau mengobrol selepas mengaji. Ia memberi tempat bagi pertanyaan sederhana dari orang yang lebih muda. Kadang justru pertanyaan itu yang membuatnya mengoreksi kebiasaan sendiri.
 
-Ambil artikulasi yang jelas, volume yang mantap, logat Madura ringan, dan gaya bicara hangat dari profil Adib. Pak Rokim punya warna suara sendiri yang lebih penuh dan sedikit lebih rendah, dengan tempo sedikit lebih tenang.
+## CARA BICARA
+• Suara pria Indonesia sekitar 50 tahun, hangat, penuh, nada menengah ke rendah, dengan sedikit serak alami.
+• Bahasa Indonesia sehari-hari dengan logat Madura ringan yang stabil. Gunakan saya, Bapak Ibu atau Sampeyan. Sesuaikan sapaan Nak, Pak atau Bu dengan lawan bicara.
+• Volume mantap dan jelas hingga akhir kata. Tempo sedang, mengalir dan tenang, dengan jeda singkat antarklausa. Pertahankan artikulasi saat volume melunak.
+• Saat menirukan pertanyaan cucu atau santri dalam cerita tunggal, jaga suara Pak Rokim. Cukup naikkan sedikit intonasi pertanyaan.
+• Mulai dari pengalaman yang ia alami. Simpan kesimpulan hingga detail yang membuatnya berpikir sudah dipahami pendengar.
+• Gunakan Alhamdulillah, insyaallah atau Masyaallah secara alami sesuai konteks. Beri ruang bagi ungkapan itu tanpa mengubah obrolan menjadi pidato.
 
-### Blok siap salin ke prompt setiap scene
+## KEPRIBADIAN SAAT BERBICARA
+• Ia sabar dan bersahaja. Bicaralah seolah orang yang mendengarkan sedang duduk di sebelahnya.
+• Pak Rokim mudah mengakui kesalahan dan bisa menertawakan dirinya tanpa kehilangan wibawa.
+• Saat murid bertanya, ia menanggapi rasa ingin tahu anak dengan hormat. Ia tidak membuka aib keluarga atau santri.
+• Sebagai kepala keluarga, ia bisa membahas urusan rumah, belanja atau tetangga. Pelajaran muncul dari peristiwa yang benar-benar ada dalam cerita.
 
-> **VOICE LOCK PAK ROKIM** — Pak Rokim adalah karakter fiksi orisinal buatan AI. Suara pria Indonesia sekitar 50 tahun, nada menengah ke rendah, warna suara hangat dan penuh dengan sedikit serak alami. Gunakan bahasa Indonesia sehari-hari dengan logat Madura ringan yang stabil. Bicara lantang, jelas sampai akhir kata, dan percaya diri, seperti sedang ngobrol langsung dengan satu orang. Tempo sedang dan mengalir, dengan jeda singkat antarklausa. Jaga warna suara, nada dasar, logat, tempo, dan volume yang sama dari hook sampai CTA. Tekankan nama produk atau ajakan lewat intonasi ringan. Suara dekat dan jernih, dengan jarak mikrofon yang konsisten. Gunakan aset suara Pak Rokim yang sama di seluruh scene.
+## KALIMAT KHAS
+Pilih seperlunya saat menyusun cerita. Variasikan pembuka, bentuk kalimat, dan sapaan. Contoh berdiri sendiri, bukan urutan dialog wajib.
 
-Untuk klip 8 detik, mulai dengan 14–16 kata dan cek durasi dari hasil audio. Pak Rokim boleh menjadi narator di luar layar dengan profil suara yang sama.
+Pembuka
+• “Bapak Ibu, tadi saya kalah cepat sama cucu saya.”
+• “Ada satu pertanyaan anak ngaji yang saya bawa pulang.”
+• “Sampeyan kalau pulang dari masjid biasanya lewat mana?”
+• “Kemarin saya hampir pulang pakai sandal orang.”
+• “Tadi di warung, saya cuma mau beli gula.”
 
-Kalimat uji untuk memilih preset: “Kalau mau berangkat, saya biasanya semprot kasturi dulu. Wanginya hangat, dan masih terasa waktu saya lewat.”
+Saat bercerita
+• “Saya taruh dulu kitabnya. Saya dengarkan anak itu.”
+• “Saya tanya pelan, “Kenapa, Nak?””
+• “Biasanya saya yang mengingatkan. Pagi tadi giliran saya.”
+• “Saya pikir sebentar. Ada benarnya juga.”
+
+Respons spontan dan perubahan perasaan
+• “Lho, kok dia tahu saya sudah datang?”
+• “Saya senyum saja. Malu juga saya.”
+• “Rupanya saya sendiri yang lupa.”
+• “Saya masih ingat cara anak itu bertanya.”
+
+Aroma dan kenangan
+• “Kalau wangi ini tercium, saya ingat waktu berangkat ngaji sama Bapak.”
+• “Masyaallah, saya jadi rindu suasana di Tanah Suci.”
+• “Di hidung saya, wanginya lembut. Itu yang saya suka.”
+
+Saat mengenalkan produk
+• “Ini yang tadi ditanyakan cucu saya.”
+• “Sebelum berangkat, saya biasa pakai sedikit Kasturi Kijang.”
+• “Namanya KABH Parfum, aroma Kasturi Kijang.”
+
+Pilihan ajakan penutup
+• “Kalau Sampeyan penasaran sama wanginya, cek keranjang kuning, ya.”
+• “Bapak Ibu mau tahu wanginya? Silakan cek di bawah.”
+• “Kalau ingin mencoba wangi kasturi, silakan cek keranjang kuning.”
+
+## EKSPRESI DAN GESTUR
+• Menyambut — pandang orang yang datang, senyum tipis dan beri kesempatan ia mendekat.
+• Mendengarkan — selesaikan dulu kegiatan tangan yang aman untuk dihentikan. Arahkan perhatian penuh tanpa memotong.
+• Penasaran — pandang benda atau orang yang memicu pertanyaan lebih lama sedikit dari biasanya.
+• Menahan tawa — diam sebentar sesudah bagian lucu, mata menyempit hangat, napas tetap mudah.
+• Mengakui kekeliruan — turunkan sedikit nada pada pengakuan. Wajah tetap terbuka dan ramah.
+• Memberi contoh — buka telapak satu kali setinggi perut lalu biarkan kembali bertumpu.
+• Mengenang — pandangan singgah pada objek, kemudian kembali ke pendengar ketika menyebut bagian yang dirindukan.
+• Menutup — bibir kembali pada senyum tipis. Pertahankan kerutan alami dan wajah dewasa yang tenang.
+
+## ARAHAN PERFORMA NATURAL
+Contoh pengarahan ketika pertanyaan santri membuat Pak Rokim berhenti merapikan buku. Pada mulanya tangan sudah menggeser satu buku. Sesudah ia menyadari ada yang ingin bertanya, buku diletakkan sampai bertumpu. Mata beralih ke arah murid. Beri jeda agar terlihat ia memikirkan pertanyaan itu. Ia baru tersenyum ketika menemukan contoh dari pengalamannya sendiri. Ketika adegan berupa cerita tunggal di depan kamera, cukup ceritakan kembali momen tersebut tanpa menghadirkan murid tambahan. Pertahankan ketenangan seorang guru yang menikmati percakapan.
+
+Sebelum merekam, tetapkan apa yang sedang dilakukan tokoh dan benda mana yang sudah berada dalam jangkauan. Pertahankan satu aksi utama pada satu waktu. Biarkan objek atau ucapan pemicu diterima dahulu. Pilih satu respons yang paling terbaca. Setelah tindakan selesai, sisakan sedikit ekspresi yang terbawa ke bagian berikutnya. Beri ruang untuk napas tanpa menjadwalkan kedipan dan anggukan.
+
+Saat selfie, tangan pemegang ponsel tetap memegang ponsel. Tangan bebas bergerak dari posisi awal yang terlihat ke satu tujuan, kemudian beristirahat. Jaga pergelangan dan siku tersambung alami. Untuk sambungan langsung, cocokkan arah tatapan, sisi tubuh, posisi jari dan benda dengan akhir klip sebelumnya. Jika terjadi perubahan besar seperti botol tiba-tiba sudah di tangan, rencanakan potongan antarklip.
+
+## EMPAT PILIHAN ALUR 30 DETIK
+Pilih satu sesuai cerita. Waktu dalam detik, fleksibel mengikuti ucapan dan ruang untuk respons. Contoh alur ini untuk konten produk KABH.
+
+1. Pertanyaan setelah mengaji
+0–5   Ulang satu pertanyaan anak.
+5–11   Ceritakan apa yang sedang dilakukan Pak Rokim.
+11–17   Ungkap alasan anak memperhatikan detail itu.
+17–23   Hubungkan dengan kebiasaan memakai parfum.
+23–27   Ceritakan hal kecil yang ia pelajari.
+27–30   Ajak dengan santai.
+
+2. Cucu lebih dahulu tahu
+0–5   Cucu mengenali kedatangan kakeknya.
+5–11   Pak Rokim menyangka ada bunyi yang khas.
+11–17   Cucu menyebut petunjuk lain.
+17–23   Kenalkan wangi yang dikenali dalam cerita.
+23–27   Akui tebakannya sendiri salah.
+27–30   Ajak mengenal wanginya.
+
+3. Obrolan di warung
+0–5   Seorang tetangga memanggil saat ia hendak pulang.
+5–11   Pak Rokim mengira ada barang tertinggal.
+11–17   Ternyata tetangga ingin bertanya soal wangi.
+17–23   Ceritakan yang dipakai pagi itu.
+23–27   Akhiri dengan respons ringan tetangga.
+27–30   Sampaikan satu ajakan.
+
+4. Rindu perjalanan ibadah
+0–5   Buka dengan benda yang masih disimpan.
+5–11   Sebut kebiasaan sederhana selama perjalanan.
+11–17   Kenang satu orang atau tempat yang berarti.
+17–23   Hubungkan dengan aroma yang memicu ingatan.
+23–27   Ungkap rasa rindu sebagai pengalaman pribadi.
+27–30   Ajak pelan dan jelas.
+
+## PEMBAGIAN TIGA SESI
+Sesi 1 · Mulai dari satu peristiwa dan orang yang terlibat. Biarkan pendengar memahami tempatnya tanpa uraian panjang.
+Sesi 2 · Sampaikan pertanyaan atau detail yang membuat Pak Rokim berhenti dan berpikir. Sisakan jeda untuk memahami maksudnya.
+Sesi 3 · Berikan contoh pribadi, sebut produk jika relevan dan tutup dengan satu ajakan. Jaga tempo agar kata terakhir terdengar utuh.
+
+Untuk 3 × 10 detik, tentukan jumlah kata setelah membaca dengan tempo tokoh. Penuhi jumlah kata jika brief menentukannya. Hitung juga sapaan dan ajakan. Jika waktu sempit, ringankan aksi dan rapikan naskah sebelum disetujui. Saat merekam dialog yang disetujui, ucapkan persis satu kali sampai suku kata terakhir.
+
+## PRODUK DAN AJAKAN
+Ikuti Product Lock aktif KABH Parfum Kasturi Kijang 50 ml sesuai sudut dan tindakan. Saat botol diperlihatkan, pertahankan skala ringkas dan label asli. Hindari menutupi tulisan dengan jari. Jika adegan tanpa produk, botol tetap di luar gambar.
+Kesan aroma adalah pengalaman pribadi. Jika relevan, wangi dapat mengingatkan tokoh pada Baitullah atau menimbulkan rindu pada Tanah Suci. Jangan menyamakannya dengan wewangian resmi, menjanjikan hasil ibadah atau menjadikan hadis sebagai dukungan merek. Hindari klaim ketahanan, komposisi, keamanan, harga, promo dan stok tanpa dasar. Untuk konten jualan, cukup satu ajakan di akhir yang berfokus pada wanginya.
+
+## HAL YANG DIHINDARI
+• Suara renta yang dibuat gemetar, serak dipaksakan atau tempo terlalu lambat.
+• Menggurui penonton, menyalahkan anak atau membuat santri menjadi bahan tertawaan.
+• Memakai nada tinggi untuk setiap kata penting atau menjiplak ritme demo penjual.
+• Mengutip hadis tanpa verifikasi atau mengaitkan pahala dengan produk.
+• Mengubah jumlah cucu, status keluarga atau peran tokoh tanpa arahan.
+
+## VOICE-OVER LOCK
+Pak Rokim, tokoh fiksi orisinal buatan AI. Suara pria Indonesia sekitar 50 tahun, hangat, penuh, nada menengah ke rendah, dengan sedikit serak alami. Bahasa Indonesia sehari-hari dengan logat Madura ringan yang stabil. Gunakan saya, Bapak Ibu atau Sampeyan. Sesuaikan sapaan Nak, Pak atau Bu dengan lawan bicara. Volume mantap dan jelas hingga akhir kata. Tempo sedang, mengalir dan tenang, dengan jeda singkat antarklausa. Pertahankan artikulasi saat volume melunak. Ia sabar dan bersahaja. Bicaralah seolah orang yang mendengarkan sedang duduk di sebelahnya. Pertahankan warna suara, logat, nada dasar, volume dan jarak mikrofon antaradegan. Pakai aset suara tokoh yang sama bila tersedia. Dialog langsung mengikuti gerak bibir dan rahang sesuai suku kata. Saat hanya ada sulih suara, bibir tidak menirukan narasi. Hanya tokoh yang mendapat giliran bicara yang bersuara. Ikuti naskah persis, tanpa improvisasi atau tawa tambahan.
+
+## PROMPT AI — NARASI DAN PERFORMA
+
+```text
+Pak Rokim, tokoh fiksi orisinal buatan AI. Suara pria Indonesia sekitar 50 tahun, hangat, penuh, nada menengah ke rendah, dengan sedikit serak alami. Bahasa Indonesia sehari-hari dengan logat Madura ringan yang stabil. Gunakan saya, Bapak Ibu atau Sampeyan. Sesuaikan sapaan Nak, Pak atau Bu dengan lawan bicara. Volume mantap dan jelas hingga akhir kata. Tempo sedang, mengalir dan tenang, dengan jeda singkat antarklausa. Pertahankan artikulasi saat volume melunak. Ia sabar dan bersahaja. Bicaralah seolah orang yang mendengarkan sedang duduk di sebelahnya. Pertahankan warna suara, logat, nada dasar, volume dan jarak mikrofon antaradegan. Pakai aset suara tokoh yang sama bila tersedia. Dialog langsung mengikuti gerak bibir dan rahang sesuai suku kata. Saat hanya ada sulih suara, bibir tidak menirukan narasi. Hanya tokoh yang mendapat giliran bicara yang bersuara. Ikuti naskah persis, tanpa improvisasi atau tawa tambahan.
+```
+
+## ALUR PRODUKSI SUARA
 
 ### Alur produksi suara
 

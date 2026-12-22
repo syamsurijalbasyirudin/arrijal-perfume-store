@@ -43,14 +43,16 @@
 
   document.querySelectorAll('.sheet-main-url').forEach((code) => {
     const row = code.closest('.sheet-copy-row');
-    if (row && !row.querySelector('.copy-button')) {
-      const button = document.createElement('button');
+    if (!row) return;
+    let button = row.querySelector('.copy-button');
+    if (!button) {
+      button = document.createElement('button');
       button.type = 'button';
       button.className = 'copy-button';
       button.textContent = 'Copy URL';
       row.append(button);
-      bindButton(button, () => code.textContent.trim(), 'Copy URL');
     }
+    bindButton(button, () => button.dataset.copy || code.textContent.trim(), 'Copy URL');
   });
 
   document.querySelectorAll('.sheet-prompt > .copy-button').forEach((button) => {

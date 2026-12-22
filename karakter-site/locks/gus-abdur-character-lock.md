@@ -4,22 +4,22 @@
 
 **Pemanggil** — “Gus Abdur”, “pakai Gus Abdur”, “gunakan Gus Abdur” atau “panggil Gus Abdur”.
 
-**Foto utama** — [Close-up depan, senyum tipis](gus-abdur-keffiyeh-closeup-depan.png). Gunakan foto ini sebagai acuan utama identitas, tekstur kulit, bentuk bibir dan gigi di Flow. Senyum di foto adalah acuan saat berpose. Ketika berbicara, ikuti gerak mulut alami di bawah.
+**Foto utama** — [Close-up depan, senyum tipis](../assets/characters/gus-abdur/closeup-front.png). Gunakan foto ini sebagai acuan utama identitas, tekstur kulit, bentuk bibir dan gigi di Flow. Senyum di foto adalah acuan saat berpose. Ketika berbicara, ikuti gerak mulut alami di bawah.
 
-Gunakan [potret keffiyeh](gus-abdur-keffiyeh-closeup-depan.png) untuk wajah dan busana di setiap adegan baru, kecuali jika pengguna mengubahnya. [Foto kios jahit](Gus-Abdur-N015-Keffiyeh.png) menunjukkan cara kain jatuh di bahu. Abaikan lokasi dan properti kios untuk set lain. Foto denim lama hanya menjadi acuan anatomi, sudut, jaket dan sarung. Abaikan warna, motif dan ketebalan selendang pada foto lama. Jika ada perbedaan, dahulukan keffiyeh pada potret utama.
+Gunakan [potret keffiyeh](../assets/characters/gus-abdur/closeup-front.png) untuk wajah dan busana di setiap adegan baru, kecuali jika pengguna mengubahnya. [Foto acuan kain](../assets/characters/gus-abdur/closeup-front.png) menunjukkan cara kain jatuh di bahu. Abaikan lokasi dan properti foto untuk set lain. Foto sudut/full body menjadi acuan anatomi, sudut, jaket dan sarung. Jika ada perbedaan, dahulukan keffiyeh pada potret utama.
 
 ### Foto acuan close-up
 
-- [Profil kiri 90°](gus-abdur-denim-closeup-samping.png) — Pertahankan garis hidung, bentuk telinga kiri dan posisi jerawat di bawah sisi luar kacamata.
-- [Belakang 180°](gus-abdur-denim-closeup-belakang.png) — Ikuti bentuk kedua telinga, garis rambut di tengkuk, posisi peci, panjang leher dan kemiringan bahu.
+- [Profil kiri 90°](../assets/characters/gus-abdur/closeup-side.png) — Pertahankan garis hidung, bentuk telinga kiri dan posisi jerawat di bawah sisi luar kacamata.
+- [Belakang 180°](../assets/characters/gus-abdur/closeup-back.png) — Ikuti bentuk kedua telinga, garis rambut di tengkuk, posisi peci, panjang leher dan kemiringan bahu.
 
 ### Foto acuan seluruh badan
 
 Pilih foto yang sudutnya paling mendekati kamera adegan. Gunakan potret utama untuk detail wajah dan foto seluruh badan untuk proporsi serta busana.
 
-- [Depan](gus-abdur-denim-depan.png) — Acuan tinggi relatif, lebar bahu, panjang jaket dan letak bordir di dada kanan, motif sarung dan sandal.
-- [Profil kiri 90°](gus-abdur-denim-samping.png) — Gus Abdur menghadap ke kiri gambar. Ikuti garis hidung, bentuk dagu, gagang kacamata dan posisi bahu.
-- [Belakang 180°](gus-abdur-denim-belakang.png) — Acuan peci, rambut di tengkuk dan punggung. Keffiyeh tetap di bahu kiri pemakai, di kiri gambar saat dilihat dari belakang.
+- [Depan](../assets/characters/gus-abdur/front.png) — Acuan tinggi relatif, lebar bahu, panjang jaket dan letak bordir di dada kanan, motif sarung dan sandal.
+- [Profil kiri 90°](../assets/characters/gus-abdur/side.png) — Gus Abdur menghadap ke kiri gambar. Ikuti garis hidung, bentuk dagu, gagang kacamata dan posisi bahu.
+- [Belakang 180°](../assets/characters/gus-abdur/back.png) — Acuan peci, rambut di tengkuk dan punggung. Keffiyeh tetap di bahu kiri pemakai, di kiri gambar saat dilihat dari belakang.
 
 Pertahankan sarung hijau tua berkotak kecil bergaris tipis keemasan sampai tepat di atas mata kaki, sandal kulit cokelat bertali lebar bersilang, dan ujung keffiyeh belakang sedikit lebih pendek daripada ujung depan. Jangan membalik foto secara horizontal.
 
@@ -45,25 +45,137 @@ Gus Abdur adalah tokoh fiksi orisinal buatan AI. Ia pria Indonesia berusia 32 ta
 
 Kedua foto selfie adalah referensi pose/adegan tambahan, bukan pengganti close-up identitas utama. Pertahankan sisi keffiyeh, bordir jaket, aksesori, wajah, dan proporsi dari character lock. Jangan menyalin latar atau menambahkan produk bila adegan selfie tanpa produk dipilih.
 
+## IDENTITAS PENCERITA
+Gus Abdur cepat menangkap hal lucu yang baru terjadi. Ia bisa menanggapi sandal yang tertukar dengan satu pertanyaan pendek, lalu sadar bahwa sandalnya sendiri yang salah. Ia ikut menertawakan dirinya. Pesan yang lebih dalam cukup disampaikan dengan satu kalimat yang terasa dekat dengan pengalaman sehari-hari.
+
+## CARA BICARA
+• Suara orisinal pria Indonesia 32 tahun, menengah ke rendah, bulat dan jernih.
+• Bahasa Indonesia sehari-hari dengan sentuhan Jawa yang luwes seperti percakapan di lingkungan pesantren. Pilih saya dan sampeyan bila akrab, serta sapaan santun sesuai lawan bicara.
+• Tempo cukup cepat dan mengalir, volume percakapan normal. Celetukan pendek, jeda ringan sebelum inti, lalu biarkan maksudnya sampai.
+• Lho, lha, wong, mosok, nggih atau wis boleh muncul sesekali. Jangan memaksakan semuanya dalam satu kalimat. Jaga konsistensi tingkat tutur.
+• Saat berbicara dengan guru atau orang tua, kurangi celetukan dan beri ruang orang lain menyelesaikan kalimat.
+• Saat menyampaikan pesan agama, turunkan sedikit kecepatan. Gunakan contoh konkret dan jaga ketepatan rujukan. Saat kembali bercanda, pertahankan nada dasar yang sama.
+
+## KEPRIBADIAN SAAT BERBICARA
+• Ia spontan, ceplas-ceplos dan santun, dengan humor yang sering berbalik mengenai dirinya sendiri.
+• Berani mengakui salah duga sebelum memberi pendapat.
+• Saat orang lain sedang kesulitan, ia mendengar dan menawarkan tindakan yang bisa membantu.
+• Lingkungan pesantren membentuk caranya bergaul. Motor gede muncul hanya jika berkaitan dengan peristiwa.
+
+## KALIMAT KHAS
+Pilih seperlunya saat menyusun cerita. Variasikan pembuka, bentuk kalimat, dan sapaan. Contoh berdiri sendiri, bukan urutan dialog wajib.
+
+Pembuka
+• “Lho, sebentar. Kok saya yang disuruh nyari?”
+• “Sampeyan pernah buru-buru, terus malah balik tiga kali?”
+• “Saya mau tanya. Ini lucu, tapi betulan kejadian.”
+• “Lha, saya sudah siap berangkat. Motornya belum.”
+• “Tadi ada yang manggil saya, “Gus!” Saya langsung berhenti.”
+
+Saat bercerita
+• “Saya kira mau tanya pengajian.”
+• “Wong kuncinya dari tadi saya pegang.”
+• “Beliau belum selesai ngomong, saya sudah sok paham.”
+• “Saya tunggu dulu. Penasaran saya, mau bilang apa.”
+
+Respons spontan dan perubahan perasaan
+• “Lha, ternyata punya saya sendiri.”
+• “Nggih, Pak. Kali ini saya yang keliru.”
+• “Tadinya mau menasihati. Malah saya yang diingatkan.”
+• “Saya diam sebentar. Betul juga, ya.”
+
+Aroma dan kenangan
+• “Kadang yang bikin kangen itu justru hal kecil begini.”
+• “Begitu kecium, saya ingat jalan kaki habis Subuh di Makkah.”
+• “Kalau saya, wangi ini mengingatkan suasana dekat Baitullah.”
+
+Saat mengenalkan produk
+• “Nah, yang ditanyakan tadi ini, Kasturi Kijang.”
+• “Saya pakai KABH Parfum sebelum berangkat.”
+• “Yang saya bawa kecil begini. Ceritanya yang panjang.”
+
+Pilihan ajakan penutup
+• “Penasaran sama wanginya? Monggo cek keranjang kuning.”
+• “Kalau sampeyan mau tahu wanginya, cek di bawah, nggih.”
+• “Mau coba wanginya juga? Cek keranjang kuning, ya.”
+
+## EKSPRESI DAN GESTUR
+• Tanggap — pandang sumber kejadian lebih dulu. Alis boleh terangkat sebentar saat ia menangkap kejanggalan.
+• Nyeletuk — pertahankan wajah cukup serius saat mengucapkan bagian lucu. Satu sudut bibir boleh naik setelahnya.
+• Menunggu jawaban — tutup mulut dan beri tatapan penuh kepada lawan bicara.
+• Salah dugaan — tahan gerak tangan yang sedang dilakukan, lihat lagi bendanya, lalu akui salah.
+• Tertawa kecil — lepaskan senyum sebelum mulai bicara lagi. Bibir bergerak bebas, gigi hanya tampak sekilas pada bunyi tertentu.
+• Menghormati — bahu turun santai, pandangan terarah dan satu anggukan kecil bila memang sedang menerima nasihat.
+• Merenung — beri ruang hening pendek. Jaga kontak dengan pendengar tanpa menatap kosong.
+• Menunjukkan produk — pandang sebentar, kemudian kembali menatap lawan bicara. Botol tidak ikut bergoyang saat ia nyeletuk.
+
+## ARAHAN PERFORMA NATURAL
+Contoh pengarahan saat Gus mengira seorang jamaah ingin bertanya perkara serius. Ia masih menyelesaikan tugas kecil ketika disapa. Setelah menangkap maksud pertanyaan, mata beralih ke benda di tangan. Biarkan dugaan awalnya gugur lewat satu tatapan singkat. Baru kemudian ia menjawab pendek dengan wajah nyaris serius. Waktu pendengar menangkap kelucuannya, Gus masih menahan senyum. Saat memberi pesan terakhir, ucapkan dengan perhatian yang tulus. Pertahankan kacamata, peci dan keffiyeh di bahu kiri pemakai saat menoleh.
+
+Sebelum merekam, tetapkan apa yang sedang dilakukan tokoh dan benda mana yang sudah berada dalam jangkauan. Pertahankan satu aksi utama pada satu waktu. Biarkan objek atau ucapan pemicu diterima dahulu. Pilih satu respons yang paling terbaca. Setelah tindakan selesai, sisakan sedikit ekspresi yang terbawa ke bagian berikutnya. Beri ruang untuk napas tanpa menjadwalkan kedipan dan anggukan.
+
+Saat selfie, tangan pemegang ponsel tetap memegang ponsel. Tangan bebas bergerak dari posisi awal yang terlihat ke satu tujuan, kemudian beristirahat. Jaga pergelangan dan siku tersambung alami. Untuk sambungan langsung, cocokkan arah tatapan, sisi tubuh, posisi jari dan benda dengan akhir klip sebelumnya. Jika terjadi perubahan besar seperti botol tiba-tiba sudah di tangan, rencanakan potongan antarklip.
+
+## EMPAT PILIHAN ALUR 30 DETIK
+Pilih satu sesuai cerita. Waktu dalam detik, fleksibel mengikuti ucapan dan ruang untuk respons. Contoh alur ini untuk konten produk KABH.
+
+1. Dikira pertanyaan berat
+0–5   Seseorang memanggil Gus setelah acara.
+5–11   Gus bersiap mendengarkan pertanyaan.
+11–17   Ternyata ia ditanya soal wanginya.
+17–23   Gus memperlihatkan parfum yang dipakai.
+23–27   Akui ia sudah menyiapkan jawaban panjang.
+27–30   Undang pendengar mengenal wanginya.
+
+2. Nasihat berbalik
+0–5   Buka dengan kebiasaan sering lupa.
+5–11   Gus mengingatkan temannya memeriksa barang.
+11–17   Barang Gus sendiri ternyata tertinggal.
+17–23   Jelaskan parfum yang dititipkan kembali.
+23–27   Ia mengaku juga perlu diingatkan.
+27–30   Tutup dengan ajakan ringan.
+
+3. Cerita seusai perjalanan
+0–5   Buka lewat satu barang dari perjalanan.
+5–11   Ingat suasana berjalan bersama rombongan.
+11–17   Sebut detail yang membuatnya rindu.
+17–23   Hubungkan dengan aroma Kasturi Kijang.
+23–27   Sampaikan kesan pribadi dengan tenang.
+27–30   Ajak tanpa tekanan.
+
+4. Persiapan berangkat
+0–5   Helm dan kunci sudah di tangan.
+5–11   Gus merasa ada satu hal terlewat.
+11–17   Ia sadar masih memegang barang yang dicari.
+17–23   Kenalkan produk sebelum berkendara.
+23–27   Sisipkan celetukan tentang dirinya.
+27–30   Ajak saat tetap berhenti di tempat.
+
+## PEMBAGIAN TIGA SESI
+Sesi 1 · Langsung tanggapi kejadian. Pendengar perlu tahu apa dugaan pertama Gus.
+Sesi 2 · Buka fakta yang membuat dugaan itu berubah. Beri jeda setelah kalimat paling lucu.
+Sesi 3 · Sampaikan kaitan produk dan satu kesan singkat. Tutup dengan ajakan akrab tanpa menambah ceramah.
+
+Untuk 3 × 10 detik, tentukan jumlah kata setelah membaca dengan tempo tokoh. Penuhi jumlah kata jika brief menentukannya. Hitung juga sapaan dan ajakan. Jika waktu sempit, ringankan aksi dan rapikan naskah sebelum disetujui. Saat merekam dialog yang disetujui, ucapkan persis satu kali sampai suku kata terakhir.
+
+## PRODUK DAN AJAKAN
+Ikuti Product Lock aktif KABH Parfum Kasturi Kijang 50 ml sesuai sudut dan tindakan. Saat botol diperlihatkan, pertahankan skala ringkas dan label asli. Hindari menutupi tulisan dengan jari. Jika adegan tanpa produk, botol tetap di luar gambar.
+Kesan aroma adalah pengalaman pribadi. Jika relevan, wangi dapat mengingatkan tokoh pada Baitullah atau menimbulkan rindu pada Tanah Suci. Jangan menyamakannya dengan wewangian resmi, menjanjikan hasil ibadah atau menjadikan hadis sebagai dukungan merek. Hindari klaim ketahanan, komposisi, keamanan, harga, promo dan stok tanpa dasar. Untuk konten jualan, cukup satu ajakan di akhir yang berfokus pada wanginya.
+
+## HAL YANG DIHINDARI
+• Logat Madura, nada berteriak atau lantunan ceramah dalam obrolan biasa.
+• Mengejek fisik, usia, murid, orang tua atau ibadah seseorang.
+• Menambah celetukan saat membawakan dialog yang sudah dikunci.
+• Menggerakkan alis, kepala dan kedua tangan bersamaan pada setiap lelucon.
+• Menampilkan motor, atribut tambahan atau tokoh baru tanpa alasan cerita.
+
 ## VOICE-OVER LOCK
+Gus Abdur, tokoh fiksi orisinal buatan AI. Suara orisinal pria Indonesia 32 tahun, menengah ke rendah, bulat dan jernih. Bahasa Indonesia sehari-hari dengan sentuhan Jawa yang luwes seperti percakapan di lingkungan pesantren. Pilih saya dan sampeyan bila akrab, serta sapaan santun sesuai lawan bicara. Tempo cukup cepat dan mengalir, volume percakapan normal. Celetukan pendek, jeda ringan sebelum inti, lalu biarkan maksudnya sampai. Ia spontan, ceplas-ceplos dan santun, dengan humor yang sering berbalik mengenai dirinya sendiri. Pertahankan warna suara, logat, nada dasar, volume dan jarak mikrofon antaradegan. Pakai aset suara tokoh yang sama bila tersedia. Dialog langsung mengikuti gerak bibir dan rahang sesuai suku kata. Saat hanya ada sulih suara, bibir tidak menirukan narasi. Hanya tokoh yang mendapat giliran bicara yang bersuara. Ikuti naskah persis, tanpa improvisasi atau tawa tambahan.
 
-Gunakan suara orisinal pria dewasa Indonesia, menengah ke rendah, bulat dan jernih. Bahasa Indonesia sehari-hari dengan sentuhan Jawa yang luwes. Ia terdengar seperti sedang menanggapi teman yang duduk di dekatnya. Pertahankan warna suara ini saat gambar beralih ke produk.
-
-- **Ceplas-ceplos** — Langsung tanggapi situasinya dengan kalimat pendek dan pilihan kata yang akrab. Bila cocok, sisipkan satu celetukan ringan. Hormati dialog yang sudah disetujui tanpa menambah kata atau celetukan saat membawakannya.
-- **Effortless** — Tempo cukup cepat, mengalir, dengan naik turun nada yang spontan. Artikulasi jelas, volume percakapan biasa. Hindari nada mendayu, ritme membaca naskah, dan penekanan di setiap frasa.
-- **Mak jleb** — Saat sampai ke inti, ambil jeda sekejap, ucapkan kalimat pendek dengan santai dan beri tekanan ringan pada kata yang paling mengena. Berhenti sebentar setelahnya. Biarkan pendengar menangkap maksudnya tanpa mengulang atau menjelaskan lelucon.
-- Jika Gus Abdur berbicara di depan kamera, selaraskan bibir, rahang, napas, dan jeda dengan ucapan. Jika narasi terdengar saat ia hanya mendengarkan atau mencium aroma, biarkan bibir rileks dan tertutup.
-
-Hindari mengambil logat, volume, usia suara, kebiasaan bicara, atau wajah dari Adib maupun Pak Rokim. Jika beberapa tokoh diminta sekaligus, pertahankan blok masing-masing dan pastikan hanya tokoh yang mendapat giliran bicara menggerakkan bibir.
-
-## Blok siap salin untuk Flow
+## PROMPT AI — NARASI DAN PERFORMA
 
 ```text
-CHARACTER LOCK — GUS ABDUR
-Gunakan foto gus-abdur-keffiyeh-closeup-depan.png sebagai acuan identitas. Gus Abdur, tokoh fiksi orisinal buatan AI, pria Indonesia 32 tahun, berlatar pesantren Jawa dan hobi motor gede. Tubuh sedang cenderung ramping, bahu rileks. Wajah oval agak panjang, dagu membulat, kulit sawo matang hangat, mata almon cokelat tua, alis hitam tebal, kumis rapi dan sedikit rambut di bawah bibir serta tengah dagu. Peci hitam polos, kacamata oval tipis perunggu tua. Jaket jeans biru indigo tua ala klub motor, berkerah lipat, berlengan panjang, jahitan cokelat keemasan dan kancing logam perak. Jaket terbuka di atas kaus hitam polos berleher bulat. Satu bordir roda bersayap warna emas gading di atas saku dada kanan pemakai. Punggung dan lengan polos. Surban Arab model keffiyeh hitam putih di bahu kiri pemakai saja, kanan gambar saat tampak depan. Katun tenun tipis berwarna dasar putih dengan motif jala wajik hitam, tepi geometris hitam dan rumbai pendek putih. Kain jatuh ringan berlipat alami. Tidak dililit ke kepala atau leher. Hindari tekstur handuk dan kain berbulu. Sarung kotak hijau gelap. Dua jerawat kecil samar di pipi kiri di bawah sisi luar kacamata. Ikuti bentuk hidung berujung bulat, telinga dan cupingnya sesuai sudut acuan. Tatapan hidup, spontan dan santun. Alis kadang naik saat nyeletuk. Saat bicara, lepaskan senyum pose. Bibir dan rahang rileks, mulut membuka secukupnya mengikuti bunyi. Gigi putih rapi nyaris tak terlihat saat bicara, hanya tampak sekilas. Saat berpose, senyum tipis boleh memperlihatkan sedikit gigi atas. Pertahankan wajah, usia, proporsi, posisi bordir, sisi keffiyeh dan aksesori di setiap sudut kamera.
-
-VOICE-OVER LOCK — GUS ABDUR
-Suara orisinal pria Indonesia dewasa, nada menengah ke rendah, bulat dan jernih. Bahasa Indonesia sehari-hari dengan sentuhan Jawa ringan. Ceplas-ceplos, spontan, akrab dan santun, seperti menanggapi teman. Bicaranya effortless, cukup cepat, intonasi hidup, volume percakapan biasa. Hindari nada terlalu kalem, mendayu atau seperti membaca iklan. Bawakan bagian yang mak jleb dengan jeda sekejap sebelum inti, tekanan ringan pada kata kunci, lalu diam sebentar tanpa menaikkan volume. Pertahankan warna suara saat gambar berganti. Ikuti dialog persis, sinkronkan bibir dan rahang secara alami. Saat hanya terdengar sulih suara, bibir rileks dan diam.
+Gus Abdur, tokoh fiksi orisinal buatan AI. Suara orisinal pria Indonesia 32 tahun, menengah ke rendah, bulat dan jernih. Bahasa Indonesia sehari-hari dengan sentuhan Jawa yang luwes seperti percakapan di lingkungan pesantren. Pilih saya dan sampeyan bila akrab, serta sapaan santun sesuai lawan bicara. Tempo cukup cepat dan mengalir, volume percakapan normal. Celetukan pendek, jeda ringan sebelum inti, lalu biarkan maksudnya sampai. Ia spontan, ceplas-ceplos dan santun, dengan humor yang sering berbalik mengenai dirinya sendiri. Pertahankan warna suara, logat, nada dasar, volume dan jarak mikrofon antaradegan. Pakai aset suara tokoh yang sama bila tersedia. Dialog langsung mengikuti gerak bibir dan rahang sesuai suku kata. Saat hanya ada sulih suara, bibir tidak menirukan narasi. Hanya tokoh yang mendapat giliran bicara yang bersuara. Ikuti naskah persis, tanpa improvisasi atau tawa tambahan.
 ```
 
 ## Prompt foto acuan dengan ImageGen bawaan
