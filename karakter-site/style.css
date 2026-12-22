@@ -120,6 +120,12 @@ p { max-width: 68ch; margin: 0 0 12px; }
 .fact-list dt { color: var(--muted); }
 .fact-list dd { margin: 0; font-weight: 700; }
 
+/* Shared lower-sheet layout used by every character page. */
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 3vw, 34px); align-items: start; }
+.say { margin: 0; padding-left: 22px; }
+.say li { overflow-wrap: anywhere; }
+.say li + li { margin-top: 8px; }
+
 .archive-note { border-top: 1px solid var(--line); background: var(--paper); }
 .archive-note-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .info-card { padding: 22px; box-shadow: none; }
@@ -171,7 +177,7 @@ p { max-width: 68ch; margin: 0 0 12px; }
   .site-header { align-items: flex-start; flex-direction: column; gap: 10px; padding-top: 15px; padding-bottom: 15px; }
   .site-nav { gap: 11px 16px; font-size: 12px; }
   .wrap { width: min(100% - 32px, 1240px); }
-  .hero, .detail-layout, .product-card { grid-template-columns: 1fr; }
+  .hero, .detail-layout, .product-card, .grid2 { grid-template-columns: 1fr; }
   .hero-product, .hero-product img { min-height: 330px; }
   .detail-portrait, .detail-portrait img, .product-detail-image, .product-detail-image img { min-height: 420px; }
   .character-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
