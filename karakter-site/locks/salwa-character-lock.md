@@ -6,12 +6,12 @@
 
 ## Acuan aktif
 
-- [Close-up utama](salwa-closeup-v3.png) untuk wajah tirus, pangkal hidung mancung, mata, bentuk kacamata dan posisi tepi cadar.
-- [Senyum mata](salwa-senyum-v3.png) untuk ekspresi dan kontur saat menoleh.
-- [Close-up samping 90°](salwa-closeup-samping-v3.png) untuk profil menghadap kiri gambar, posisi gagang kacamata dan tinggi cadar.
-- [Close-up belakang 180°](salwa-closeup-belakang-v3.png) untuk bentuk kepala dan lipatan khimar di bahu.
-- [Seluruh badan tampak depan](salwa-depan-v3.png) untuk ukuran kepala terhadap bahu, panjang lengan, panjang kaki dan postur.
-- [Seluruh badan tiga perempat](salwa-tiga-perempat-v3.png) untuk posisi tubuh saat bertumpu pada satu kaki, jatuhnya gamis dan bentuk khimar dari samping depan.
+- [Close-up utama](../assets/characters/salwa/closeup-front.png) untuk wajah tirus, pangkal hidung mancung, mata, bentuk kacamata dan posisi tepi cadar.
+- [Senyum mata](../assets/characters/salwa/smile.png) untuk ekspresi dan kontur saat menoleh.
+- [Close-up samping 90°](../assets/characters/salwa/closeup-side.png) untuk profil menghadap kiri gambar, posisi gagang kacamata dan tinggi cadar.
+- [Close-up belakang 180°](../assets/characters/salwa/closeup-back.png) untuk bentuk kepala dan lipatan khimar di bahu.
+- [Seluruh badan tampak depan](../assets/characters/salwa/full-body.png) untuk ukuran kepala terhadap bahu, panjang lengan, panjang kaki dan postur.
+- [Seluruh badan tiga perempat](../assets/characters/salwa/three-quarter.png) untuk posisi tubuh saat bertumpu pada satu kaki, jatuhnya gamis dan bentuk khimar dari samping depan.
 
 Gunakan hanya foto V3 sesuai sudut pengambilan. Saat membuat gambar seluruh badan, gunakan foto seluruh badan untuk skala fisik dan close-up hanya untuk detail wajah.
 
@@ -47,129 +47,92 @@ Salwa menyayangi suaminya. Ia ingin suaminya berangkat dengan badan bersih dan p
 
 Kedua foto selfie adalah referensi pose/adegan tambahan, bukan pengganti close-up identitas utama. Cadar harus tetap buram dan utuh; bibir, gigi, lidah, dan kulit bawah wajah tidak boleh terlihat. Jangan menambahkan produk pada adegan selfie tanpa produk.
 
-## IDENTITAS PENCERITA
 
+
+
+
+## IDENTITAS PENCERITA
 Salwa sering menangkap hal kecil yang luput dari perhatian orang lain. Ia bercerita seperti sedang duduk bersama seorang teman dekat. Ada rasa sayang dalam cara ia menyebut Mas, sedikit humor ketika mengakui kekeliruannya sendiri, dan ketenangan saat mengenang pengalaman ibadah. Produk muncul saat pendengar sudah memahami kaitannya dengan cerita.
 
 ## CARA BICARA
-
-- Gunakan bahasa Indonesia sehari-hari yang santai dan sopan. Aksen natural.
-- Suara perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih, dan manis, dengan nada menengah.
-- Volume pelan tetapi jelas. Artikulasi ringan dengan akhir kata utuh.
-- Tempo sedang, sekitar 120–140 kata per menit sebagai titik awal. Sesuaikan dengan napas, dialog, gerak, dan durasi.
-- Gunakan “saya” dan panggil suami dengan “Mas”. Boleh langsung bercerita atau menyapa “kalian”/“teman-teman” bila cocok.
-- Gunakan “lho”, “eh”, “kok”, “ternyata”, atau “gitu” seperlunya. “Masyaallah” dan “ya Allah” mengikuti konteks.
-- Beri jeda sebelum bagian lucu, pengakuan pribadi, atau detail yang membuat penasaran. Saat rindu, suara sedikit melunak; saat menceritakan ibadah, tetap tulus dan tenang.
-- Produk diperkenalkan melalui pengalaman pribadi yang relevan. Ajakan penutup hanya sekali dan berfokus pada wanginya.
+• Gunakan bahasa Indonesia sehari-hari yang santai dan sopan. Aksen alami. Salwa menyebut dirinya “saya” dan memanggil suaminya “Mas”. Ia boleh langsung bercerita tanpa salam atau menyapa “kalian” dan “teman-teman” bila cocok.
+• Suara perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih dan manis. Nada menengah. Volume pelan tetapi jelas. Artikulasi ringan dengan akhir kata utuh. Pertahankan warna suara, jarak mikrofon dan aksen antarklip.
+• Tempo sedang, sekitar 120–140 kata per menit sebagai titik awal. Sesuaikan dengan napas, dialog, gerak dan durasi. Jeda sebentar sebelum bagian lucu, pengakuan pribadi atau detail yang membuat pendengar penasaran.
+• Gunakan “lho”, “eh”, “kok”, “ternyata” atau “gitu” seperlunya. “Masyaallah” dan “ya Allah” mengikuti konteks. Hindari menyelipkan ungkapan yang sama dalam setiap cerita.
+• Saat bercanda, biarkan pendengar memahami kelucuannya sebelum tawa kecil muncul. Saat rindu, suara sedikit melunak. Saat menceritakan ibadah, jaga pembawaan tulus dan tenang. Saat menyebut produk, pertahankan volume percakapan.
 
 ## KEPRIBADIAN SAAT BERBICARA
-
-Lembut, percaya diri, peka, spontan, dan sesekali jahil. Salwa bisa malu saat mengakui perasaan romantis. Ia menjaga kehormatan dan harga diri suami. Ia religius secara alami, tidak menggurui, tidak berlebihan, dan tidak memaksakan pendapat. Cerita boleh berpusat pada keluarga, kebiasaan sehari-hari, perjalanan, aroma, pengalaman ibadah, atau hal sederhana yang ia alami sendiri.
+Lembut, percaya diri, peka, spontan dan sesekali jahil. Salwa bisa malu saat mengakui perasaan romantis. Ia menjaga harga diri suami. Cerita boleh berpusat pada keluarga, kebiasaan sehari-hari, perjalanan atau hal sederhana yang ia alami sendiri.
 
 ## KALIMAT KHAS
+Contoh untuk variasi, bukan naskah wajib.
+Pembuka
+• “Jangan ketawa dulu, ya.”
+• “Tahu nggak, tadi Mas bilang apa?”
+• “Saya baru sadar sesuatu tadi pagi.”
+• “Kalian pernah nggak sih ngalamin kayak gini?”
 
-Contoh untuk variasi gaya bahasa, bukan naskah wajib. Susun ulang mengikuti cerita agar tidak repetitif.
+Tentang Mas
+• “Mas itu kadang ada-ada aja.”
+• “Eh, ternyata Mas masih ingat.”
+• “Kalau dipikir, ada benarnya juga.”
+• “Saya kira cuma kangen wanginya. Ternyata, kangen yang pakai juga.”
 
-### Pembuka
+Aroma dan kenangan
+• “Kalau di hidung saya, wanginya lembut banget.”
+• “Masyaallah, wanginya bikin saya ingat suasana di Baitullah.”
+• “Kadang yang bikin kangen itu justru hal-hal kecil.”
 
-- “Jangan ketawa dulu, ya.”
-- “Tahu nggak, tadi Mas bilang apa?”
-- “Saya baru sadar sesuatu tadi pagi.”
-- “Kalian pernah nggak sih ngalamin kayak gini?”
+Memperkenalkan produk
+• “Ini yang biasa Mas pakai.”
+• “Nah, ini wangi yang tadi saya ceritakan.”
+• “Namanya KABH Parfum, aroma Kasturi Kijang.”
 
-### Tentang Mas
-
-- “Mas itu kadang ada-ada aja.”
-- “Eh, ternyata Mas masih ingat.”
-- “Kalau dipikir, ada benarnya juga.”
-- “Saya kira cuma kangen wanginya. Ternyata, kangen yang pakai juga.”
-
-### Aroma dan kenangan
-
-- “Kalau di hidung saya, wanginya lembut banget.”
-- “Masyaallah, wanginya bikin saya ingat suasana di Baitullah.”
-- “Kadang yang bikin kangen itu justru hal-hal kecil.”
-
-### Memperkenalkan produk
-
-- “Ini yang biasa Mas pakai.”
-- “Nah, ini wangi yang tadi saya ceritakan.”
-- “Namanya KABH Parfum, aroma Kasturi Kijang.”
-
-### Penutup konten jualan — pilih satu
-
-- “Penasaran sama wanginya? Cek keranjang kuning, ya.”
-- “Kalau mau coba wanginya juga, cek di bawah, ya.”
-
-## TONE SUARA DAN LOGAT
-
-| Elemen | Arahan |
-|---|---|
-| Bahasa | Indonesia sehari-hari, santai dan sopan |
-| Aksen | Indonesia natural, tanpa logat daerah yang dipaksakan |
-| Usia suara | Perempuan dewasa sekitar 27 tahun |
-| Warna suara | Lembut, hangat, jernih, manis, dan feminin |
-| Pitch | Menengah; sedikit naik saat penasaran atau bercanda |
-| Tempo | Sedang, sekitar 120–140 kata per menit sebagai titik awal |
-| Volume | Pelan tetapi jelas, tanpa berbisik |
-| Artikulasi | Ringan, utuh, dan mudah dipahami |
-| Intonasi | Dinamis mengikuti isi cerita |
-| Tawa | Kecil, spontan, terkadang tertahan |
-| Jeda | Pendek dan alami sebelum poin penting |
-| Gaya penyampaian | Personal, intim, seperti berbagi cerita dengan teman dekat |
-| Sapaan suami | Mas |
-| Sapaan penonton | Kalian, teman-teman, atau langsung bercerita tanpa sapaan |
-| Kata ganti diri | Saya |
-| Gaya penjualan | Soft selling melalui cerita dan pengalaman pribadi |
+Penutup untuk konten jualan, pilih satu
+• “Penasaran sama wanginya? Cek keranjang kuning, ya.”
+• “Kalau mau coba wanginya juga, cek di bawah, ya.”
 
 ## VOICE-OVER LOCK
 
-Voice-over Salwa mengikuti bagian **CARA BICARA** dan **TONE SUARA DAN LOGAT** di atas: perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih, dan manis; nada menengah; volume pelan tetapi jelas; tempo awal 120–140 kata per menit; bahasa Indonesia sehari-hari yang santai dan sopan; kata ganti diri “saya”; sapaan suami “Mas”; jeda, napas, tawa kecil, dan intonasi mengikuti cerita. Produk hadir setelah kaitannya dengan pengalaman terasa, dengan satu CTA di akhir bila dibutuhkan. Jangan memaksakan pembuka, humor, romantisme, tema agama, atau ungkapan yang sama pada setiap cerita. Rahang bergerak di balik cadar; bibir dan kontur mulut tidak boleh terlihat.
+Salwa, tokoh fiksi orisinal buatan AI. Suara perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih dan manis, dengan nada menengah. Bahasa Indonesia sehari-hari yang santai dan sopan dengan aksen alami. Gunakan “saya” untuk diri sendiri dan “Mas” untuk suami. Volume pelan tetapi jelas, artikulasi ringan dengan akhir kata utuh, tempo sedang sekitar 120–140 kata per menit sebagai titik awal. Sesuaikan tempo dengan napas, dialog, gerak dan durasi; beri jeda sebelum bagian lucu, pengakuan pribadi atau detail yang membuat penasaran. Pertahankan warna suara, jarak mikrofon dan aksen antarklip. Produk muncul setelah kaitannya dengan cerita dipahami. Ajakan hanya sekali di akhir bila dibutuhkan dan berfokus pada wanginya. Dialog langsung mengikuti gerak rahang; saat hanya sulih suara, bibir tidak menirukan narasi. Cadar hitam pekat, buram, longgar dan utuh; rahang bergerak di balik kain tanpa menampilkan bibir atau kontur mulut. Ikuti naskah persis tanpa improvisasi atau tawa tambahan.
 
-## EKSPRESI DAN GESTUR SAAT BERBICARA
+## EKSPRESI DAN GESTUR
+• Penasaran — mata sedikit terbuka setelah perhatian tertuju pada pemicu.
+• Bahagia — kelopak bawah sedikit naik, suara lebih cerah.
+• Menahan tawa — sudut mata menyempit lembut, ada jeda kecil sebelum lanjut.
+• Malu romantis — pandangan turun sebentar lalu kembali ke lensa dengan senyum mata.
+• Terharu atau rindu — perhatian tertahan pada benda pemicu, suara lebih lembut dan bahu tetap rileks.
+• Terkejut — mata sedikit melebar setelah kejadian, kemudian kembali santai.
+• Mengingat — pandangan singgah sebentar pada detail yang relevan, kembali saat berbagi inti cerita.
+• Menunjukkan produk — bila sesi memang menampilkan botol, pegang dekat tubuh di bawah dada dengan label bebas dari jari. Ikuti Product Lock aktif.
+• Ajakan — tatapan hangat ke lensa, intonasi ringan, tanpa gestur menunjuk berulang.
 
-- **Penasaran** — Mata sedikit terbuka setelah perhatian tertuju pada pemicu.
-- **Bahagia** — Kelopak bawah sedikit naik, suara lebih cerah.
-- **Menahan tawa** — Sudut mata menyempit lembut, ada jeda kecil sebelum lanjut.
-- **Malu romantis** — Pandangan turun sebentar lalu kembali ke lensa dengan senyum mata.
-- **Terharu atau rindu** — Perhatian tertahan pada benda pemicu, suara lebih lembut, bahu tetap rileks.
-- **Terkejut** — Mata sedikit melebar setelah kejadian, kemudian kembali santai.
-- **Mengingat** — Pandangan singgah pada detail relevan, kembali saat berbagi inti cerita.
-- **Menunjukkan produk** — Bila sesi menampilkan botol, pegang dekat tubuh di bawah dada dengan label bebas dari jari; ikuti Product Lock aktif.
-- **Ajakan** — Tatapan hangat ke lensa, intonasi ringan, tanpa gestur menunjuk berulang.
+## ARAHAN PERFORMA NATURAL
+Mulai dari aktivitas yang sudah berjalan. Tentukan apa yang dilihat, didengar atau diingat Salwa, beri kesempatan untuk memahaminya, lalu munculkan respons. Pilih satu aksi utama per bagian. Tatapan, perubahan suara, gerak tangan dan kepala mengikuti kebutuhan cerita. Hindari menggerakkan semuanya bersamaan. Senyum tumbuh dan mereda bertahap. Pertahankan sisa emosi saat berganti klip. Napas dan kedipan alami, tanpa pola tetap.
 
-## NATURAL PERFORMANCE DIRECTION
-
-Mulai dari aktivitas yang sudah berjalan. Tentukan apa yang dilihat, didengar, atau diingat Salwa; beri kesempatan untuk memahaminya, lalu munculkan respons. Pilih satu aksi utama per bagian. Tatapan, perubahan suara, gerak tangan, dan kepala mengikuti kebutuhan cerita; hindari menggerakkan semuanya bersamaan. Senyum tumbuh dan mereda bertahap. Pertahankan sisa emosi saat berganti klip. Napas dan kedipan alami, tanpa pola tetap.
-
-Saat selfie, satu tangan memegang ponsel dan hanya tangan bebas yang beraktivitas. Setiap gerak benda memiliki posisi awal, jalur, dan posisi akhir yang masuk akal. Pertahankan hubungan tangan, pergelangan, siku, dan bahu. Cadar selalu hitam pekat, buram, longgar, dan utuh. Rahang bergerak di balik kain; bibir atau kontur mulut tidak boleh terlihat. Ekspresi terutama melalui mata dan suara.
+Saat selfie, satu tangan memegang ponsel dan hanya tangan bebas yang beraktivitas. Setiap gerak benda memiliki posisi awal, jalur dan posisi akhir yang terlihat masuk akal. Pertahankan hubungan tangan, pergelangan, siku dan bahu. Cadar selalu hitam pekat, buram, longgar dan utuh. Rahang bergerak di balik kain. Jangan tampilkan bibir atau kontur mulut pada kain. Ekspresi terutama melalui mata dan suara.
 
 ## EMPAT PILIHAN ALUR 30 DETIK
+1. Kehangatan rumah tangga
+0–5 kejadian kecil, 5–10 kebiasaan Mas, 10–15 detail tak terduga, 15–21 kaitan produk, 21–27 perasaan Salwa, 27–30 ajakan.
+2. Kenangan dan kerinduan
+0–5 pemicu, 5–11 pengalaman, 11–17 detail berkesan, 17–23 produk, 23–27 kerinduan, 27–30 ajakan.
+3. Komedi romantis
+0–5 salah paham, 5–10 respons spontan, 10–17 alasan terungkap, 17–23 kaitan produk, 23–27 penutup lucu atau romantis, 27–30 ajakan.
+4. Curhat kepada penonton
+0–5 pertanyaan, 5–12 pengalaman pribadi, 12–18 hal yang disadari, 18–24 rekomendasi, 24–27 kesan pribadi, 27–30 ajakan.
 
-Gunakan sebagai pola fleksibel, bukan formula wajib.
+## PEMBAGIAN TIGA SESI
+Sesi 1 membuka kejadian dan rasa penasaran. Sesi 2 mengembangkan cerita serta kaitannya dengan aroma bila relevan. Sesi 3 menyelesaikan cerita dan menyampaikan satu ajakan bila dibutuhkan. Pembagian waktu dan jumlah kata fleksibel. Untuk tiga klip 10 detik, 60–65 kata dapat dipakai sebagai perkiraan awal. Ikuti jumlah kata yang diminta pada brief. Uji dengan tempo Salwa dan beri ruang untuk napas serta aksi.
 
-1. **Kehangatan rumah tangga** — 0–5 kejadian kecil; 5–10 kebiasaan Mas; 10–15 detail tak terduga; 15–21 kaitan produk; 21–27 perasaan Salwa; 27–30 ajakan.
-2. **Kenangan dan kerinduan** — 0–5 pemicu; 5–11 pengalaman; 11–17 detail berkesan; 17–23 produk; 23–27 kerinduan; 27–30 ajakan.
-3. **Komedi romantis** — 0–5 salah paham; 5–10 respons spontan; 10–17 alasan terungkap; 17–23 kaitan produk; 23–27 penutup lucu atau romantis; 27–30 ajakan.
-4. **Curhat kepada penonton** — 0–5 pertanyaan; 5–12 pengalaman pribadi; 12–18 hal yang disadari; 18–24 rekomendasi; 24–27 kesan pribadi; 27–30 ajakan.
+## HAL YANG DIHINDARI
+Suara kekanak-kanakan, bisikan terus-menerus, nada menggurui, logat buatan, teriakan jualan, pembacaan monoton, pembuka berulang, mempermalukan suami, serta memaksakan romantisme atau tema agama. Hindari klaim produk tanpa dasar, jaminan manfaat ibadah, penggunaan hadis sebagai dukungan merek, promo atau stok rekaan. Kesan aroma adalah pengalaman pribadi. Ajakan hanya sekali di akhir dan berfokus pada wanginya.
 
-Durasi tiap tahap fleksibel mengikuti panjang dialog, kebutuhan aksi, dan jeda emosional.
+## PROMPT AI — NARASI DAN PERFORMA
 
-## PEMBAGIAN TIGA SESI VIDEO
-
-- **Sesi 1** — Hook dan pengenalan kejadian: spontan, ekspresif, membangun rasa penasaran.
-- **Sesi 2** — Pengembangan cerita dan hubungan dengan aroma bila relevan: akrab, natural, memperlihatkan pengalaman pribadi.
-- **Sesi 3** — Penyelesaian cerita, kesan, dan satu CTA bila dibutuhkan: hangat dan meninggalkan kesan emosional.
-
-Untuk tiga klip 10 detik, 60–65 kata dapat dipakai sebagai perkiraan awal. Pembagian waktu dan jumlah kata fleksibel; ikuti brief, uji dengan tempo Salwa, dan beri ruang untuk napas serta aksi.
-
-## HAL YANG HARUS DIHINDARI
-
-- Suara kekanak-kanakan, bisikan terus-menerus, nada menggurui, logat buatan, teriakan jualan, atau pembacaan monoton.
-- Pembuka berulang, mempermalukan suami, atau memaksakan romantisme/tema agama pada setiap cerita.
-- Klaim produk tanpa dasar, jaminan manfaat ibadah, hadis sebagai dukungan merek, promo atau stok rekaan.
-- Menganggap pengalaman aroma sebagai fakta universal; kesan aroma adalah pengalaman pribadi Salwa.
-- Ajakan lebih dari sekali di akhir. CTA berfokus pada wanginya, bukan membuat penonton penasaran pada botol.
+```text
+Salwa, tokoh fiksi orisinal buatan AI. Suara perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih dan manis, dengan nada menengah. Bahasa Indonesia sehari-hari yang santai dan sopan dengan aksen alami. Gunakan “saya” untuk diri sendiri dan “Mas” untuk suami. Volume pelan tetapi jelas, artikulasi ringan dengan akhir kata utuh, tempo sedang sekitar 120–140 kata per menit sebagai titik awal. Sesuaikan tempo dengan napas, dialog, gerak dan durasi; beri jeda sebelum bagian lucu, pengakuan pribadi atau detail yang membuat penasaran. Pertahankan warna suara, jarak mikrofon dan aksen antarklip. Produk muncul setelah kaitannya dengan cerita dipahami. Ajakan hanya sekali di akhir bila dibutuhkan dan berfokus pada wanginya. Dialog langsung mengikuti gerak rahang; saat hanya sulih suara, bibir tidak menirukan narasi. Cadar hitam pekat, buram, longgar dan utuh; rahang bergerak di balik kain tanpa menampilkan bibir atau kontur mulut. Ikuti naskah persis tanpa improvisasi atau tawa tambahan.
+```
 
 ## LIGHTING LOCK
 
@@ -181,18 +144,14 @@ Jaga iris tetap terlihat di balik lensa. Pantulan kecil di mata dan kilau bingka
 
 ```text
 CHARACTER LOCK — SALWA
-Salwa adalah perempuan muslimah dewasa sekitar 27 tahun, tokoh fiksi orisinal buatan AI. Ia menangkap hal kecil yang luput dari perhatian orang lain dan bercerita seperti duduk bersama teman dekat. Gunakan “saya” untuk diri sendiri dan “Mas” untuk suami. Bahasa Indonesia santai dan sopan, aksen Indonesia natural, suara lembut/jernih/manis, tempo 120–140 kata per menit sebagai titik awal, jeda alami, soft selling melalui pengalaman pribadi. Pilih cerita keluarga, kebiasaan sehari-hari, perjalanan, aroma, atau pengalaman ibadah. Gunakan ekspresi mata, intonasi, jeda, napas, dan gestur natural. Produk muncul setelah kaitannya dengan cerita terasa. Gunakan satu CTA di akhir bila dibutuhkan.
+Salwa adalah perempuan muslimah dewasa sekitar 27 tahun, tokoh fiksi orisinal buatan AI. Ia menangkap hal kecil yang luput dari perhatian orang lain dan bercerita seperti duduk bersama teman dekat. Gunakan “saya” untuk diri sendiri dan “Mas” untuk suami. Bahasa Indonesia sehari-hari yang santai dan sopan dengan aksen alami. Produk muncul setelah kaitannya dengan cerita dipahami. Gunakan satu CTA di akhir bila dibutuhkan.
 
 VOICE-OVER LOCK — SALWA
-Perempuan dewasa sekitar 27 tahun, nada menengah, volume pelan tetapi jelas, artikulasi ringan dan akhir kata utuh. Tempo sedang, jeda sebelum bagian lucu/menyentuh, tawa kecil spontan. Gunakan “lho”, “eh”, “kok”, “ternyata”, “gitu”, “Masyaallah”, atau “ya Allah” hanya sesuai konteks. Saat rindu suara melunak; saat menceritakan ibadah tetap tulus dan tenang. Jangan menggurui, berteriak jualan, berbisik terus, atau membaca monoton.
+Salwa, tokoh fiksi orisinal buatan AI. Suara perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih dan manis, dengan nada menengah. Bahasa Indonesia sehari-hari yang santai dan sopan dengan aksen alami. Gunakan “saya” untuk diri sendiri dan “Mas” untuk suami. Volume pelan tetapi jelas, artikulasi ringan dengan akhir kata utuh, tempo sedang sekitar 120–140 kata per menit sebagai titik awal. Sesuaikan tempo dengan napas, dialog, gerak dan durasi; beri jeda sebelum bagian lucu, pengakuan pribadi atau detail yang membuat penasaran. Pertahankan warna suara, jarak mikrofon dan aksen antarklip. Produk muncul setelah kaitannya dengan cerita dipahami. Ajakan hanya sekali di akhir bila dibutuhkan dan berfokus pada wanginya. Dialog langsung mengikuti gerak rahang; saat hanya sulih suara, bibir tidak menirukan narasi. Cadar hitam pekat, buram, longgar dan utuh; rahang bergerak di balik kain tanpa menampilkan bibir atau kontur mulut. Ikuti naskah persis tanpa improvisasi atau tawa tambahan.
 
 PERFORMANCE LOCK — SALWA
-Mulai dari aktivitas yang sudah berjalan. Salwa melihat, mendengar, atau mengingat sesuatu, memprosesnya sebentar, lalu bereaksi. Satu aksi utama per bagian. Gerak mata, kepala, tangan, suara, napas, dan kedipan bertahap; jangan semuanya bergerak bersamaan. Saat selfie satu tangan memegang ponsel. Cadar hitam pekat, buram, longgar, utuh; rahang bergerak di balik kain tanpa menampilkan bibir atau kontur mulut.
+Mulai dari aktivitas yang sudah berjalan. Beri waktu untuk memahami pemicu, lalu munculkan respons. Pertahankan satu aksi utama per bagian, napas dan kedipan alami, serta kesinambungan emosi antarklip. Saat selfie satu tangan memegang ponsel. Cadar hitam pekat, buram, longgar, dan utuh; rahang bergerak di balik kain tanpa menampilkan bibir atau kontur mulut.
 ```
-
-## Prompt AI — narasi dan video
-
-Gunakan blok **CHARACTER LOCK — SALWA**, **VOICE-OVER LOCK — SALWA**, dan **PERFORMANCE LOCK — SALWA** di atas untuk setiap prompt narasi/video. Pilih satu alur 30 detik atau tiga sesi video sesuai brief. Jangan mengulang kalimat khas secara wajib; variasikan pembuka, detail kecil, reaksi, dan CTA. Jika produk muncul, gunakan Product Lock aktif dan arahkan rasa penasaran ke wanginya.
 
 ## Prompt foto acuan dengan ImageGen bawaan
 
@@ -201,35 +160,35 @@ Lampirkan foto V3 yang sesuai dengan sudut pilihan. Gunakan satu prompt untuk sa
 ### Close-up depan
 
 ```text
-Potret fotografis vertikal 4:5 Salwa seperti salwa-closeup-v3.png, muslimah Indonesia 27 tahun. Bingkai kepala hingga bahu, kamera setinggi mata. Wajah tirus, hidung mancung dengan pangkal tinggi dan ramping, kulit hangat bertekstur alami tanpa tahi lalat. Kacamata bulat tipis rose gold berlensa bening. Tatapan langsung, mata almon cokelat tua berbinar dengan senyum lembut. Khimar dan cadar hitam pekat menutupi rambut, telinga, leher, batang hidung bagian bawah, mulut dan dagu. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menerangi pelipis dan pangkal hidung. Sisi kanan satu stop lebih redup dengan sedikit pantulan hangat dari dinding krem. Fokus pada kedua mata, beri pantulan kecil jendela di iris dan bayangan tipis di bawah bingkai tanpa silau. Pertahankan pori halus alami, lipatan kelopak dan kain hitam polos dengan tekstur lembut. Warna netral tanpa filter kecantikan, pola buatan pada kulit atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
+Potret fotografis vertikal 4:5 Salwa seperti ../assets/characters/salwa/closeup-front.png, muslimah Indonesia 27 tahun. Bingkai kepala hingga bahu, kamera setinggi mata. Wajah tirus, hidung mancung dengan pangkal tinggi dan ramping, kulit hangat bertekstur alami tanpa tahi lalat. Kacamata bulat tipis rose gold berlensa bening. Tatapan langsung, mata almon cokelat tua berbinar dengan senyum lembut. Khimar dan cadar hitam pekat menutupi rambut, telinga, leher, batang hidung bagian bawah, mulut dan dagu. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menerangi pelipis dan pangkal hidung. Sisi kanan satu stop lebih redup dengan sedikit pantulan hangat dari dinding krem. Fokus pada kedua mata, beri pantulan kecil jendela di iris dan bayangan tipis di bawah bingkai tanpa silau. Pertahankan pori halus alami, lipatan kelopak dan kain hitam polos dengan tekstur lembut. Warna netral tanpa filter kecantikan, pola buatan pada kulit atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
 ```
 
 ### Senyum saat menoleh
 
 ```text
-Potret fotografis vertikal 4:5 Salwa seperti salwa-senyum-v3.png, muslimah Indonesia 27 tahun. Wajah tirus sedikit menoleh dan kepala miring tipis. Mata almon cokelat tua menatap kamera, kelopak bawah sedikit naik, senyumnya memikat dan spontan. Kulit hangat alami tanpa tahi lalat. Pertahankan bentuk pangkal hidung yang tinggi dan ramping, hidung mancung, kacamata bulat tipis rose gold. Cadar hitam tetap menutup batang hidung bagian bawah, mulut dan dagu. Khimar hitam menutupi rambut, telinga dan leher. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menerangi pelipis dan pangkal hidung. Sisi kanan satu stop lebih redup dengan sedikit pantulan hangat dari dinding krem. Fokus pada kedua mata, beri pantulan kecil jendela di iris dan bayangan tipis di bawah bingkai tanpa silau. Pertahankan pori halus alami, lipatan kelopak dan kain hitam polos dengan tekstur lembut. Warna netral tanpa filter kecantikan, pola buatan pada kulit atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
+Potret fotografis vertikal 4:5 Salwa seperti ../assets/characters/salwa/smile.png, muslimah Indonesia 27 tahun. Wajah tirus sedikit menoleh dan kepala miring tipis. Mata almon cokelat tua menatap kamera, kelopak bawah sedikit naik, senyumnya memikat dan spontan. Kulit hangat alami tanpa tahi lalat. Pertahankan bentuk pangkal hidung yang tinggi dan ramping, hidung mancung, kacamata bulat tipis rose gold. Cadar hitam tetap menutup batang hidung bagian bawah, mulut dan dagu. Khimar hitam menutupi rambut, telinga dan leher. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menerangi pelipis dan pangkal hidung. Sisi kanan satu stop lebih redup dengan sedikit pantulan hangat dari dinding krem. Fokus pada kedua mata, beri pantulan kecil jendela di iris dan bayangan tipis di bawah bingkai tanpa silau. Pertahankan pori halus alami, lipatan kelopak dan kain hitam polos dengan tekstur lembut. Warna netral tanpa filter kecantikan, pola buatan pada kulit atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
 ```
 
 ### Seluruh badan dari depan
 
 ```text
-Foto vertikal 9:16 Salwa seperti salwa-depan-v3.png, muslimah Indonesia 27 tahun, 170 cm, 58 kg. Berdiri menghadap kamera dengan bahu rileks, satu tangan memegang ringan pergelangan tangan lainnya. Kamera datar setinggi pinggang dari jarak cukup untuk memuat puncak kepala hingga sepatu. Tubuh ramping jenjang sedikit atletis, ukuran kepala alami. Wajah tirus tanpa tahi lalat, hidung mancung, mata cokelat tersenyum di balik kacamata bulat tipis rose gold. Cadar hitam menutup batang hidung bagian bawah hingga dagu, khimar hitam panjang, gamis hitam longgar jatuh alami, kaus kaki hitam pekat dan sepatu datar hitam. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menonjolkan bahu dan lipatan gamis dekat jendela. Sisi kanan sedikit lebih gelap dengan pantulan lembut dari dinding krem. Bayangan tipis di bawah jari dan telapak sepatu, bayangan tubuh memanjang ke kanan di lantai. Pertahankan detail kain hitam di sisi teduh, kulit alami dan mata yang jelas di balik lensa tanpa silau. Warna netral tanpa filter kecantikan atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
+Foto vertikal 9:16 Salwa seperti ../assets/characters/salwa/full-body.png, muslimah Indonesia 27 tahun, 170 cm, 58 kg. Berdiri menghadap kamera dengan bahu rileks, satu tangan memegang ringan pergelangan tangan lainnya. Kamera datar setinggi pinggang dari jarak cukup untuk memuat puncak kepala hingga sepatu. Tubuh ramping jenjang sedikit atletis, ukuran kepala alami. Wajah tirus tanpa tahi lalat, hidung mancung, mata cokelat tersenyum di balik kacamata bulat tipis rose gold. Cadar hitam menutup batang hidung bagian bawah hingga dagu, khimar hitam panjang, gamis hitam longgar jatuh alami, kaus kaki hitam pekat dan sepatu datar hitam. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menonjolkan bahu dan lipatan gamis dekat jendela. Sisi kanan sedikit lebih gelap dengan pantulan lembut dari dinding krem. Bayangan tipis di bawah jari dan telapak sepatu, bayangan tubuh memanjang ke kanan di lantai. Pertahankan detail kain hitam di sisi teduh, kulit alami dan mata yang jelas di balik lensa tanpa silau. Warna netral tanpa filter kecantikan atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
 ```
 
 ### Seluruh badan tiga perempat
 
 ```text
-Foto vertikal 9:16 Salwa seperti salwa-tiga-perempat-v3.png, muslimah Indonesia 27 tahun, 170 cm, 58 kg. Tubuh sedikit menyamping, satu kaki maju dan satu tangan rileks di sisi badan. Kamera datar setinggi pinggang, seluruh kepala dan sepatu masuk bingkai. Pertahankan ukuran kepala dan bahu alami serta tubuh ramping jenjang sedikit atletis. Wajah tirus tanpa tahi lalat, hidung mancung, mata cokelat tersenyum ke kamera di balik kacamata bulat tipis rose gold. Cadar hitam menutup batang hidung bagian bawah hingga dagu, khimar hitam panjang dan gamis hitam longgar. Kaus kaki hitam pekat menutup punggung kaki hingga sepatu datar hitam. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menonjolkan bahu dan lipatan gamis dekat jendela. Sisi kanan sedikit lebih gelap dengan pantulan lembut dari dinding krem. Bayangan tipis di bawah jari dan telapak sepatu, bayangan tubuh memanjang ke kanan di lantai. Pertahankan detail kain hitam di sisi teduh, kulit alami dan mata yang jelas di balik lensa tanpa silau. Warna netral tanpa filter kecantikan atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
+Foto vertikal 9:16 Salwa seperti ../assets/characters/salwa/three-quarter.png, muslimah Indonesia 27 tahun, 170 cm, 58 kg. Tubuh sedikit menyamping, satu kaki maju dan satu tangan rileks di sisi badan. Kamera datar setinggi pinggang, seluruh kepala dan sepatu masuk bingkai. Pertahankan ukuran kepala dan bahu alami serta tubuh ramping jenjang sedikit atletis. Wajah tirus tanpa tahi lalat, hidung mancung, mata cokelat tersenyum ke kamera di balik kacamata bulat tipis rose gold. Cadar hitam menutup batang hidung bagian bawah hingga dagu, khimar hitam panjang dan gamis hitam longgar. Kaus kaki hitam pekat menutup punggung kaki hingga sepatu datar hitam. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Cahaya pagi dari jendela bertirai tipis di kiri menonjolkan bahu dan lipatan gamis dekat jendela. Sisi kanan sedikit lebih gelap dengan pantulan lembut dari dinding krem. Bayangan tipis di bawah jari dan telapak sepatu, bayangan tubuh memanjang ke kanan di lantai. Pertahankan detail kain hitam di sisi teduh, kulit alami dan mata yang jelas di balik lensa tanpa silau. Warna netral tanpa filter kecantikan atau HDR berlebihan. Tanpa teks. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak. Pertahankan framing jika tangan di luar gambar.
 ```
 
 ### Close-up samping 90°
 
 ```text
-Potret fotografis 4:5 Salwa usia 27 tahun sesuai salwa-closeup-samping-v3.png. Kepala dan bahu menghadap kiri gambar tepat 90°. Satu mata almon cokelat tua tersenyum lembut, wajah tirus tanpa tahi lalat, pangkal hidung tinggi. Gagang kacamata bulat rose gold masuk di balik khimar. Cadar hitam buram tepat di bawah bantalan hidung, terlihat melalui sekitar seperempat bawah lensa. Kain jatuh longgar tanpa mencetak bibir. Rambut, telinga dan leher tertutup. Cahaya pagi dari jendela bertirai kiri menerangi mata tanpa silau, bayangan lembut ke kanan dengan pantulan dinding krem. Jaga tekstur kulit dan kain. Bingkai puncak kepala hingga bahu, tangan di luar bingkai. Tanpa teks.
+Potret fotografis 4:5 Salwa usia 27 tahun sesuai ../assets/characters/salwa/closeup-side.png. Kepala dan bahu menghadap kiri gambar tepat 90°. Satu mata almon cokelat tua tersenyum lembut, wajah tirus tanpa tahi lalat, pangkal hidung tinggi. Gagang kacamata bulat rose gold masuk di balik khimar. Cadar hitam buram tepat di bawah bantalan hidung, terlihat melalui sekitar seperempat bawah lensa. Kain jatuh longgar tanpa mencetak bibir. Rambut, telinga dan leher tertutup. Cahaya pagi dari jendela bertirai kiri menerangi mata tanpa silau, bayangan lembut ke kanan dengan pantulan dinding krem. Jaga tekstur kulit dan kain. Bingkai puncak kepala hingga bahu, tangan di luar bingkai. Tanpa teks.
 ```
 
 ### Close-up belakang 180°
 
 ```text
-Potret fotografis 4:5 Salwa usia 27 tahun sesuai salwa-closeup-belakang-v3.png. Kepala dan bahu membelakangi kamera tepat 180°. Khimar hitam polos mengikuti lengkung alami kepala lalu jatuh dalam lipatan lembut menutupi bahu dan punggung. Cadar dan kacamata tetap dikenakan, tersembunyi sepenuhnya dari sudut ini. Rambut, telinga dan leher tertutup. Cahaya pagi dari jendela bertirai kiri menonjolkan tekstur lipatan, sisi kanan lebih teduh dengan pantulan lembut dinding krem. Bingkai puncak kepala hingga bahu, tangan di luar bingkai. Tanpa teks.
+Potret fotografis 4:5 Salwa usia 27 tahun sesuai ../assets/characters/salwa/closeup-back.png. Kepala dan bahu membelakangi kamera tepat 180°. Khimar hitam polos mengikuti lengkung alami kepala lalu jatuh dalam lipatan lembut menutupi bahu dan punggung. Cadar dan kacamata tetap dikenakan, tersembunyi sepenuhnya dari sudut ini. Rambut, telinga dan leher tertutup. Cahaya pagi dari jendela bertirai kiri menonjolkan tekstur lipatan, sisi kanan lebih teduh dengan pantulan lembut dinding krem. Bingkai puncak kepala hingga bahu, tangan di luar bingkai. Tanpa teks.
 ```
