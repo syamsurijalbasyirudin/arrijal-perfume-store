@@ -1,18 +1,18 @@
 # Character Lock — Kiara V1
 
-**Foto utama aktif di arsip web** — `../assets/characters/kiara/closeup-front.png` adalah foto close-up depan terbaru yang dipakai halaman karakter. Foto close-up sebelum pembaruan ini disimpan sebagai arsip di `../assets/characters/kiara/archive/closeup-front-before-latest-update.png`; arsip close-up sebelumnya tetap tersimpan di `../assets/characters/kiara/archive/closeup-front-previous.png`.
+**Foto utama aktif di arsip web** — `https://karakter.arrijalperfume.com/assets/characters/kiara/closeup-front.png` adalah foto close-up depan terbaru yang dipakai halaman karakter. Foto close-up sebelum pembaruan ini disimpan sebagai arsip di `https://karakter.arrijalperfume.com/assets/characters/kiara/archive/closeup-front-before-latest-update.png`; arsip close-up sebelumnya tetap tersimpan di `https://karakter.arrijalperfume.com/assets/characters/kiara/archive/closeup-front-previous.png`.
 
 **Status aktif.** Gunakan profil ini saat pengguna menyebut Kiara, termasuk saat ia hanya terdengar sebagai narator. Ketujuh foto berikut adalah acuan resmi Kiara.
 
 ## Foto acuan
 
-- [Wajah depan](../assets/characters/kiara/closeup-front.png) — Acuan utama identitas, warna mata, bentuk hidung dan senyum tertutup.
-- [Senyum tipis](../assets/characters/kiara/smile.png) — Acuan senyum hangat yang memperlihatkan sedikit gigi atas dan lesung pipi.
-- [Profil samping](../assets/characters/kiara/closeup-side.png) — Menghadap kanan gambar. Ikuti garis dahi, pangkal hidung, bibir, dagu dan letak tahi lalat di pipi kanan Kiara.
-- [Kepala dari belakang](../assets/characters/kiara/closeup-back.png) — Ikuti lengkung kepala dan lipatan hijab di bahu.
-- [Seluruh badan dari depan](../assets/characters/kiara/full-body.png) — Acuan utama tinggi relatif, lebar bahu, panjang lengan, gamis dan sepatu.
-- [Seluruh badan dari samping](../assets/characters/kiara/side-body.png) — Acuan postur dan jatuhnya kain dari samping.
-- [Seluruh badan dari belakang](../assets/characters/kiara/back-body.png) — Acuan panjang hijab di punggung, letak ujung kain dan panjang gamis.
+- [Wajah depan](https://karakter.arrijalperfume.com/assets/characters/kiara/closeup-front.png) — Acuan utama identitas, warna mata, bentuk hidung dan senyum tertutup.
+- [Senyum tipis](https://karakter.arrijalperfume.com/assets/characters/kiara/smile.png) — Acuan senyum hangat yang memperlihatkan sedikit gigi atas dan lesung pipi.
+- [Profil samping](https://karakter.arrijalperfume.com/assets/characters/kiara/closeup-side.png) — Menghadap kanan gambar. Ikuti garis dahi, pangkal hidung, bibir, dagu dan letak tahi lalat di pipi kanan Kiara.
+- [Kepala dari belakang](https://karakter.arrijalperfume.com/assets/characters/kiara/closeup-back.png) — Ikuti lengkung kepala dan lipatan hijab di bahu.
+- [Seluruh badan dari depan](https://karakter.arrijalperfume.com/assets/characters/kiara/full-body.png) — Acuan utama tinggi relatif, lebar bahu, panjang lengan, gamis dan sepatu.
+- [Seluruh badan dari samping](https://karakter.arrijalperfume.com/assets/characters/kiara/side-body.png) — Acuan postur dan jatuhnya kain dari samping.
+- [Seluruh badan dari belakang](https://karakter.arrijalperfume.com/assets/characters/kiara/back-body.png) — Acuan panjang hijab di punggung, letak ujung kain dan panjang gamis.
 
 ## CHARACTER LOCK
 
