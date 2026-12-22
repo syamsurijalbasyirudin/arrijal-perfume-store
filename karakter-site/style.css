@@ -203,6 +203,10 @@ p { max-width: 68ch; margin: 0 0 12px; }
 .sheet-main-photo { padding: 14px 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
 .sheet-main-photo-title { margin: 0 0 7px; font-size: 15px; }
 .sheet-main-url { display: block; overflow-wrap: anywhere; padding: 8px 10px; border-radius: 4px; background: var(--bg); font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; }
+.sheet-copy-row { display: flex; align-items: stretch; gap: 8px; }
+.sheet-copy-row .sheet-main-url { flex: 1; }
+.copy-button { flex: 0 0 auto; min-height: 38px; padding: 7px 12px; border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper); cursor: pointer; font: 650 13px/1.2 inherit; }
+.copy-button:hover, .copy-button:focus-visible { border-color: var(--accent); background: var(--accent); }
 .sheet-main-actions { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; }
 .sheet-main-actions a { display: inline-flex; min-height: 38px; align-items: center; color: var(--ink); font-size: 14px; font-weight: 650; text-decoration-color: var(--accent); }
 .sheet-id { padding: 22px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
@@ -255,6 +259,9 @@ p { max-width: 68ch; margin: 0 0 12px; }
 .sheet-prompt { margin-bottom: 16px; padding: 18px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
 .sheet-prompt h3 { margin-bottom: 10px; font-size: 20px; }
 .sheet-prompt pre { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; border-radius: 4px; background: var(--bg); font: 14px/1.55 ui-monospace, Menlo, Consolas, monospace; }
+.sheet-prompt > .copy-button { margin-top: 10px; }
+.info-card summary { cursor: pointer; }
+.info-card summary::marker { color: var(--accent); }
 .sheet-dark { background: var(--ink); color: var(--bg); }
 .sheet-dark .sheet-lock-card { padding: 20px; border: 1px solid rgba(255,255,255,.25); border-top: 4px solid var(--accent); border-radius: 6px; background: transparent; }
 .sheet-dark .sheet-lock-card h3 { margin-bottom: 10px; }
@@ -277,4 +284,6 @@ p { max-width: 68ch; margin: 0 0 12px; }
   .sheet-extra-photo span { font-size: 12px; }
   .sheet-lock-photo, .sheet-lock-photo img { min-height: 320px; }
   .sheet-audit-list { grid-template-columns: 1fr; }
+  .sheet-copy-row { align-items: stretch; flex-direction: column; }
+  .sheet-copy-row .copy-button { width: 100%; }
 }
