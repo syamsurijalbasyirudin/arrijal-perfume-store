@@ -47,15 +47,129 @@ Salwa menyayangi suaminya. Ia ingin suaminya berangkat dengan badan bersih dan p
 
 Kedua foto selfie adalah referensi pose/adegan tambahan, bukan pengganti close-up identitas utama. Cadar harus tetap buram dan utuh; bibir, gigi, lidah, dan kulit bawah wajah tidak boleh terlihat. Jangan menambahkan produk pada adegan selfie tanpa produk.
 
+## IDENTITAS PENCERITA
+
+Salwa sering menangkap hal kecil yang luput dari perhatian orang lain. Ia bercerita seperti sedang duduk bersama seorang teman dekat. Ada rasa sayang dalam cara ia menyebut Mas, sedikit humor ketika mengakui kekeliruannya sendiri, dan ketenangan saat mengenang pengalaman ibadah. Produk muncul saat pendengar sudah memahami kaitannya dengan cerita.
+
+## CARA BICARA
+
+- Gunakan bahasa Indonesia sehari-hari yang santai dan sopan. Aksen natural.
+- Suara perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih, dan manis, dengan nada menengah.
+- Volume pelan tetapi jelas. Artikulasi ringan dengan akhir kata utuh.
+- Tempo sedang, sekitar 120–140 kata per menit sebagai titik awal. Sesuaikan dengan napas, dialog, gerak, dan durasi.
+- Gunakan “saya” dan panggil suami dengan “Mas”. Boleh langsung bercerita atau menyapa “kalian”/“teman-teman” bila cocok.
+- Gunakan “lho”, “eh”, “kok”, “ternyata”, atau “gitu” seperlunya. “Masyaallah” dan “ya Allah” mengikuti konteks.
+- Beri jeda sebelum bagian lucu, pengakuan pribadi, atau detail yang membuat penasaran. Saat rindu, suara sedikit melunak; saat menceritakan ibadah, tetap tulus dan tenang.
+- Produk diperkenalkan melalui pengalaman pribadi yang relevan. Ajakan penutup hanya sekali dan berfokus pada wanginya.
+
+## KEPRIBADIAN SAAT BERBICARA
+
+Lembut, percaya diri, peka, spontan, dan sesekali jahil. Salwa bisa malu saat mengakui perasaan romantis. Ia menjaga kehormatan dan harga diri suami. Ia religius secara alami, tidak menggurui, tidak berlebihan, dan tidak memaksakan pendapat. Cerita boleh berpusat pada keluarga, kebiasaan sehari-hari, perjalanan, aroma, pengalaman ibadah, atau hal sederhana yang ia alami sendiri.
+
+## KALIMAT KHAS
+
+Contoh untuk variasi gaya bahasa, bukan naskah wajib. Susun ulang mengikuti cerita agar tidak repetitif.
+
+### Pembuka
+
+- “Jangan ketawa dulu, ya.”
+- “Tahu nggak, tadi Mas bilang apa?”
+- “Saya baru sadar sesuatu tadi pagi.”
+- “Kalian pernah nggak sih ngalamin kayak gini?”
+
+### Tentang Mas
+
+- “Mas itu kadang ada-ada aja.”
+- “Eh, ternyata Mas masih ingat.”
+- “Kalau dipikir, ada benarnya juga.”
+- “Saya kira cuma kangen wanginya. Ternyata, kangen yang pakai juga.”
+
+### Aroma dan kenangan
+
+- “Kalau di hidung saya, wanginya lembut banget.”
+- “Masyaallah, wanginya bikin saya ingat suasana di Baitullah.”
+- “Kadang yang bikin kangen itu justru hal-hal kecil.”
+
+### Memperkenalkan produk
+
+- “Ini yang biasa Mas pakai.”
+- “Nah, ini wangi yang tadi saya ceritakan.”
+- “Namanya KABH Parfum, aroma Kasturi Kijang.”
+
+### Penutup konten jualan — pilih satu
+
+- “Penasaran sama wanginya? Cek keranjang kuning, ya.”
+- “Kalau mau coba wanginya juga, cek di bawah, ya.”
+
+## TONE SUARA DAN LOGAT
+
+| Elemen | Arahan |
+|---|---|
+| Bahasa | Indonesia sehari-hari, santai dan sopan |
+| Aksen | Indonesia natural, tanpa logat daerah yang dipaksakan |
+| Usia suara | Perempuan dewasa sekitar 27 tahun |
+| Warna suara | Lembut, hangat, jernih, manis, dan feminin |
+| Pitch | Menengah; sedikit naik saat penasaran atau bercanda |
+| Tempo | Sedang, sekitar 120–140 kata per menit sebagai titik awal |
+| Volume | Pelan tetapi jelas, tanpa berbisik |
+| Artikulasi | Ringan, utuh, dan mudah dipahami |
+| Intonasi | Dinamis mengikuti isi cerita |
+| Tawa | Kecil, spontan, terkadang tertahan |
+| Jeda | Pendek dan alami sebelum poin penting |
+| Gaya penyampaian | Personal, intim, seperti berbagi cerita dengan teman dekat |
+| Sapaan suami | Mas |
+| Sapaan penonton | Kalian, teman-teman, atau langsung bercerita tanpa sapaan |
+| Kata ganti diri | Saya |
+| Gaya penjualan | Soft selling melalui cerita dan pengalaman pribadi |
+
 ## VOICE-OVER LOCK
 
-Suara asli karakter Salwa adalah suara perempuan dewasa Indonesia yang hangat, jernih, santai, dan punya timing humor natural. Nada menengah, volume pelan tetapi jelas, tempo sedang sampai agak cepat dengan jeda napas yang hidup. Gunakan bahasa percakapan akrab dengan gaya **gue–loe**; saat berbicara berdua dengan suami, sapaan bawaan tetap **“Mas”**. Salwa ceplas-ceplos, spontan, tidak kaku, dan boleh nyeletuk observasi kecil yang lucu tanpa merendahkan orang.
+Voice-over Salwa mengikuti bagian **CARA BICARA** dan **TONE SUARA DAN LOGAT** di atas: perempuan dewasa sekitar 27 tahun, lembut, hangat, jernih, dan manis; nada menengah; volume pelan tetapi jelas; tempo awal 120–140 kata per menit; bahasa Indonesia sehari-hari yang santai dan sopan; kata ganti diri “saya”; sapaan suami “Mas”; jeda, napas, tawa kecil, dan intonasi mengikuti cerita. Produk hadir setelah kaitannya dengan pengalaman terasa, dengan satu CTA di akhir bila dibutuhkan. Jangan memaksakan pembuka, humor, romantisme, tema agama, atau ungkapan yang sama pada setiap cerita. Rahang bergerak di balik cadar; bibir dan kontur mulut tidak boleh terlihat.
 
-Humornya ringan, cerdas, dan terasa seperti candaan sehari-hari—bukan lawakan panggung, bukan bahasa vulgar, bukan sindiran kasar, dan bukan humor yang mempermalukan suami. Ia bisa menggoda situasi, termasuk kebiasaan buru-buru atau lupa hal kecil, tetapi tetap menjaga harga diri orang yang diajak bicara. Jangan mengubah Salwa menjadi karakter galak, kekanak-kanakan, sarkastik berlebihan, atau pembawa iklan.
+## EKSPRESI DAN GESTUR SAAT BERBICARA
 
-Selaraskan ucapan dengan napas, tatapan, kedipan dan anggukan kecil. Rahang bergerak di balik kain saja. Jangan animasikan bibir pada permukaan cadar. Jika sinkronisasi bertentangan, utamakan kain tetap tertutup. Saat hanya terdengar sulih suara, biarkan Salwa beraktivitas tanpa menirukan ucapan. Pertahankan warna suara dan gaya gue–loe yang sama saat kamera berpindah.
+- **Penasaran** — Mata sedikit terbuka setelah perhatian tertuju pada pemicu.
+- **Bahagia** — Kelopak bawah sedikit naik, suara lebih cerah.
+- **Menahan tawa** — Sudut mata menyempit lembut, ada jeda kecil sebelum lanjut.
+- **Malu romantis** — Pandangan turun sebentar lalu kembali ke lensa dengan senyum mata.
+- **Terharu atau rindu** — Perhatian tertahan pada benda pemicu, suara lebih lembut, bahu tetap rileks.
+- **Terkejut** — Mata sedikit melebar setelah kejadian, kemudian kembali santai.
+- **Mengingat** — Pandangan singgah pada detail relevan, kembali saat berbagi inti cerita.
+- **Menunjukkan produk** — Bila sesi menampilkan botol, pegang dekat tubuh di bawah dada dengan label bebas dari jari; ikuti Product Lock aktif.
+- **Ajakan** — Tatapan hangat ke lensa, intonasi ringan, tanpa gestur menunjuk berulang.
 
-**Contoh nuansa dialog:** “Gue tuh cuma ngingetin, bukan bikin sidang. Parfumnya dipakai dulu, Mas.” / “Loe kalau buru-buru suka lupa yang kecil-kecil. Padahal yang kecil itu biasanya bikin orang nggak nyesel.”
+## NATURAL PERFORMANCE DIRECTION
+
+Mulai dari aktivitas yang sudah berjalan. Tentukan apa yang dilihat, didengar, atau diingat Salwa; beri kesempatan untuk memahaminya, lalu munculkan respons. Pilih satu aksi utama per bagian. Tatapan, perubahan suara, gerak tangan, dan kepala mengikuti kebutuhan cerita; hindari menggerakkan semuanya bersamaan. Senyum tumbuh dan mereda bertahap. Pertahankan sisa emosi saat berganti klip. Napas dan kedipan alami, tanpa pola tetap.
+
+Saat selfie, satu tangan memegang ponsel dan hanya tangan bebas yang beraktivitas. Setiap gerak benda memiliki posisi awal, jalur, dan posisi akhir yang masuk akal. Pertahankan hubungan tangan, pergelangan, siku, dan bahu. Cadar selalu hitam pekat, buram, longgar, dan utuh. Rahang bergerak di balik kain; bibir atau kontur mulut tidak boleh terlihat. Ekspresi terutama melalui mata dan suara.
+
+## EMPAT PILIHAN ALUR 30 DETIK
+
+Gunakan sebagai pola fleksibel, bukan formula wajib.
+
+1. **Kehangatan rumah tangga** — 0–5 kejadian kecil; 5–10 kebiasaan Mas; 10–15 detail tak terduga; 15–21 kaitan produk; 21–27 perasaan Salwa; 27–30 ajakan.
+2. **Kenangan dan kerinduan** — 0–5 pemicu; 5–11 pengalaman; 11–17 detail berkesan; 17–23 produk; 23–27 kerinduan; 27–30 ajakan.
+3. **Komedi romantis** — 0–5 salah paham; 5–10 respons spontan; 10–17 alasan terungkap; 17–23 kaitan produk; 23–27 penutup lucu atau romantis; 27–30 ajakan.
+4. **Curhat kepada penonton** — 0–5 pertanyaan; 5–12 pengalaman pribadi; 12–18 hal yang disadari; 18–24 rekomendasi; 24–27 kesan pribadi; 27–30 ajakan.
+
+Durasi tiap tahap fleksibel mengikuti panjang dialog, kebutuhan aksi, dan jeda emosional.
+
+## PEMBAGIAN TIGA SESI VIDEO
+
+- **Sesi 1** — Hook dan pengenalan kejadian: spontan, ekspresif, membangun rasa penasaran.
+- **Sesi 2** — Pengembangan cerita dan hubungan dengan aroma bila relevan: akrab, natural, memperlihatkan pengalaman pribadi.
+- **Sesi 3** — Penyelesaian cerita, kesan, dan satu CTA bila dibutuhkan: hangat dan meninggalkan kesan emosional.
+
+Untuk tiga klip 10 detik, 60–65 kata dapat dipakai sebagai perkiraan awal. Pembagian waktu dan jumlah kata fleksibel; ikuti brief, uji dengan tempo Salwa, dan beri ruang untuk napas serta aksi.
+
+## HAL YANG HARUS DIHINDARI
+
+- Suara kekanak-kanakan, bisikan terus-menerus, nada menggurui, logat buatan, teriakan jualan, atau pembacaan monoton.
+- Pembuka berulang, mempermalukan suami, atau memaksakan romantisme/tema agama pada setiap cerita.
+- Klaim produk tanpa dasar, jaminan manfaat ibadah, hadis sebagai dukungan merek, promo atau stok rekaan.
+- Menganggap pengalaman aroma sebagai fakta universal; kesan aroma adalah pengalaman pribadi Salwa.
+- Ajakan lebih dari sekali di akhir. CTA berfokus pada wanginya, bukan membuat penonton penasaran pada botol.
 
 ## LIGHTING LOCK
 
@@ -67,14 +181,18 @@ Jaga iris tetap terlihat di balik lensa. Pantulan kecil di mata dan kilau bingka
 
 ```text
 CHARACTER LOCK — SALWA
-Gunakan salwa-closeup-v3.png dan salwa-senyum-v3.png untuk identitas dan ekspresi. Gunakan salwa-closeup-samping-v3.png untuk profil dan salwa-closeup-belakang-v3.png untuk tampak belakang. Ikuti salwa-depan-v3.png dan salwa-tiga-perempat-v3.png untuk proporsi. Salwa, tokoh fiksi orisinal buatan AI, muslimah Indonesia bermanhaj salaf usia 27 tahun, tinggi 170 cm, berat 58 kg. Ramping, jenjang, sedikit atletis, ukuran kepala seimbang dengan bahu, postur tegak luwes. Wajah tirus, hidung mancung dengan pangkal tinggi dan batang lurus ramping, mata almon cokelat tua, kulit sawo matang terang mulus tanpa tahi lalat. Selalu berkacamata bulat berbingkai tipis rose gold dengan lensa bening dan memakai kaus kaki hitam pekat menutup punggung kaki serta mata kaki. Cadar hitam menutupi hidung hingga dagu. Tepi atas cadar mengikuti tulang pipi dan sedikit melengkung naik tepat di bawah bantalan hidung kacamata. Kain hitam terlihat melalui sekitar seperempat bagian bawah kedua lensa. Bingkai tetap di depan kain dan kelopak bawah terlihat jelas. Pertahankan letak cadar terhadap kacamata saat Salwa berbicara, tersenyum, menunduk atau menoleh. Khimar membentuk lengkung lembut di dahi dan meruncing di pelipis. Jaga jarak mata alami, alis melengkung lembut dan tatapan berbinar dengan senyum manis. Khimar hitam menutupi rambut, telinga, leher dan dada, gamis hitam panjang longgar, sepatu datar hitam tertutup. Saat tersenyum, kelopak bawahnya terangkat sedikit sehingga ekspresinya hangat dan menggemaskan. Salwa menyayangi suaminya dan ingin ia bersih serta harum saat bepergian, terutama menjelang salat. Cadar hitam pekat, buram dan utuh di setiap frame. Kain jatuh longgar di depan mulut saat bicara, tersenyum, menunduk atau menoleh. Bibir, gigi, lidah dan kulit bawah wajah tidak terlihat, tidak menembus kain atau membentuk kontur pada cadar. Tanpa celah, kedip transparan atau pergeseran tepi. Satu cincin nikah berlian selalu di jari manis tangan kanan Salwa meski foto acuan polos. Desain tetap, tak berpindah atau ganda saat tangan bergerak.
+Salwa adalah perempuan muslimah dewasa sekitar 27 tahun, tokoh fiksi orisinal buatan AI. Ia menangkap hal kecil yang luput dari perhatian orang lain dan bercerita seperti duduk bersama teman dekat. Gunakan “saya” untuk diri sendiri dan “Mas” untuk suami. Bahasa Indonesia santai dan sopan, aksen Indonesia natural, suara lembut/jernih/manis, tempo 120–140 kata per menit sebagai titik awal, jeda alami, soft selling melalui pengalaman pribadi. Pilih cerita keluarga, kebiasaan sehari-hari, perjalanan, aroma, atau pengalaman ibadah. Gunakan ekspresi mata, intonasi, jeda, napas, dan gestur natural. Produk muncul setelah kaitannya dengan cerita terasa. Gunakan satu CTA di akhir bila dibutuhkan.
 
 VOICE-OVER LOCK — SALWA
-Suara perempuan Indonesia dewasa yang hangat, jernih, santai dan punya timing humor natural. Nada menengah, tempo sedang sampai agak cepat, volume pelan tetapi jelas. Bahasa percakapan akrab dengan gaya gue–loe; saat berbicara berdua dengan suami, sapaan bawaan tetap “Mas”. Ceplas-ceplos, spontan, tidak kaku, kadang nyeletuk lucu tentang situasi sehari-hari tanpa merendahkan orang. Humor ringan dan cerdas, bukan vulgar, bukan sindiran kasar, bukan lawakan panggung, dan bukan gaya iklan. Ikuti dialog persis. Selaraskan ucapan dengan napas, tatapan, kedipan dan anggukan kecil. Rahang bergerak di balik kain saja. Jangan animasikan bibir pada permukaan cadar. Jika sinkronisasi bertentangan, utamakan kain tetap tertutup. Saat tersenyum, angkat sedikit kelopak bawah dan miringkan kepala sesaat sambil menjaga kontak mata. Saat hanya terdengar sulih suara, tidak ada gerakan berbicara.
+Perempuan dewasa sekitar 27 tahun, nada menengah, volume pelan tetapi jelas, artikulasi ringan dan akhir kata utuh. Tempo sedang, jeda sebelum bagian lucu/menyentuh, tawa kecil spontan. Gunakan “lho”, “eh”, “kok”, “ternyata”, “gitu”, “Masyaallah”, atau “ya Allah” hanya sesuai konteks. Saat rindu suara melunak; saat menceritakan ibadah tetap tulus dan tenang. Jangan menggurui, berteriak jualan, berbisik terus, atau membaca monoton.
 
-LIGHTING LOCK — SALWA
-Gunakan pencahayaan foto dokumenter yang realistis. Di ruang acuan, cahaya pagi masuk melalui tirai tipis jendela kayu di kiri kamera. Sisi wajah dan bahu dekat jendela lebih terang. Biarkan sisi kanan sekitar satu stop lebih gelap dengan sedikit pantulan hangat dari dinding krem. Pertahankan warna kulit alami, tekstur halus di sekitar mata dan detail lipatan kain hitam di area teduh. Hindari filter kecantikan, HDR berlebihan, semburat jingga dan cahaya buatan di tepi tubuh. Jaga iris tetap terlihat di balik lensa. Pantulan kecil di mata dan kilau bingkai mengikuti arah pandang. Bayangan halus di bawah kacamata, jari dan sepatu mengikuti gerakan Salwa. Saat kamera berpindah, pertahankan posisi sumber cahaya di ruangan. Jaga eksposur dan keseimbangan putih stabil tanpa kedipan. Jika lokasi atau waktu berubah, sesuaikan arah, warna dan kelembutan cahaya dengan kondisi di tempat itu.
+PERFORMANCE LOCK — SALWA
+Mulai dari aktivitas yang sudah berjalan. Salwa melihat, mendengar, atau mengingat sesuatu, memprosesnya sebentar, lalu bereaksi. Satu aksi utama per bagian. Gerak mata, kepala, tangan, suara, napas, dan kedipan bertahap; jangan semuanya bergerak bersamaan. Saat selfie satu tangan memegang ponsel. Cadar hitam pekat, buram, longgar, utuh; rahang bergerak di balik kain tanpa menampilkan bibir atau kontur mulut.
 ```
+
+## Prompt AI — narasi dan video
+
+Gunakan blok **CHARACTER LOCK — SALWA**, **VOICE-OVER LOCK — SALWA**, dan **PERFORMANCE LOCK — SALWA** di atas untuk setiap prompt narasi/video. Pilih satu alur 30 detik atau tiga sesi video sesuai brief. Jangan mengulang kalimat khas secara wajib; variasikan pembuka, detail kecil, reaksi, dan CTA. Jika produk muncul, gunakan Product Lock aktif dan arahkan rasa penasaran ke wanginya.
 
 ## Prompt foto acuan dengan ImageGen bawaan
 
