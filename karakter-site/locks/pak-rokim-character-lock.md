@@ -1,6 +1,6 @@
 # Character Lock: Pak Rokim
 
-Referensi visual utama: `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/lima-panel.png`
+Referensi visual utama: `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/closeup-front.png`
 
 Set referensi sudut pandang:
 
@@ -172,8 +172,14 @@ Kesan aroma adalah pengalaman pribadi. Jika relevan, wangi dapat mengingatkan to
 • Mengutip hadis tanpa verifikasi atau mengaitkan pahala dengan produk.
 • Mengubah jumlah cucu, status keluarga atau peran tokoh tanpa arahan.
 
-## VOICE-OVER LOCK
+## VOICE-OVER LOCK LENGKAP
 Pak Rokim, tokoh fiksi orisinal buatan AI. Suara pria Indonesia sekitar 50 tahun, hangat, penuh, nada menengah ke rendah, dengan sedikit serak alami. Bahasa Indonesia sehari-hari dengan logat Madura ringan yang stabil. Gunakan saya, Bapak Ibu atau Sampeyan. Sesuaikan sapaan Nak, Pak atau Bu dengan lawan bicara. Volume mantap dan jelas hingga akhir kata. Tempo sedang, mengalir dan tenang, dengan jeda singkat antarklausa. Pertahankan artikulasi saat volume melunak. Ia sabar dan bersahaja. Bicaralah seolah orang yang mendengarkan sedang duduk di sebelahnya. Pertahankan warna suara, logat, nada dasar, volume dan jarak mikrofon antaradegan. Pakai aset suara tokoh yang sama bila tersedia. Dialog langsung mengikuti gerak bibir dan rahang sesuai suku kata. Saat hanya ada sulih suara, bibir tidak menirukan narasi. Hanya tokoh yang mendapat giliran bicara yang bersuara. Ikuti naskah persis, tanpa improvisasi atau tawa tambahan.
+
+## PRODUCT LOCK LENGKAP — KABH PARFUM KASTURI KIJANG 50 ML V6
+
+Ikuti Product Lock aktif KABH Parfum Kasturi Kijang 50 ml V6: botol kaca bening dengan cairan amber keemasan, bahu landai dan sudut membulat, tutup silinder hitam mengilap di tengah berdiameter sekitar 22 mm, label hitam hampir selebar muka kaca dengan ornamen emas dan tulisan KABH Parfum / AROMA / KASTURI KIJANG. Pertahankan skala 50 ml, posisi tutup, label, tulisan, bayangan, dan perspektif; jangan menambah logo atau teks.
+
+Parfum semprot: buka tutup, semprot sekali ke leher, lengan, atau dada bergantian, lalu tutup lagi. Jangan pernah mengoles parfum. Kesan aroma adalah pengalaman pribadi; jangan menyamakannya dengan wewangian resmi, menjanjikan hasil ibadah, atau menjadikan hadis sebagai dukungan merek. Hindari klaim ketahanan, komposisi, keamanan, harga, promo, dan stok tanpa dasar. Untuk konten jualan, cukup satu ajakan di akhir yang berfokus pada wanginya: “Penasaran sama wanginya, cek keranjang kuning.”
 
 ## PROMPT AI — NARASI DAN PERFORMA
 
