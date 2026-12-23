@@ -1,12 +1,12 @@
 # Character Lock: Pak Rokim
 
-Referensi visual utama: `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/lock-sheet.png`
+Referensi visual utama: `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/lima-panel.png`
 
 Set referensi sudut pandang:
 
-- `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/front-smile.png` — close-up tampak depan, senyum tipis, gigi terlihat.
-- `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/side-profile.png` — close-up tampak samping.
-- `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/back-view.png` — tampak belakang full body.
+- `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/closeup-front.png` — close-up tampak depan, senyum tipis, gigi terlihat.
+- `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/closeup-side.png` — close-up tampak samping.
+- `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/closeup-back.png` — tampak belakang full body.
 - `https://karakter.arrijalperfume.com/assets/characters/pak-rokim/full-body.png` — tampak depan tiga perempat full body.
 
 ## Kata pemanggil khusus
@@ -208,3 +208,22 @@ Cantumkan status karakter fiksi buatan AI di setiap prompt scene yang menggunaka
 > Gunakan character lock Pak Rokim. Pak Rokim adalah karakter fiksi orisinal hasil generasi AI, bukan artis, figur terkenal, atau orang nyata. Ia pria Indonesia sekitar 50 tahun, tinggi 167 cm, berat 80 kg, tubuh padat proporsional, tinggal di pedesaan, guru ngaji, dan sudah memiliki satu cucu. Wajah agak kotak, kulit cokelat dengan kerutan alami, rambut hitam pendek yang mulai memutih, kumis dan janggut tipis dengan beberapa helai putih. Ia memakai baju koko sederhana dan peci hitam. Senyum tipis dan natural; jika gigi terlihat, warnanya putih gading/agak kekuningan tetapi tetap utuh dan sehat.
 
 Untuk prompt scene dengan dialog atau VO, tempel blok **VOICE LOCK PAK ROKIM** secara utuh. Rujuk aset suara yang sudah dipilih. Untuk alur narasi kontinu, ganti kalimat terakhir blok dengan arahan memakai satu track master di editor.
+
+
+## Natural Set publik
+
+Natural Set ini adalah referensi tambahan resmi Pak Rokim. `closeup-front.png` tetap menjadi identity reference utama; aset lain mengatur sudut, ekspresi, anatomi, pose, framing, atau adegan. Foto selfie tanpa produk tidak boleh diberi botol tambahan. Foto selfie dengan produk harus mengikuti Product Lock aktif.
+
+- [Close-up depan · identity reference utama](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/closeup-front.png)
+- [Senyum · ekspresi](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/smile.png)
+- [Close-up samping · profil](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/closeup-side.png)
+- [Close-up belakang · kepala dan peci](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/closeup-back.png)
+- [Full-body · proporsi depan](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/full-body.png)
+- [Tiga perempat · pose](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/three-quarter.png)
+- [Side-body · anatomi samping](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/side-body.png)
+- [Back-body · busana belakang](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/back-body.png)
+- [Selfie bicara · ekspresi dialog](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/selfie-bicara.png)
+- [Selfie mingkem · ekspresi diam](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/selfie-mingkem.png)
+- [Selfie tanpa produk · adegan tanpa botol](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/selfie-without-product.png)
+- [Selfie dengan produk · adegan produk](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/selfie-with-product.png)
+- [Lima panel · referensi komposit tambahan](https://karakter.arrijalperfume.com/assets/characters/pak-rokim/lima-panel.png)

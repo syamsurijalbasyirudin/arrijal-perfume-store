@@ -10,6 +10,8 @@ Static HTML/CSS pages built from `KABH-Product-Lock-dan-Character-Lock.zip`.
 - `pak-rokim.html`
 - `salwa.html`
 - `kiara.html`
+- `bu-meme.html`
+- `rara.html`
 - `product.html` — Kasturi Kijang 50 ml product sheet
 
 Every character page follows the same lock-sheet order:
