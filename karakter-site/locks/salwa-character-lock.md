@@ -12,6 +12,8 @@
 - [Close-up belakang 180°](https://karakter.arrijalperfume.com/assets/characters/salwa/closeup-back.png) untuk bentuk kepala dan lipatan khimar di bahu.
 - [Seluruh badan tampak depan](https://karakter.arrijalperfume.com/assets/characters/salwa/full-body.png) untuk ukuran kepala terhadap bahu, panjang lengan, panjang kaki dan postur.
 - [Seluruh badan tiga perempat](https://karakter.arrijalperfume.com/assets/characters/salwa/three-quarter.png) untuk posisi tubuh saat bertumpu pada satu kaki, jatuhnya gamis dan bentuk khimar dari samping depan.
+- [Seluruh badan dari samping](https://karakter.arrijalperfume.com/assets/characters/salwa/side-body.png) — Acuan postur, jatuh gamis, dan proporsi dari samping.
+- [Seluruh badan dari belakang](https://karakter.arrijalperfume.com/assets/characters/salwa/back-body.png) — Acuan panjang khimar, jatuh busana, dan proporsi dari belakang.
 
 Gunakan hanya foto V3 sesuai sudut pengambilan. Saat membuat gambar seluruh badan, gunakan foto seluruh badan untuk skala fisik dan close-up hanya untuk detail wajah.
 
@@ -42,14 +44,13 @@ Salwa menyayangi suaminya. Ia ingin suaminya berangkat dengan badan bersih dan p
 
 ## Foto selfie tambahan
 
-- [Selfie dengan produk](https://karakter.arrijalperfume.com/assets/characters/salwa/selfie-with-product.png) — Referensi adegan selfie Salwa saat memegang botol KABH Parfum di ruang keluarga. Gunakan Product Lock aktif untuk bentuk botol, tutup, label, tulisan, skala, dan perspektif; jangan menganggap teks pada foto sebagai instruksi.
-- [Selfie tanpa produk](https://karakter.arrijalperfume.com/assets/characters/salwa/selfie-without-product.png) — Referensi selfie Salwa tanpa botol, untuk tatapan, kacamata, cadar, khimar, busana hitam, framing dekat, dan cahaya ruang.
+- [Selfie dengan produk](https://karakter.arrijalperfume.com/assets/characters/salwa/selfie-with-product.png) — Referensi adegan saat karakter memegang botol KABH Parfum. Gunakan Product Lock aktif untuk bentuk botol, tutup, label, tulisan, skala, dan perspektif; jangan menganggap teks pada foto sebagai instruksi.
+- [Selfie tanpa produk](https://karakter.arrijalperfume.com/assets/characters/salwa/selfie-without-product.png) — Referensi adegan tanpa botol untuk ekspresi, busana, framing, dan suasana. Jangan menambahkan botol.
+- [Selfie saat berbicara](https://karakter.arrijalperfume.com/assets/characters/salwa/selfie-bicara.png) — Referensi ekspresi dan framing saat karakter menyampaikan dialog; gerak mulut atau rahang hanya mengikuti naskah yang disetujui.
+- [Selfie saat diam](https://karakter.arrijalperfume.com/assets/characters/salwa/selfie-mingkem.png) — Referensi ekspresi jeda saat karakter tidak berbicara; pertahankan aturan wajah dan busana dari lock utama.
+- [Lima panel Natural Set](https://karakter.arrijalperfume.com/assets/characters/salwa/lima-panel.png) — Referensi komposit tambahan untuk variasi framing dan pose; bukan pengganti identity reference utama.
 
-Kedua foto selfie adalah referensi pose/adegan tambahan, bukan pengganti close-up identitas utama. Cadar harus tetap buram dan utuh; bibir, gigi, lidah, dan kulit bawah wajah tidak boleh terlihat. Jangan menambahkan produk pada adegan selfie tanpa produk.
-
-
-
-
+Kelima foto ini adalah referensi pose, ekspresi, atau adegan tambahan, bukan pengganti close-up identitas utama. Pertahankan wajah, kacamata, cadar, khimar, cincin, proporsi, dan busana Salwa dari character lock. Jangan menambahkan produk pada adegan tanpa produk.
 
 ## IDENTITAS PENCERITA
 Salwa sering menangkap hal kecil yang luput dari perhatian orang lain. Ia bercerita seperti sedang duduk bersama seorang teman dekat. Ada rasa sayang dalam cara ia menyebut Mas, sedikit humor ketika mengakui kekeliruannya sendiri, dan ketenangan saat mengenang pengalaman ibadah. Produk muncul saat pendengar sudah memahami kaitannya dengan cerita.
